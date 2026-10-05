@@ -1,0 +1,44 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+spectre_format="@name ( @pinlist ) @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+L 4 100 -50 120 -50 {}
+L 7 20 -120 20 -100 {}
+L 7 30 -20 30 0 {}
+L 7 70 -20 70 0 {}
+L 7 50 -20 50 0 {}
+L 7 -20 -60 0 -60 {}
+L 7 60 -120 60 -100 {}
+L 7 40 -120 40 -100 {}
+L 7 -20 -40 0 -40 {}
+L 7 80 -120 80 -100 {}
+B 5 17.5 -122.5 22.5 -117.5 {name=VDD dir=inout}
+B 5 27.5 -2.5 32.5 2.5 {name=GND dir=inout}
+B 5 67.5 -2.5 72.5 2.5 {name=RUN dir=inout}
+B 5 47.5 -2.5 52.5 2.5 {name=PROG dir=inout}
+B 5 -22.5 -62.5 -17.5 -57.5 {name=VG dir=inout}
+B 5 57.5 -122.5 62.5 -117.5 {name=VINJ dir=inout}
+B 5 37.5 -122.5 42.5 -117.5 {name=VTUN dir=inout}
+B 5 -22.5 -42.5 -17.5 -37.5 {name=VD dir=inout}
+B 5 77.5 -122.5 82.5 -117.5 {name=VBIAS dir=inout}
+B 5 117.5 -52.5 122.5 -47.5 {name=VREF dir=out}
+P 4 5 100 -100 0 -100 0 -20 100 -20 100 -100 {}
+T {@symname} 79 -16 0 0 0.3 0.3 {}
+T {@name} 95 -112 0 0 0.2 0.2 {}
+T {VDD} 16 -95 3 1 0.2 0.2 {}
+T {GND} 34 -25 1 1 0.2 0.2 {}
+T {RUN} 74 -25 1 1 0.2 0.2 {}
+T {PROG} 54 -25 1 1 0.2 0.2 {}
+T {VG} 5 -56 2 1 0.2 0.2 {}
+T {VINJ} 56 -95 3 1 0.2 0.2 {}
+T {VTUN} 36 -95 3 1 0.2 0.2 {}
+T {VD} 5 -36 2 1 0.2 0.2 {}
+T {VBIAS} 76 -95 3 1 0.2 0.2 {}
+T {VREF} 95 -54 0 1 0.2 0.2 {}
