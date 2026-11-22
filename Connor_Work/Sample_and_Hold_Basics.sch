@@ -125,6 +125,8 @@ print hold_step
 
 plot v(vout) v(clk) xlimit 8.095u 8.110u
 
+wrdata /home/ece4430/GF180_SimData/sample_and_hold.csv v(vin) v(vout)
+
 linearize v(vout)
 fft v(vout)
 display
