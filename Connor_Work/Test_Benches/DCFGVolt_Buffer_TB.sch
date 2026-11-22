@@ -56,7 +56,6 @@ value=1p
 footprint=1206
 device="ceramic capacitor"}
 C {gnd.sym} 250 60 0 0 {name=l6 lab=0}
-C {Connor_Work/DCFGVolt_Buffer.sym} 130 0 0 0 {name=x1}
 C {code.sym} 620 -340 0 0 {name=Code only_toplevel=false value="
 .control
 .savecurrents
@@ -69,3 +68,4 @@ plot db(vout/(v1-v2))
 
 .endc
 "}
+C {DCFGVolt_Buffer.sym} 130 0 0 0 {name=x1}

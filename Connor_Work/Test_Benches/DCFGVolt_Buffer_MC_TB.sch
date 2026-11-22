@@ -35,7 +35,7 @@ value="
 
 .lib $::180MCU_MODELS/sm141064.ngspice typical
 "}
-C {vsource.sym} 300 -130 0 0 {name=VBIAS value=0.5 savecurrent=false}
+C {vsource.sym} 300 -130 0 0 {name=VBIAS value=1.5 savecurrent=false}
 C {vsource.sym} 350 -130 0 0 {name=VDD value=2.5 savecurrent=false}
 C {vsource.sym} 440 -130 0 0 {name=V1 value="1.25 AC 1u" savecurrent=false}
 C {vsource.sym} 540 -130 0 0 {name=V2 value=1.25 savecurrent=false}
@@ -50,11 +50,10 @@ C {gnd.sym} 440 -70 0 0 {name=l4 lab=0}
 C {gnd.sym} 540 -70 0 0 {name=l5 lab=0}
 C {capa.sym} 250 30 0 0 {name=C1
 m=1
-value=1p
+value=100f
 footprint=1206
 device="ceramic capacitor"}
 C {gnd.sym} 250 60 0 0 {name=l6 lab=0}
-C {Connor_Work/DCFGVolt_Buffer.sym} 130 0 0 0 {name=x1}
 C {code.sym} 620 -340 0 0 {name=Code only_toplevel=false value="
 .control
 .savecurrents
@@ -63,14 +62,14 @@ set wr_singlescale
 
 save all
 
-let mc_runs = 5000
+let mc_runs = 1000
 let run = 1
 
 * Start a fresh output file
 shell rm -f /home/ece4430/GF180_SimData/buffer.csv
 
 dowhile run <= mc_runs
-    ac dec 100 1e-4 1e4
+    ac dec 50 1e-1 1e4
 
     * Write the current run's AC data
     if run = 1
@@ -87,3 +86,4 @@ end
 
 .endc
 "}
+C {DCFGVolt_Buffer.sym} 130 0 0 0 {name=x1}

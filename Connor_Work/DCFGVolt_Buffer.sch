@@ -83,8 +83,8 @@ C {ipin.sym} -140 -180 0 0 {name=p25 lab=V2}
 C {ipin.sym} -140 -160 0 0 {name=p26 lab=Vbias}
 C {symbols/nfet_05v0.sym} 20 -30 0 0 {name=M10
 L=1u
-W=10u
-nf=1
+W=40u
+nf=10
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
@@ -97,8 +97,8 @@ spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 240 -30 0 1 {name=M11
 L=1u
-W=10u
-nf=1
+W=40u
+nf=10
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
