@@ -82,8 +82,8 @@ N 760 80 760 100 {lab=GND}
 C {lab_wire.sym} -120 -340 1 0 {name=p17 sig_type=std_logic lab=VDD}
 C {lab_wire.sym} 200 -240 1 0 {name=p1 sig_type=std_logic lab=VDD}
 C {symbols/nfet_05v0.sym} -100 30 0 1 {name=M3
-L=5u
-W=20u
+L=4u
+W=6u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -96,8 +96,8 @@ model=nfet_05v0
 spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 180 30 0 0 {name=M4
-L=5u
-W=20u
+L=4u
+W=6u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -110,8 +110,8 @@ model=nfet_05v0
 spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} 180 -180 0 0 {name=M6
-L=5u
-W=20u
+L=4u
+W=6u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -124,8 +124,8 @@ model=pfet_05v0
 spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} -100 -180 0 1 {name=M13
-L=5u
-W=20u
+L=4u
+W=6u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -249,8 +249,8 @@ C {iopin.sym} -240 -280 2 0 {name=p21 lab=GND}
 C {ipin.sym} -240 -200 0 0 {name=p22 lab=RUN}
 C {opin.sym} -260 -160 0 0 {name=p23 lab=NBIAS}
 C {symbols/pfet_05v0.sym} 760 -260 1 0 {name=M8
-L=5u
-W=20u
+L=0.6u
+W=3u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -263,8 +263,8 @@ model=pfet_05v0
 spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} 760 -20 1 0 {name=M9
-L=5u
-W=20u
+L=0.6u
+W=3u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -277,8 +277,8 @@ model=pfet_05v0
 spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 760 120 3 0 {name=M10
-L=5u
-W=20u
+L=0.6u
+W=1.5u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -291,8 +291,8 @@ model=nfet_05v0
 spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 760 -120 3 0 {name=M11
-L=5u
-W=20u
+L=0.6u
+W=1.5u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"

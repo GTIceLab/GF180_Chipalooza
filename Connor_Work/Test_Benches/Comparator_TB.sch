@@ -399,7 +399,7 @@ C {lab_wire.sym} 40 -420 0 0 {name=p50 sig_type=std_logic lab=VFG1}
 C {vsource.sym} -120 -600 0 0 {name=VRESET value="pulse(0 2.5 0 1p 1p 25n 50n)" savecurrent=false}
 C {lab_wire.sym} -120 -660 0 0 {name=p22 sig_type=std_logic lab=VRESET}
 C {gnd.sym} -120 -540 0 0 {name=l7 lab=0}
-C {vsource.sym} -60 -600 0 0 {name=V1 value="pulse(0 0.2501 10u 1n 1n 1m 2m)" savecurrent=false}
+C {vsource.sym} -60 -600 0 0 {name=V1 value="pulse(0 0.2505 10u 1n 1n 1m 2m)" savecurrent=false}
 C {lab_wire.sym} -60 -660 0 0 {name=p31 sig_type=std_logic lab=V1}
 C {gnd.sym} -60 -540 0 0 {name=l8 lab=0}
 C {vsource.sym} 0 -600 0 0 {name=V2 value=0.25 savecurrent=false}

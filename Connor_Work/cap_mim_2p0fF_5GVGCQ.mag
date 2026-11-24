@@ -1,0 +1,9 @@
+magic
+tech gf180mcuD
+timestamp 1795542628
+<< properties >>
+string FIXED_BBOX -124 -112 100 112
+string gencell cap_mim_2p0fF
+string library gf180mcu
+string parameters w 10.00 l 10.00 val 3.3k carea 25.00 cperi 20.00 class capacitor nx 1 ny 1 dummy 0 square 0 lmin 5.00 wmin 5.00 lmax 100.0 wmax 100.0 dc 0 bconnect 1 tconnect 1
+<< end >>

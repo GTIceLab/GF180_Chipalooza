@@ -304,7 +304,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 210 160 1 0 {name=M14
 L=0.5u
-W=2u
+W=1u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -334,7 +334,7 @@ C {lab_wire.sym} 260 200 3 0 {name=p14 sig_type=std_logic lab=VIN}
 C {lab_wire.sym} 570 180 2 0 {name=p15 sig_type=std_logic lab=VOUT}
 C {gf180mcu_fd_pr/cap_mim_2f0fF.sym} 540 230 0 0 {name=C3
 W=50e-6
-L=50e-6
+L=48e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
