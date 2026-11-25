@@ -71,7 +71,7 @@ plot vdb(vout)
 plot vp(vout)
 .endc
 "}
-C {isource.sym} -110 330 0 0 {name=I1 value=10n}
+C {isource.sym} -110 330 0 0 {name=I1 value=10u}
 C {gnd.sym} -110 360 0 0 {name=l7 lab=0}
 C {lab_wire.sym} -110 180 0 0 {name=p9 sig_type=std_logic lab=VINJ}
 C {res.sym} 0 230 3 0 {name=R1

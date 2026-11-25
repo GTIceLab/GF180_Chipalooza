@@ -1,0 +1,351 @@
+timestamp 1796689269
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use gf180mcu_fd_sc_mcu7t5v0__clkinv_1 gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3 1 0 -2250 0 1 -120
+use gf180mcu_fd_sc_mcu7t5v0__clkinv_1 gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2 1 0 -1510 0 1 -120
+use gf180mcu_fd_sc_mcu7t5v0__clkinv_1 gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1 1 0 -1510 0 1 1010
+use gf180mcu_fd_sc_mcu7t5v0__clkinv_1 gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0 1 0 -2250 0 1 1010
+parameters nfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters nfet_06v0_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_06v0_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "Vout[2]" 37 4850 610 4940 690 m1
+port "Voutn[2]" 41 4850 -190 4940 -110 m1
+port "Vout[3]" 38 4850 290 4940 370 m3
+port "Voutn[3]" 42 4850 -90 4940 -10 m3
+port "Vin[2]" 48 -2430 145 -2350 214 m1
+port "Vin[3]" 47 -2437 352 -2338 445 m2
+port "Vout[0]" 35 4850 1470 4940 1550 m1
+port "Voutn[0]" 39 4850 840 4940 920 m1
+port "Vout[1]" 36 4850 1300 4940 1380 m3
+port "Voutn[1]" 40 4850 470 4940 550 m3
+port "Vin[0]" 46 -2430 1290 -2350 1360 m1
+port "Vin[1]" 45 -2436 1520 -2428 1610 m1
+port "Vdd" 44 -2400 1740 -2300 1775 m1
+port "Vinj" 12 1820 -300 2020 -50 m2
+port "Vinj" 12 790 -230 821 1860 nw
+port "GND" 43 -660 720 -640 830 m2
+node "m1_n1910_n180#" 0 223.242 -1910 -180 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 62420 1290 0 0 0 0 0 0 0 0
+node "m1_n2436_n180#" 0 101.021 -2436 -180 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 22440 614 0 0 0 0 0 0 0 0
+node "m1_n1910_620#" 1 16.0648 -1910 620 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1000 220 0 0 0 0 0 0 0 0
+node "m1_n2435_604#" 0 97.415 -2435 604 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 22440 614 0 0 0 0 0 0 0 0
+node "m1_n1200_950#" 1 121.181 -1200 950 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11300 620 0 0 0 0 0 0 0 0
+node "m1_n2109_1588#" 0 33.8126 -2109 1588 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4810 278 0 0 0 0 0 0 0 0
+node "a_3122_n196#" 27 1824.78 3122 -196 p 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 53408 1548 45709 1412 407157 10250 0 0 0 0
+node "Vout[2]" 72 259.238 4850 610 m1 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 270052 6142 73500 1120 0 0 0 0 0 0
+node "Voutn[2]" 72 773.99 4850 -190 m1 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 284352 6282 77000 1740 0 0 0 0 0 0
+node "a_332_n196#" 22 1555.56 332 -196 p 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 169568 4504 24297 716 0 0 0 0 0 0
+node "Vout[3]" 75 330.113 4850 290 m3 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 163152 3502 73500 1120 318400 8120 0 0 0 0
+node "Voutn[3]" 76 1010.63 4850 -90 m3 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 255052 5362 102200 2380 296000 7560 0 0 0 0
+node "Vin[2]" 27 1504.98 -2430 145 m1 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 58822 1612 82344 2090 413678 10236 0 0 0 0
+node "Vin[3]" 24 1514.36 -2437 352 m2 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 150376 4172 90733 2470 100950 2450 0 0 0 0
+node "a_3122_824#" 28 1398.57 3122 824 p 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 31971 1058 60384 1820 464494 11790 0 0 0 0
+node "Vout[0]" 71 247.183 4850 1470 m1 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 253832 5824 68400 1100 0 0 0 0 0 0
+node "Voutn[0]" 72 616.083 4850 840 m1 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 265192 6202 80000 1800 0 0 0 0 0 0
+node "a_332_824#" 22 1163.46 332 824 p 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 183968 4522 25899 728 0 0 0 0 0 0
+node "Vout[1]" 75 922.402 4850 1300 m3 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 163152 3504 68400 1100 317600 8100 0 0 0 0
+node "Voutn[1]" 76 949.053 4850 470 m3 0 0 0 0 0 0 0 0 35200 976 26400 776 87200 1272 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 231193 5268 176578 3140 276000 7060 0 0 0 0
+node "Vin[0]" 28 2068.26 -2430 1290 m1 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 55624 1578 101784 2556 387145 10442 0 0 0 0
+node "Vin[1]" 25 1229.1 -2436 1520 m1 0 0 0 0 0 0 0 0 0 0 0 0 107200 1472 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 39898 1412 106243 2898 228347 5614 0 0 0 0
+node "Vdd" 41 1182.99 -2400 1740 m1 0 0 0 0 0 0 0 0 17100 740 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 246170 6050 99200 2640 0 0 0 0 0 0
+node "w_n1716_232#" 4317 187.962 -1716 232 nw 62160 1276 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n2334_689#" 3050 3.79764 -2334 689 nw 1220 162 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n1588_1404#" 18000 2.06501 -1588 1404 nw 648 228 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Vinj" 6809 18543.8 790 -230 nw 5662740 13916 0 0 0 0 0 0 196560 3768 211200 6208 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 764600 13962 887000 9720 358800 6220 0 0 0 0
+node "w_n1716_1362#" 4317 194.197 -1716 1362 nw 62160 1276 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "GND" 453 0 -660 720 m2 0 0 0 0 0 0 0 0 281600 7808 310336 4734 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1494303 19756 898000 10598 491200 9700 0 0 0 0
+cap "Vin[3]" "a_332_n196#" 8.94623
+cap "Vin[3]" "Voutn[1]" 0.203658
+cap "Voutn[3]" "a_332_n196#" 64.3652
+cap "Voutn[3]" "Voutn[1]" 67.0807
+cap "m1_n1910_n180#" "m1_n2436_n180#" 7.29593
+cap "w_n1716_1362#" "m1_n2109_1588#" 1.43248
+cap "Vout[2]" "Vinj" 1284.22
+cap "Vout[0]" "Voutn[2]" 10.5978
+cap "Vin[2]" "m1_n2435_604#" 24.8924
+cap "Voutn[3]" "Vout[1]" 11.0114
+cap "Vin[2]" "m1_n2436_n180#" 20.4762
+cap "Vin[3]" "a_332_824#" 295.621
+cap "Vin[3]" "a_3122_n196#" 58.4867
+cap "a_3122_824#" "Vout[3]" 1.54614
+cap "Voutn[3]" "a_332_824#" 80.8688
+cap "Voutn[3]" "a_3122_n196#" 557.473
+cap "Vin[2]" "Vout[3]" 77.043
+cap "Vout[0]" "Vin[0]" 0.327127
+cap "Vout[0]" "Voutn[1]" 17.1631
+cap "w_n1716_232#" "Vdd" 24.3088
+cap "Vout[3]" "Vinj" 1355.82
+cap "Vout[2]" "Vout[3]" 105.967
+cap "Vout[0]" "Vout[1]" 146.7
+cap "Vdd" "Vin[1]" 202.669
+cap "a_3122_n196#" "Vout[0]" 0.1088
+cap "Voutn[2]" "Vin[0]" 0.277092
+cap "Vout[0]" "Voutn[0]" 441.38
+cap "Vdd" "Vin[0]" 120.136
+cap "Voutn[2]" "Voutn[1]" 115.356
+cap "a_332_n196#" "Vdd" 20.9612
+cap "Vin[1]" "Vin[0]" 693.651
+cap "w_n2334_689#" "Vin[3]" 0.0434854
+cap "Voutn[2]" "Vout[1]" 2.89554
+cap "a_332_n196#" "Vin[1]" 0.0111305
+cap "Vin[3]" "m1_n1200_950#" 30.384
+cap "Vin[1]" "Voutn[1]" 46.3505
+cap "a_3122_n196#" "w_n1716_232#" 8.02949
+cap "Vin[3]" "m1_n1910_620#" 0.540323
+cap "a_332_n196#" "Vin[0]" 0.00829102
+cap "Vin[3]" "m1_n1910_n180#" 12.254
+cap "Vin[0]" "Voutn[1]" 70.3081
+cap "Vdd" "a_332_824#" 112.576
+cap "Vin[1]" "Vout[1]" 0.974203
+cap "a_3122_n196#" "Voutn[2]" 67.6153
+cap "a_3122_n196#" "Vdd" 8.78882
+cap "Vin[3]" "a_3122_824#" 15.8142
+cap "Voutn[2]" "Voutn[0]" 38.5828
+cap "Vin[1]" "a_332_824#" 4.05094
+cap "Vin[0]" "Vout[1]" 53.2689
+cap "w_n1716_1362#" "Vin[3]" 2.89495
+cap "Voutn[3]" "a_3122_824#" 0.744937
+cap "Vin[3]" "Vin[2]" 327.452
+cap "a_3122_n196#" "Vin[1]" 0.0488617
+cap "Voutn[3]" "Vin[2]" 72.5983
+cap "Vin[0]" "a_332_824#" 5.0893
+cap "Voutn[1]" "Vout[1]" 481.499
+cap "a_3122_n196#" "Vin[0]" 0.0114151
+cap "Vin[3]" "Vinj" 0.594451
+cap "a_332_n196#" "a_332_824#" 5.13266
+cap "Vin[0]" "Voutn[0]" 48.0006
+cap "Voutn[1]" "a_332_824#" 59.6665
+cap "a_3122_n196#" "a_332_n196#" 68.6592
+cap "a_3122_n196#" "Voutn[1]" 1.58387
+cap "Voutn[3]" "Vinj" 1512.2
+cap "Voutn[3]" "Vout[2]" 43.6124
+cap "Voutn[1]" "Voutn[0]" 26.5311
+cap "Vout[1]" "a_332_824#" 45.1432
+cap "a_3122_n196#" "Vout[1]" 0.00562481
+cap "Vout[1]" "Voutn[0]" 131.446
+cap "a_3122_824#" "Vout[0]" 50.4553
+cap "Vin[3]" "m1_n2435_604#" 21.9728
+cap "a_3122_n196#" "a_332_824#" 0.0222433
+cap "Vin[3]" "m1_n2436_n180#" 5.22906
+cap "w_n1588_1404#" "Vdd" 0.124681
+cap "Vin[3]" "Vout[3]" 0.800571
+cap "w_n2334_689#" "Vdd" 0.000530554
+cap "w_n1588_1404#" "Vin[1]" 0.474309
+cap "Voutn[3]" "Vout[3]" 539.074
+cap "Vout[0]" "Vinj" 1064.19
+cap "m1_n1910_n180#" "w_n1716_232#" 1.26706
+cap "m1_n1200_950#" "Vdd" 8.81929
+cap "Vout[2]" "Vout[0]" 20.0156
+cap "w_n2334_689#" "Vin[1]" 0.0346096
+cap "m1_n1910_620#" "Vdd" 32.671
+cap "w_n1588_1404#" "Vin[0]" 0.00975411
+cap "m1_n1910_n180#" "Vdd" 6.38109
+cap "Vin[2]" "w_n1716_232#" 2.19708
+cap "a_3122_824#" "Voutn[2]" 52.2836
+cap "a_3122_824#" "Vdd" 109.757
+cap "Vin[2]" "Voutn[2]" 47.9575
+cap "m1_n1910_n180#" "Vin[1]" 0.13748
+cap "Vin[2]" "Vdd" 75.3319
+cap "w_n1716_1362#" "Vdd" 24.7393
+cap "a_3122_824#" "Vin[1]" 165.255
+cap "w_n1716_1362#" "Vin[1]" 15.7781
+cap "Vin[2]" "Vin[1]" 11.2479
+cap "Voutn[2]" "Vinj" 872.304
+cap "a_3122_824#" "Vin[0]" 72.8775
+cap "m1_n1910_n180#" "a_332_n196#" 0.719578
+cap "Vout[2]" "Voutn[2]" 460.537
+cap "w_n1716_1362#" "Vin[0]" 9.29614
+cap "Vin[2]" "Vin[0]" 21.8492
+cap "a_3122_824#" "a_332_n196#" 0.272329
+cap "a_3122_824#" "Voutn[1]" 171.886
+cap "Vin[1]" "Vinj" 2.75264
+cap "m1_n1200_950#" "a_332_824#" 69.0453
+cap "Vin[2]" "a_332_n196#" 22.7659
+cap "Vin[2]" "Voutn[1]" 307.76
+cap "m1_n2109_1588#" "Vdd" 23.0807
+cap "a_3122_824#" "Vout[1]" 433.282
+cap "Vin[0]" "Vinj" 157.448
+cap "a_3122_n196#" "m1_n1910_620#" 0.385095
+cap "m1_n2435_604#" "Vdd" 0.988098
+cap "Vin[2]" "Vout[1]" 12.6405
+cap "a_3122_n196#" "m1_n1910_n180#" 180.173
+cap "a_3122_824#" "a_332_824#" 123.849
+cap "m1_n2109_1588#" "Vin[1]" 3.24944
+cap "a_332_n196#" "Vinj" 12.4073
+cap "Voutn[1]" "Vinj" 1212.23
+cap "a_3122_n196#" "a_3122_824#" 16.0232
+cap "m1_n2435_604#" "Vin[1]" 2.18146
+cap "Vout[2]" "Voutn[1]" 38.1682
+cap "Vin[2]" "a_332_824#" 34.1284
+cap "w_n1716_1362#" "a_3122_n196#" 0.109336
+cap "a_3122_n196#" "Vin[2]" 60.555
+cap "Vout[3]" "Voutn[2]" 66.6356
+cap "m1_n2109_1588#" "Vin[0]" 19.6442
+cap "a_3122_824#" "Voutn[0]" 69.469
+cap "Vout[1]" "Vinj" 956.903
+cap "Vin[2]" "Voutn[0]" 0.962321
+cap "Vout[2]" "Vout[1]" 3.99434
+cap "Vin[3]" "Voutn[3]" 46.6309
+cap "a_332_824#" "Vinj" 12.2752
+cap "a_3122_n196#" "Vinj" 139.028
+cap "a_3122_n196#" "Vout[2]" 45.2123
+cap "Vout[3]" "Vin[0]" 0.0441459
+cap "Voutn[0]" "Vinj" 1147.03
+cap "Vout[2]" "Voutn[0]" 75.1904
+cap "a_332_n196#" "Vout[3]" 45.6042
+cap "Vout[3]" "Voutn[1]" 665.725
+cap "Vout[3]" "Vout[1]" 20.0135
+cap "a_3122_n196#" "m1_n2436_n180#" 1.67758
+cap "a_3122_n196#" "Vout[3]" 59.4431
+cap "Vout[3]" "Voutn[0]" 0.211846
+cap "w_n2334_689#" "Vin[2]" 0.129769
+cap "m1_n1200_950#" "a_3122_824#" 11.1422
+cap "m1_n1910_620#" "a_3122_824#" 0.0744388
+cap "m1_n1910_n180#" "a_3122_824#" 0.115543
+cap "m1_n1910_620#" "Vin[2]" 3.56085
+cap "Vin[3]" "w_n1716_232#" 21.2276
+cap "w_n1716_1362#" "a_3122_824#" 0.449506
+cap "a_3122_824#" "Vin[2]" 380.774
+cap "Vin[3]" "Vdd" 341.037
+cap "Voutn[3]" "Voutn[2]" 91.7485
+cap "Vin[3]" "Vin[1]" 18.0439
+cap "w_n2334_689#" "m1_n2435_604#" 0.703703
+cap "a_3122_824#" "Vinj" 167.282
+cap "Voutn[3]" "Vin[1]" 0.270007
+cap "Vin[2]" "Vinj" 173.607
+cap "Vin[3]" "Vin[0]" 1.56318
+cap "Vin[2]" "Vout[2]" 0.566618
+cap "Voutn[3]" "Vin[0]" 0.347532
+cap "m1_n1910_620#" "m1_n2435_604#" 6.17561
+device msubckt pfet_05v0 4284 -52 4285 -51 l=200 w=300 "Vinj" "Voutn[2]" 400 0 "Vout[2]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 3122 -104 3123 -103 l=200 w=400 "GND" "a_3122_n196#" 400 0 "GND" 400 35200,976 "Vout[2]" 400 35200,976
+device msubckt pfet_05v0 1494 -52 1495 -51 l=200 w=300 "Vinj" "Voutn[3]" 400 0 "Vout[3]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 332 -104 333 -103 l=200 w=400 "GND" "a_332_n196#" 400 0 "GND" 400 35200,976 "Vout[3]" 400 35200,976
+device msubckt pfet_05v0 3754 408 3755 409 l=200 w=300 "Vinj" "Vout[2]" 400 0 "Voutn[2]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 2482 348 2483 349 l=200 w=400 "GND" "Vin[2]" 400 0 "GND" 400 35200,976 "Voutn[2]" 400 35200,976
+device msubckt pfet_05v0 964 408 965 409 l=200 w=300 "Vinj" "Vout[3]" 400 0 "Voutn[3]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 -308 348 -307 349 l=200 w=400 "GND" "Vin[3]" 400 0 "GND" 400 35200,976 "Voutn[3]" 400 35200,976
+device msubckt pfet_05v0 4284 958 4285 959 l=200 w=300 "Vinj" "Voutn[0]" 400 0 "Vout[0]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 3122 916 3123 917 l=200 w=400 "GND" "a_3122_824#" 400 0 "GND" 400 35200,976 "Vout[0]" 400 35200,976
+device msubckt pfet_05v0 1494 958 1495 959 l=200 w=300 "Vinj" "Voutn[1]" 400 0 "Vout[1]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 332 916 333 917 l=200 w=400 "GND" "a_332_824#" 400 0 "GND" 400 35200,976 "Vout[1]" 400 35200,976
+device msubckt pfet_05v0 3754 1428 3755 1429 l=200 w=300 "Vinj" "Vout[0]" 400 0 "Voutn[0]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 2502 1348 2503 1349 l=200 w=400 "GND" "Vin[0]" 400 0 "GND" 400 35200,976 "Voutn[0]" 400 35200,976
+device msubckt pfet_05v0 964 1428 965 1429 l=200 w=300 "Vinj" "Vout[1]" 400 0 "Voutn[1]" 300 26400,776 "Vinj" 300 26400,776
+device msubckt nfet_05v0 -288 1348 -287 1349 l=200 w=400 "GND" "Vin[1]" 400 0 "GND" 400 35200,976 "Voutn[1]" 400 35200,976
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" -2.99639
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 42.0186
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 3.83273
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" 1.14336
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 23.7928
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 15.3179
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 192.783
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 14.9267
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" 0.358614
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 7.77555
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 54.2543
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 24.4679
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" 3.71168
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 42.6325
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 4.86195
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 45.9523
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "Voutn[3]" 0.0604236
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" -6.94763
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" 0.0956388
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 51.0214
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" 0.990052
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 3.84255
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" -1.79484
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" 26.7724
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 173.061
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 4.06403
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" 0.883853
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 0.205063
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" -0.324077
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" 2.51224
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 11.6346
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 29.3399
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 0.0673069
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" -4.08562e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" 0.854571
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" -0.304684
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 6.21551
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 0.0537976
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" 2.11298
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 16.1579
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" -14.3422
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" 18.5777
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "Voutn[1]" 0.0447947
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 8.99699
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" -1.79484
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 17.388
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 161.05
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 140.076
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 4.34
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" 50.7592
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 49.9568
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 46.007
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" 2.05294
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" 1.28327
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "Voutn[1]" 0.00448991
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" 0.0211385
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" 15.8974
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 9.19667
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" 0.106586
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" 1.77062
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 1.41363
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 19.4203
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 0.010987
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" -1.79707
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" -1.54701
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" 15.1566
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" -0.0561821
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" 6.83227
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" 1.69216
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" -1.58983
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 0.00833484
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 0.00435362
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" 3.10006
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" 9.61393
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" 0.0358297
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" 0.000687978
+cap "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" 12.8918
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VNW" -1211.64 -1868 -4534 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100574 -4672 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VNW" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VDD"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VNW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VNW" "w_n1588_1404#"
+merge "w_n1588_1404#" "w_n1716_1362#"
+merge "w_n1716_1362#" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VDD"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VNW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VNW" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VNW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VNW" "w_n1716_232#"
+merge "w_n1716_232#" "w_n2334_689#"
+merge "w_n2334_689#" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VDD" "Vdd"
+merge "Vdd" "m1_n1910_620#"
+merge "m1_n1910_620#" "m1_n2435_604#"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VPW" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VSS" -905.04 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -129426 -3998 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VPW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VSS"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/VSS" "m1_n1200_950#"
+merge "m1_n1200_950#" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VPW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VPW" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VSS"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VPW"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VPW" "GND"
+merge "GND" "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/VSS" "m1_n1910_n180#"
+merge "m1_n1910_n180#" "m1_n2436_n180#"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/I" "Vin[3]" -284.575 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5312 -294 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/I" "Vin[2]" -291.565 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4758 -302 0 0 -57980 -1599 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/I" "Vin[1]" -265.135 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8085 -380 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN" "a_332_n196#" -119.678 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5293 -292 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/I" "m1_n2109_1588#" -316.429 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6450 -460 0 0 -39369 -1007 0 0 0 0
+merge "m1_n2109_1588#" "Vin[0]"
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN" "a_3122_n196#" -319.483 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5628 -302 0 0 -58239 -1600 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN" "a_3122_824#" -194.447 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3381 -260 0 0 -45289 -1291 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN" "a_332_824#" -99.9218 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5829 -308 0 0 0 0 0 0 0 0

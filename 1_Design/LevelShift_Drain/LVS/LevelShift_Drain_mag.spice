@@ -1,0 +1,53 @@
+* NGSPICE file created from LevelShift_Drain.ext - technology: gf180mcuD
+
+.subckt gf180mcu_fd_sc_mcu7t5v0__clkinv_1 I ZN VDD VNW VPW VSS
+X0 ZN I VSS VPW nfet_05v0 ad=0.2112p pd=1.84u as=0.2112p ps=1.84u w=0.48u l=0.6u
+**devattr s=8448,368 d=8448,368
+X1 ZN I VDD VNW pfet_05v0 ad=0.5368p pd=3.32u as=0.5368p ps=3.32u w=1.22u l=0.5u
+**devattr s=21472,664 d=21472,664
+.ends
+
+.subckt LevelShift_Drain Vinj Vout[0] Vout[1] Vout[2] Vout[3] Voutn[0] Voutn[1] Voutn[2]
++ Voutn[3] GND Vdd Vin[1] Vin[0] Vin[3] Vin[2]
+Xgf180mcu_fd_sc_mcu7t5v0__clkinv_1_0 Vin[0] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN
++ Vdd Vdd GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xgf180mcu_fd_sc_mcu7t5v0__clkinv_1_1 Vin[1] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN
++ Vdd Vdd GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xgf180mcu_fd_sc_mcu7t5v0__clkinv_1_2 Vin[3] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN
++ Vdd Vdd GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xgf180mcu_fd_sc_mcu7t5v0__clkinv_1_3 Vin[2] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN
++ Vdd Vdd GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X0 Vout[3] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_2/ZN GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X1 Vinj Vout[2] Voutn[2] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X2 Voutn[1] Vin[1] GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X3 Voutn[2] Vin[2] GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X4 Vout[2] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_3/ZN GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X5 Vinj Vout[1] Voutn[1] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X6 Vout[1] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_1/ZN GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X7 Vinj Vout[0] Voutn[0] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X8 Vinj Voutn[1] Vout[1] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X9 Vinj Voutn[0] Vout[0] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X10 Voutn[0] Vin[0] GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X11 Voutn[3] Vin[3] GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X12 Vinj Vout[3] Voutn[3] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X13 Vinj Voutn[3] Vout[3] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+X14 Vout[0] gf180mcu_fd_sc_mcu7t5v0__clkinv_1_0/ZN GND GND nfet_05v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+**devattr s=35200,976 d=35200,976
+X15 Vinj Voutn[2] Vout[2] Vinj pfet_05v0 ad=0.66p pd=3.88u as=0.66p ps=3.88u w=1.5u l=1u
+**devattr s=26400,776 d=26400,776
+.ends
+

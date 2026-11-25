@@ -1,0 +1,33 @@
+** sch_path: /media/sf_VMShared_PDKs/SWC_Drain.sch
+.subckt SWC_Drain RUN PROG SEL[0] SEL[1] SEL[2] SEL[3] SELN[0] SELN[1] SELN[2] SELN[3] Drainline_Direct Drainline_Indirect VINJ
++ GND Vd_R[0] Vd_R[1] Vd_R[2] Vd_R[3] Vd_P[0] Vd_P[1] Vd_P[2] Vd_P[3]
+*.PININFO RUN:I PROG:I SEL[0:3]:I SELN[0:3]:I Drainline_Direct:B Drainline_Indirect:B VINJ:B GND:B Vd_R[0:3]:B Vd_P[0:3]:B
+M[4] Drainline_Direct SEL[0] net1_3 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[5] Drainline_Direct SEL[1] net1_2 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[6] Drainline_Direct SEL[2] net1_1 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[7] Drainline_Direct SEL[3] net1_0 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[0] Drainline_Direct SELN[0] net1_3 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[1] Drainline_Direct SELN[1] net1_2 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[2] Drainline_Direct SELN[2] net1_1 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[3] Drainline_Direct SELN[3] net1_0 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[8] Vd_R[0] PROG net1_3 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[9] Vd_R[1] PROG net1_2 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[10] Vd_R[2] PROG net1_1 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[11] Vd_R[3] PROG net1_0 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[12] Vd_R[0] RUN net1_3 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[13] Vd_R[1] RUN net1_2 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[14] Vd_R[2] RUN net1_1 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[15] Vd_R[3] RUN net1_0 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[20] Vd_P[0] SEL[0] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[21] Vd_P[1] SEL[1] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[22] Vd_P[2] SEL[2] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[23] Vd_P[3] SEL[3] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[24] Vd_P[0] SELN[0] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[25] Vd_P[1] SELN[1] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[26] Vd_P[2] SELN[2] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[27] Vd_P[3] SELN[3] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[16] Vd_P[0] SEL[0] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[17] Vd_P[1] SEL[1] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[18] Vd_P[2] SEL[2] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[19] Vd_P[3] SEL[3] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+.ends

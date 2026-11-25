@@ -1,0 +1,32 @@
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/LevelShift_Drain/LevelShift_Drain.sch
+.subckt LevelShift_Drain GND VINJ VIN[0] VIN[1] VIN[2] VIN[3] VOUT[0] VOUT[1] VOUT[2] VOUT[3] VOUTN[0] VOUTN[1] VOUTN[2] VOUTN[3]
++ VDD
+*.PININFO GND:B VINJ:B VIN[0:3]:B VOUT[0:3]:B VOUTN[0:3]:B VDD:B
+M3[0] VINJ VOUT[0] VOUTN[0] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[1] VINJ VOUT[1] VOUTN[1] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[2] VINJ VOUT[2] VOUTN[2] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[3] VINJ VOUT[3] VOUTN[3] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[0] VOUT[0] VOUTN[0] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[1] VOUT[1] VOUTN[1] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[2] VOUT[2] VOUTN[2] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[3] VOUT[3] VOUTN[3] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M1[0] VOUTN[0] VIN[0] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[1] VOUTN[1] VIN[1] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[2] VOUTN[2] VIN[2] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[3] VOUTN[3] VIN[3] GND GND nfet_05v0 L=1u W=2u nf=1
+M2[0] GND Vinbar[0] VOUT[0] GND nfet_05v0 L=1u W=2u nf=1
+M2[1] GND Vinbar[1] VOUT[1] GND nfet_05v0 L=1u W=2u nf=1
+M2[2] GND Vinbar[2] VOUT[2] GND nfet_05v0 L=1u W=2u nf=1
+M2[3] GND Vinbar[3] VOUT[3] GND nfet_05v0 L=1u W=2u nf=1
+**** begin user architecture code
+
+
+.include /home/icelab/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice
+XINV_BAR0 VIN[0] Vinbar[0] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR1 VIN[1] Vinbar[1] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR2 VIN[2] Vinbar[2] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR3 VIN[3] Vinbar[3] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+
+**** end user architecture code
+.ends

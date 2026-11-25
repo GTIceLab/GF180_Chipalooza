@@ -1,0 +1,61 @@
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (1)                              |nfet_05v0 (1)                              
+pfet_05v0 (1)                              |pfet_05v0 (1)                              
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+ZN                                         |ZN                                         
+I                                          |I                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_1 and gf180mcu_fd_sc_mcu7t5v0__clkinv_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: LevelShift_Drain                |Circuit 2: LevelShift_Drain                
+-------------------------------------------|-------------------------------------------
+gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (4)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (4)      
+nfet_05v0 (8)                              |nfet_05v0 (8)                              
+pfet_05v0 (8)                              |pfet_05v0 (8)                              
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 19                         |Number of nets: 19                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: LevelShift_Drain                |Circuit 2: LevelShift_Drain                
+-------------------------------------------|-------------------------------------------
+Vinj                                       |VINJ                                       
+Voutn[3]                                   |VOUTN[3]                                   
+Voutn[0]                                   |VOUTN[0]                                   
+Voutn[1]                                   |VOUTN[1]                                   
+Voutn[2]                                   |VOUTN[2]                                   
+Vout[0]                                    |VOUT[0]                                    
+Vout[1]                                    |VOUT[1]                                    
+Vout[2]                                    |VOUT[2]                                    
+Vout[3]                                    |VOUT[3]                                    
+GND                                        |GND                                        
+Vdd                                        |VDD                                        
+Vin[2]                                     |VIN[2]                                     
+Vin[3]                                     |VIN[3]                                     
+Vin[1]                                     |VIN[1]                                     
+Vin[0]                                     |VIN[0]                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes LevelShift_Drain and LevelShift_Drain are equivalent.
+
+Final result: Circuits match uniquely.
+.
