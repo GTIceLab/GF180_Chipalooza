@@ -1,0 +1,41 @@
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Class DAC_Switch (0):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: DAC_Switch                      |Circuit 2: DAC_Switch                      
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0fF (1)                          
+pfet_03v3 (9->3)                           |pfet_03v3 (3)                              
+nfet_03v3 (5->3)                           |nfet_03v3 (3)                              
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DAC_Switch                      |Circuit 2: DAC_Switch                      
+-------------------------------------------|-------------------------------------------
+SEL                                        |SEL                                        
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+Vref                                       |Vref                                       
+Vin                                        |Vin                                        
+DAC_SUM                                    |DAC_SUM                                    
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DAC_Switch and DAC_Switch are equivalent.
+
+Final result: Circuits match uniquely.
+.

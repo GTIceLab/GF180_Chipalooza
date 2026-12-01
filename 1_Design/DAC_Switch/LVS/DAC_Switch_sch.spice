@@ -1,0 +1,11 @@
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sch
+.subckt DAC_Switch DAC_SUM Vin Vref SEL VDD GND
+*.PININFO Vin:I Vref:I SEL:I VDD:B GND:B DAC_SUM:O
+M1 net1 SEL Vref GND nfet_03v3 L=0.28u W=5u nf=2
+M2 Vref SEL_N net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M3 net1 SEL_N Vin GND nfet_03v3 L=0.28u W=5u nf=2
+M4 Vin SEL net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M5 SEL_N SEL GND GND nfet_03v3 L=0.28u W=1.2u nf=2
+M6 VDD SEL SEL_N VDD pfet_03v3 L=0.28u W=2.4u nf=1
+XC1 DAC_SUM net1 cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+.ends

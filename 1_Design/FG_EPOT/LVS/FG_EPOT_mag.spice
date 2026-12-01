@@ -1,0 +1,157 @@
+* NGSPICE file created from FG_EPOT.ext - technology: gf180mcuD
+
+.subckt FG_EPOT Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P Vout
+X0 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X1 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X2 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X3 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X4 Vfg Vg cap_nmos_06v0_b c_width=7.35u c_length=1.65u
+X5 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X6 D_1 Vref V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X7 D_2 Vfg V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X8 D_2 D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X9 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X10 GND D_1 D_1 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X11 V V V VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr d=139672,2894
+X12 D_2 Vfg V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X13 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X14 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X15 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X16 P_D D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X17 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X18 GND D_1 D_1 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X19 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X20 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X21 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X22 Vout GND cap_mim_2f0_m4m5_noshield c_width=37.5u c_length=8u
+X23 Vfg Vout cap_pmos_06v0_b c_width=4.8u c_length=38.05u
+X24 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X25 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X26 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X27 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X28 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X29 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X30 a_n4068_1414# Vsel VINJ VINJ pfet_05v0 ad=0.216p pd=2.04u as=0.792p ps=4.48u w=1.8u l=0.55u
+**devattr s=31680,896 d=8640,408
+X31 D_1 Vref V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X32 GND D_2 D_2 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X33 GND GND GND GND nfet_03v3 ad=2.4024p pd=9.812u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr d=87360,1784
+X34 V Vfg D_2 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X35 V V V VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr d=69836,1447
+X36 GND D_2 P_D GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X37 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X38 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X39 Vout D_1 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X40 GND D_1 Vout GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X41 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X42 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X43 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+**devattr s=83200,1808 d=41600,904
+X44 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X45 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X46 V Vfg D_2 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X47 VDD VDD VDD VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr d=173264,3540
+X48 D_1 Vref V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X49 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X50 Vd_P Vfg a_n4068_1414# VINJ pfet_05v0 ad=0.792p pd=4.48u as=0.216p ps=2.04u w=1.8u l=0.55u
+**devattr s=8640,408 d=31680,896
+X51 GND GND GND GND nfet_03v3 ad=2.4024p pd=9.812u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr d=174720,3568
+X52 VDD VDD VDD VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr d=86632,1770
+X53 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X54 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+**devattr s=41600,904 d=83200,1808
+X55 V Vfg D_2 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X56 Vout D_1 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X57 V Vfg D_2 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X58 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X59 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X60 Vfg VTUN cap_pmos_06v0 c_width=0.45u c_length=0.55u
+X61 D_1 Vref V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X62 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X63 P_D D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X64 GND D_2 P_D GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X65 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X66 D_2 D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X67 GND D_2 D_2 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X68 GND D_1 Vout GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X69 D_1 D_1 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X70 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X71 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X72 D_1 D_1 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+**devattr s=87360,1784 d=87360,1784
+X73 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
+**devattr s=86632,1770 d=86632,1770
+X74 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X75 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+**devattr s=41600,904 d=41600,904
+X76 D_2 Vfg V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+X77 D_2 Vfg V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
+**devattr s=69836,1447 d=69836,1447
+.ends
+
