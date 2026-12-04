@@ -1,0 +1,16 @@
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sch
+.subckt DAC_OTA Vref Vn Ibias RST VDD GND Vout
+*.PININFO Vref:I Vn:I Ibias:I RST:I VDD:B GND:B Vout:O
+M1 net3 Vn net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M2 net3 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M3 net2 Vref net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M4 net1 Ibias VDD VDD pfet_03v3 L=1u W=76.4u nf=1
+M5 net2 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M6 Vout net2 GND GND nfet_03v3 L=.5u W=48u nf=1
+M7 Vout Ibias VDD VDD pfet_03v3 L=1u W=9.55u nf=1 m=20
+M8 Ibias Ibias VDD VDD pfet_03v3 L=1u W=15.28u nf=1
+XC1 Vout net4 cap_mim_2f0fF c_width=11e-6 c_length=11e-6
+M9 ccr RST net4 GND nfet_03v3 L=.28u W=2u nf=1
+XC2 Vout ccr cap_mim_2f0fF c_width=25e-6 c_length=25e-6
+XR2 net2 net4 GND ppolyf_u_1k r_width=1.7e-6 r_length=3e-6
+.ends

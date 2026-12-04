@@ -1,0 +1,136 @@
+* NGSPICE file created from DAC_OTA.ext - technology: gf180mcuD
+
+.subckt DAC_OTA Vref Vn Ibias RST Vout VDD GND
+X0 V Ibias VDD VDD pfet_03v3 ad=2.09354p pd=8.77168u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X1 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X2 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X3 a_605_103# a_5691_n1101# GND ppolyf_u_1k r_width=1.7u r_length=3u
+X4 GND a_605_103# Vout GND nfet_03v3 ad=2.40451p pd=10.46986u as=2.08p ps=8.52u w=8u l=0.5u
+**devattr s=83200,1704 d=83200,1704
+X5 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X6 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X7 a_117_103# Vn V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X8 Ibias Ibias VDD VDD pfet_03v3 ad=1.9864p pd=8.16u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X9 VDD Ibias V VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.09354p ps=8.77168u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X10 V Vref a_605_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X11 a_605_103# Vref V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X12 a_605_103# a_117_103# GND GND nfet_03v3 ad=1.495p pd=6.27u as=1.72824p ps=7.52521u w=5.75u l=1u
+**devattr s=59800,1254 d=59800,1254
+X13 Vout a_605_103# GND GND nfet_03v3 ad=2.08p pd=8.52u as=2.40451p ps=10.46986u w=8u l=0.5u
+**devattr s=83200,1704 d=83200,1704
+X14 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=134464,3232 d=79456,1632
+X15 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X16 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X17 VDD Ibias V VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.09354p ps=8.77168u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X18 a_605_103# Vref V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X19 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X20 GND a_605_103# Vout GND nfet_03v3 ad=2.40451p pd=10.46986u as=2.08p ps=8.52u w=8u l=0.5u
+**devattr s=83200,1704 d=83200,1704
+X21 V Vref a_605_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X22 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X23 VDD Ibias V VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.09354p ps=8.77168u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X24 a_117_103# Vn V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=139040,3336 d=82160,1684
+X25 V Vref a_605_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X26 GND a_117_103# a_117_103# GND nfet_03v3 ad=1.72824p pd=7.52521u as=2.53p ps=12.38u w=5.75u l=1u
+**devattr s=101200,2476 d=59800,1254
+X27 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X28 V Ibias VDD VDD pfet_03v3 ad=2.09354p pd=8.77168u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X29 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X30 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X31 V Vref a_605_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X32 VDD Ibias V VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.09354p ps=8.77168u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X33 a_117_103# Vn V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X34 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X35 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X36 V Ibias VDD VDD pfet_03v3 ad=2.09354p pd=8.77168u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X37 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X38 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X39 V Vn a_117_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X40 a_117_103# Vn V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X41 a_605_103# Vref V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X42 VDD Ibias V VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.09354p ps=8.77168u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X43 Vout a_605_103# GND GND nfet_03v3 ad=2.08p pd=8.52u as=2.40451p ps=10.46986u w=8u l=0.5u
+**devattr s=140800,3376 d=83200,1704
+X44 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=134464,3232
+X45 a_605_103# Vref V VDD pfet_03v3 ad=2.054p pd=8.42u as=2.16479p ps=9.0702u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X46 V Vn a_117_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X47 a_117_103# a_117_103# GND GND nfet_03v3 ad=2.53p pd=12.38u as=1.72824p ps=7.52521u w=5.75u l=1u
+**devattr s=59800,1254 d=101200,2476
+X48 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X49 V Ibias VDD VDD pfet_03v3 ad=2.09354p pd=8.77168u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X50 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X51 GND a_605_103# Vout GND nfet_03v3 ad=2.40451p pd=10.46986u as=2.08p ps=8.52u w=8u l=0.5u
+**devattr s=83200,1704 d=140800,3376
+X52 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X53 V Ibias VDD VDD pfet_03v3 ad=2.09354p pd=8.77168u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X54 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X55 Vout a_5691_n1101# cap_mim_2f0_m4m5_noshield c_width=11u c_length=11u
+X56 V Vn a_117_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=82160,1684
+X57 V Vn a_117_103# VDD pfet_03v3 ad=2.16479p pd=9.0702u as=2.054p ps=8.42u w=7.9u l=0.7u
+**devattr s=82160,1684 d=139040,3336
+X58 VDD Ibias Ibias VDD pfet_03v3 ad=2.02357p pd=8.37622u as=1.9864p ps=8.16u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X59 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X60 Vout a_6580_n1085# cap_mim_2f0_m4m5_noshield c_width=25u c_length=25u
+X61 GND a_117_103# a_605_103# GND nfet_03v3 ad=1.72824p pd=7.52521u as=1.495p ps=6.27u w=5.75u l=1u
+**devattr s=59800,1254 d=59800,1254
+X62 Vout a_605_103# GND GND nfet_03v3 ad=2.08p pd=8.52u as=2.40451p ps=10.46986u w=8u l=0.5u
+**devattr s=83200,1704 d=83200,1704
+X63 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X64 VDD Ibias Vout VDD pfet_03v3 ad=2.02357p pd=8.37622u as=2.04141p ps=8.48u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X65 Vout Ibias VDD VDD pfet_03v3 ad=2.04141p pd=8.48u as=2.02357p ps=8.37622u w=7.64u l=1u
+**devattr s=79456,1632 d=79456,1632
+X66 a_6580_n1085# RST a_5691_n1101# GND nfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=0.28u
+**devattr s=35200,976 d=35200,976
+.ends
+

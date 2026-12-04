@@ -1,0 +1,214 @@
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Circuit 1 cell ppolyf_u_1k and Circuit 2 cell ppolyf_u_1k are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k                     |Circuit 2: ppolyf_u_1k                     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k and ppolyf_u_1k are equivalent.
+
+Circuit 1 cell cap_nmos_06v0_b and Circuit 2 cell cap_nmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
+
+Circuit 1 cell cap_pmos_06v0_b and Circuit 2 cell cap_pmos_06v0_b are black boxes.
+Warning: Equate pins:  cell cap_pmos_06v0_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_pmos_06v0_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_pmos_06v0_b                 |Circuit 2: cap_pmos_06v0_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_pmos_06v0_b and cap_pmos_06v0_b are equivalent.
+
+Circuit 1 cell cap_pmos_06v0 and Circuit 2 cell cap_pmos_06v0 are black boxes.
+Warning: Equate pins:  cell cap_pmos_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_pmos_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_pmos_06v0                   |Circuit 2: cap_pmos_06v0                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_pmos_06v0 and cap_pmos_06v0 are equivalent.
+
+Class DAC_Switch (0):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: DAC_Switch                      |Circuit 2: DAC_Switch                      
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0fF (1)                          
+pfet_03v3 (9->3)                           |pfet_03v3 (3)                              
+nfet_03v3 (5->3)                           |nfet_03v3 (3)                              
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DAC_Switch                      |Circuit 2: DAC_Switch                      
+-------------------------------------------|-------------------------------------------
+SEL                                        |SEL                                        
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+Vref                                       |Vref                                       
+Vin                                        |Vin                                        
+DAC_SUM                                    |DAC_SUM                                    
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DAC_Switch and DAC_Switch are equivalent.
+
+Class DAC_OTA (0):  Merged 55 parallel devices.
+Subcircuit summary:
+Circuit 1: DAC_OTA                         |Circuit 2: DAC_OTA                         
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (53->5)                          |pfet_03v3 (24->5)                          
+ppolyf_u_1k (1)                            |ppolyf_u_1k (1)                            
+nfet_03v3 (11->4)                          |nfet_03v3 (4)                              
+cap_mim_2f0_m4m5_noshield (2)              |cap_mim_2f0fF (2)                          
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DAC_OTA                         |Circuit 2: DAC_OTA                         
+-------------------------------------------|-------------------------------------------
+Vref                                       |Vref                                       
+Vn                                         |Vn                                         
+RST                                        |RST                                        
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+Ibias                                      |Ibias                                      
+Vout                                       |Vout                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DAC_OTA and DAC_OTA are equivalent.
+
+Cell FG_EPOT (0) disconnected node: w_n14867_n400#
+Class FG_EPOT (0):  Merged 60 parallel devices.
+Class FG_EPOT (1):  Merged 3 parallel devices.
+Cell FG_EPOT (0) disconnected node: w_n14867_n400#
+Subcircuit summary:
+Circuit 1: FG_EPOT                         |Circuit 2: FG_EPOT                         
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (26->3)                          |pfet_03v3 (4->3)                           
+cap_nmos_06v0_b (1)                        |cap_nmos_06v0_b (1)                        
+pfet_05v0 (30->6)                          |pfet_05v0 (7->6)                           
+nfet_03v3 (18->5)                          |nfet_03v3 (6->5)                           
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0fF (1)                          
+cap_pmos_06v0_b (1)                        |cap_pmos_06v0_b (1)                        
+cap_pmos_06v0 (1)                          |cap_pmos_06v0 (1)                          
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 16                         |Number of nets: 16                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: FG_EPOT                         |Circuit 2: FG_EPOT                         
+-------------------------------------------|-------------------------------------------
+VINJ                                       |VINJ                                       
+Vref                                       |Vref                                       
+Vbias                                      |Vbias                                      
+Vd_P                                       |Vd_P                                       
+Vsel                                       |Vsel                                       
+Vg                                         |Vg                                         
+VTUN                                       |VTUN                                       
+Vout                                       |Vout                                       
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+w_n14867_n400#                             |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes FG_EPOT and FG_EPOT are equivalent.
+
+Subcircuit summary:
+Circuit 1: CDAC                            |Circuit 2: CDAC                            
+-------------------------------------------|-------------------------------------------
+DAC_Switch (12)                            |DAC_Switch (12)                            
+DAC_OTA (1)                                |DAC_OTA (1)                                
+FG_EPOT (12)                               |FG_EPOT (12)                               
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 26                      |Number of devices: 26                      
+Number of nets: 48                         |Number of nets: 48                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: CDAC                            |Circuit 2: CDAC                            
+-------------------------------------------|-------------------------------------------
+Vg                                         |Vg                                         
+Vbias                                      |Vbias                                      
+Vsel                                       |Vsel                                       
+VINJ                                       |VINJ                                       
+VTUN                                       |VTUN                                       
+Vd_P<9>                                    |Vd_P[9]                                    
+Vd_P<8>                                    |Vd_P[8]                                    
+Vd_P<7>                                    |Vd_P[7]                                    
+Vd_P<6>                                    |Vd_P[6]                                    
+Vd_P<5>                                    |Vd_P[5]                                    
+Vd_P<4>                                    |Vd_P[4]                                    
+Vd_P<3>                                    |Vd_P[3]                                    
+Vd_P<2>                                    |Vd_P[2]                                    
+Vd_P<1>                                    |Vd_P[1]                                    
+Vd_P<0>                                    |Vd_P[0]                                    
+Vd_P<11>                                   |Vd_P[11]                                   
+Vd_P<10>                                   |Vd_P[10]                                   
+SEL<1>                                     |SEL[1]                                     
+SEL<0>                                     |SEL[0]                                     
+SEL<11>                                    |SEL[11]                                    
+SEL<10>                                    |SEL[10]                                    
+SEL<9>                                     |SEL[9]                                     
+SEL<8>                                     |SEL[8]                                     
+SEL<7>                                     |SEL[7]                                     
+SEL<6>                                     |SEL[6]                                     
+SEL<5>                                     |SEL[5]                                     
+SEL<4>                                     |SEL[4]                                     
+SEL<3>                                     |SEL[3]                                     
+SEL<2>                                     |SEL[2]                                     
+DAC_OTA_Bias                               |DAC_OTA_Bias                               
+GND                                        |GND                                        
+Vref                                       |Vref                                       
+VDD                                        |VDD                                        
+RST                                        |RST                                        
+Vout                                       |Vout                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CDAC and CDAC are equivalent.
+
+Final result: Circuits match uniquely.
+.

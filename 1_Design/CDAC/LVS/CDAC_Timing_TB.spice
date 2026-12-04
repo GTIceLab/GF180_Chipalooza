@@ -1,0 +1,240 @@
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/CDAC/Testbenches/CDAC_Timing_TB.sch
+.subckt CDAC_Timing_TB
+
+x1[11] Vg Vref Vbias Vsel EREF[11] Vd_P[11] VDD GND VINJ VTUN FG_EPOT
+x1[10] Vg Vref Vbias Vsel EREF[10] Vd_P[10] VDD GND VINJ VTUN FG_EPOT
+x1[9] Vg Vref Vbias Vsel EREF[9] Vd_P[9] VDD GND VINJ VTUN FG_EPOT
+x1[8] Vg Vref Vbias Vsel EREF[8] Vd_P[8] VDD GND VINJ VTUN FG_EPOT
+x1[7] Vg Vref Vbias Vsel EREF[7] Vd_P[7] VDD GND VINJ VTUN FG_EPOT
+x1[6] Vg Vref Vbias Vsel EREF[6] Vd_P[6] VDD GND VINJ VTUN FG_EPOT
+x1[5] Vg Vref Vbias Vsel EREF[5] Vd_P[5] VDD GND VINJ VTUN FG_EPOT
+x1[4] Vg Vref Vbias Vsel EREF[4] Vd_P[4] VDD GND VINJ VTUN FG_EPOT
+x1[3] Vg Vref Vbias Vsel EREF[3] Vd_P[3] VDD GND VINJ VTUN FG_EPOT
+x1[2] Vg Vref Vbias Vsel EREF[2] Vd_P[2] VDD GND VINJ VTUN FG_EPOT
+x1[1] Vg Vref Vbias Vsel EREF[1] Vd_P[1] VDD GND VINJ VTUN FG_EPOT
+x1[0] Vg Vref Vbias Vsel EREF[0] Vd_P[0] VDD GND VINJ VTUN FG_EPOT
+x2[11] DAC_SUM EREF[11] Vref SEL[11] VDD GND DAC_Switch
+x2[10] DAC_SUM EREF[10] Vref SEL[10] VDD GND DAC_Switch
+x2[9] DAC_SUM EREF[9] Vref SEL[9] VDD GND DAC_Switch
+x2[8] DAC_SUM EREF[8] Vref SEL[8] VDD GND DAC_Switch
+x2[7] DAC_SUM EREF[7] Vref SEL[7] VDD GND DAC_Switch
+x2[6] DAC_SUM EREF[6] Vref SEL[6] VDD GND DAC_Switch
+x2[5] DAC_SUM EREF[5] Vref SEL[5] VDD GND DAC_Switch
+x2[4] DAC_SUM EREF[4] Vref SEL[4] VDD GND DAC_Switch
+x2[3] DAC_SUM EREF[3] Vref SEL[3] VDD GND DAC_Switch
+x2[2] DAC_SUM EREF[2] Vref SEL[2] VDD GND DAC_Switch
+x2[1] DAC_SUM EREF[1] Vref SEL[1] VDD GND DAC_Switch
+x2[0] DAC_SUM EREF[0] Vref SEL[0] VDD GND DAC_Switch
+I1 Vbias 0 30u
+M10 Vbias Vbias VINJ VINJ pfet_05v0 L=1.5u W=40u nf=1
+x3 Vref DAC_SUM Ibias RST VDD GND Vout DAC_OTA
+M1 DAC_SUM RST Vout GND nfet_03v3 L=0.28u W=4u nf=1
+**** begin user architecture code
+
+.include /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+.lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice cap_mim
+.lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
+*.lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice moscap_typical
+.lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
+* .lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_statistical
+* .lib /home/icelab/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice moscap_typical
+
+
+.subckt cap_pmos_06v0_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+.subckt cap_nmos_06v0_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+.subckt cap_pmos_06v0 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+
+
+** ================= design point =================
+.param Vref_val=0.25
+.param Trst=4u
+.param tol=244u
+
+** ================= supplies and lines, ramped from 0 =================
+VDD  VDD  0 PWL(0 0 1u 2.5)
+VINJ VINJ 0 PWL(0 0 1u 2.5)
+Vsel Vsel 0 PWL(0 0 1u 2.5)
+VTUN VTUN 0 0
+Vg   Vg   0 0
+Vref Vref 0 PWL(0 0 1u {Vref_val})
+VdP0  Vd_P[0]  0 PWL(0 0 1u 2.5)
+VdP1  Vd_P[1]  0 PWL(0 0 1u 2.5)
+VdP2  Vd_P[2]  0 PWL(0 0 1u 2.5)
+VdP3  Vd_P[3]  0 PWL(0 0 1u 2.5)
+VdP4  Vd_P[4]  0 PWL(0 0 1u 2.5)
+VdP5  Vd_P[5]  0 PWL(0 0 1u 2.5)
+VdP6  Vd_P[6]  0 PWL(0 0 1u 2.5)
+VdP7  Vd_P[7]  0 PWL(0 0 1u 2.5)
+VdP8  Vd_P[8]  0 PWL(0 0 1u 2.5)
+VdP9  Vd_P[9]  0 PWL(0 0 1u 2.5)
+VdP10 Vd_P[10] 0 PWL(0 0 1u 2.5)
+VdP11 Vd_P[11] 0 PWL(0 0 1u 2.5)
+
+** ================= DAC opamp bias =================
+Ibias Ibias 0 PWL(0 0 1u 8u)
+
+** ================= SEL: all released; bit 11 asserts at 5u, releases at 5.5u =================
+VS0  SEL[0]  0 0
+VS1  SEL[1]  0 0
+VS2  SEL[2]  0 0
+VS3  SEL[3]  0 0
+VS4  SEL[4]  0 0
+VS5  SEL[5]  0 0
+VS6  SEL[6]  0 0
+VS7  SEL[7]  0 0
+VS8  SEL[8]  0 0
+VS9  SEL[9]  0 0
+VS10 SEL[10] 0 0
+VS11 SEL[11] 0 PWL(0 0 5u 0 5.001u 2.5 5.5u 2.5 5.501u 0)
+
+** ================= Cfb = 2 MIM units; reset: RST 2.5 V until Trst =================
+XCfb1 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+XCfb2 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+VRST RST 0 PWL(0 2.5 {Trst} 2.5 {Trst+10n} 0)
+
+
+** ================= injection currents (A), 1 us pulse -> Q = I * 1us (linear caps) =================
+.param I0=63.392n  I1=63.786n  I2=64.572n  I3=66.146n
+.param I4=69.291n  I5=75.581n  I6=88.155n  I7=113.292n
+.param I8=163.538n I9=263.994n I10=464.886n I11=867.122n
+
+Iinj0  x1[0].vfg  0 PWL(0 0 1.5u 0 1.52u {I0}  2.5u {I0}  2.52u 0)
+Iinj1  x1[1].vfg  0 PWL(0 0 1.5u 0 1.52u {I1}  2.5u {I1}  2.52u 0)
+Iinj2  x1[2].vfg  0 PWL(0 0 1.5u 0 1.52u {I2}  2.5u {I2}  2.52u 0)
+Iinj3  x1[3].vfg  0 PWL(0 0 1.5u 0 1.52u {I3}  2.5u {I3}  2.52u 0)
+Iinj4  x1[4].vfg  0 PWL(0 0 1.5u 0 1.52u {I4}  2.5u {I4}  2.52u 0)
+Iinj5  x1[5].vfg  0 PWL(0 0 1.5u 0 1.52u {I5}  2.5u {I5}  2.52u 0)
+Iinj6  x1[6].vfg  0 PWL(0 0 1.5u 0 1.52u {I6}  2.5u {I6}  2.52u 0)
+Iinj7  x1[7].vfg  0 PWL(0 0 1.5u 0 1.52u {I7}  2.5u {I7}  2.52u 0)
+Iinj8  x1[8].vfg  0 PWL(0 0 1.5u 0 1.52u {I8}  2.5u {I8}  2.52u 0)
+Iinj9  x1[9].vfg  0 PWL(0 0 1.5u 0 1.52u {I9}  2.5u {I9}  2.52u 0)
+Iinj10 x1[10].vfg 0 PWL(0 0 1.5u 0 1.52u {I10} 2.5u {I10} 2.52u 0)
+Iinj11 x1[11].vfg 0 PWL(0 0 1.5u 0 1.52u {I11} 2.5u {I11} 2.52u 0)
+
+** ================= plain-named copies for .control =================
+Eer11 er11 0 EREF[11] 0 1
+Esel11 s11 0 SEL[11] 0 1
+
+** ================= linear MOS-cap stand-ins (comment out moscap_typical) =================
+.subckt cap_pmos_06v0_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+.subckt cap_nmos_06v0_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+.subckt cap_pmos_06v0 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+C1 1 2 {c_length*c_width*2.19e-3}
+.ends
+
+.options method=gear gmin=1e-24 reltol=1e-5
+
+.control
+  tran 0.05n 6.2u 0 0.1n
+
+  ** ---------- assert: bit 11 plate EREF[11] -> Vref at 5u (opamp slews up ~1 V) ----------
+  meas tran va_init  FIND v(Vout) AT=4.99u
+  meas tran va_final FIND v(Vout) AT=5.49u
+  let a_step = va_final - va_init
+  let a_err  = abs(v(Vout) - va_final)
+  meas tran ta_cross WHEN a_err=244e-6 FALL=LAST FROM=5u TO=5.49u
+  let ta_settle = (ta_cross - 5u) * 1e9
+  let v10a = va_init + 0.1*a_step
+  let v90a = va_init + 0.9*a_step
+  meas tran t_rise TRIG v(Vout) VAL=$&v10a TD=5u RISE=1 TARG v(Vout) VAL=$&v90a TD=5u RISE=1
+
+  ** ---------- release: plate back onto EREF[11] at 5.5u (opamp + EPOT recovery) ----------
+  meas tran vr_final FIND v(Vout) AT=6.19u
+  let r_step = vr_final - va_final
+  let r_err  = abs(v(Vout) - vr_final)
+  meas tran tr_cross WHEN r_err=244e-6 FALL=LAST FROM=5.5u TO=6.19u
+  let tr_settle = (tr_cross - 5.5u) * 1e9
+  let v90r = va_final + 0.1*r_step
+  let v10r = va_final + 0.9*r_step
+  meas tran t_fall TRIG v(Vout) VAL=$&v90r TD=5.5u FALL=1 TARG v(Vout) VAL=$&v10r TD=5.5u FALL=1
+
+  let t_rise_ns = t_rise * 1e9
+  let t_fall_ns = t_fall * 1e9
+  echo ASSERT_step_V settle_halfLSB_ns rise_10_90_ns
+  echo $&a_step $&ta_settle $&t_rise_ns
+  echo RELEASE_step_V settle_halfLSB_ns fall_10_90_ns
+  echo $&r_step $&tr_settle $&t_fall_ns
+
+  plot v(Vout) xlimit 4.98u 5.2u
+  plot v(Vout) xlimit 5.48u 5.7u
+  plot v(er11) v(s11) xlimit 4.98u 5.7u
+.endc
+
+
+**** end user architecture code
+.ends
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym # of pins=17
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sch
+.subckt FG_EPOT Vg Vref Vbias Vsel Vout Vd_P VDD GND VINJ VTUN
+*.PININFO Vref:I VDD:B GND:B Vbias:I Vout:O VINJ:B Vsel:I Vd_P:O Vg:I VTUN:B
+M4 D_2 Vfg V VDD pfet_05v0 L=.6u W=53.72u nf=1
+M5 D_1 Vref V VDD pfet_05v0 L=.6u W=53.72u nf=1
+M6 D_2 D_2 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M8 P_D P_D VDD VDD pfet_03v3 L=.9u W=99.96u nf=1
+M9 Vout P_D VDD VDD pfet_03v3 L=.9u W=99.96u nf=1
+M7 V Vbias VDD VDD pfet_05v0 L=1.5u W=40u nf=1
+M1 D_1 D_1 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M2 Vout D_1 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M3 P_D D_2 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M10 Vd_P Vfg net1 VINJ pfet_05v0 L=.55u W=1.8u nf=1
+M11 net1 Vsel VINJ VINJ pfet_05v0 L=.55u W=1.8u nf=1
+XC1 Vfg Vg cap_nmos_06v0_b c_width=7.35e-6 c_length=1.65e-6
+M14 V V V VDD pfet_05v0 L=.6u W=6.715u nf=1
+M12 V V V VDD pfet_05v0 L=.6u W=6.715u nf=1
+M13 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
+M15 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
+M16 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
+M17 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
+XC3 Vfg VTUN cap_pmos_06v0 c_width=.45e-6 c_length=.55e-6
+XC4 Vout GND cap_mim_2f0fF c_width=37.5e-6 c_length=8e-6
+XC2 Vfg Vout cap_pmos_06v0_b c_width=4.8e-6 c_length=38.05e-6
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym # of pins=8
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sch
+.subckt DAC_Switch DAC_SUM Vin Vref SEL VDD GND
+*.PININFO Vin:I Vref:I SEL:I VDD:B GND:B DAC_SUM:O
+M1 net1 SEL Vref GND nfet_03v3 L=0.28u W=5u nf=2
+M2 Vref SEL_N net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M3 net1 SEL_N Vin GND nfet_03v3 L=0.28u W=5u nf=2
+M4 Vin SEL net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M5 SEL_N SEL GND GND nfet_03v3 L=0.28u W=1.2u nf=1
+M6 SEL_N SEL VDD VDD pfet_03v3 L=0.28u W=2.4u nf=1
+XC1 DAC_SUM net1 cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sym # of pins=7
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sch
+.subckt DAC_OTA Vref Vn Ibias RST VDD GND Vout
+*.PININFO Vref:I Vn:I Ibias:I RST:I VDD:B GND:B Vout:O
+M1 net3 Vn net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M2 net3 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M3 net2 Vref net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M4 net1 Ibias VDD VDD pfet_03v3 L=1u W=76.4u nf=1
+M5 net2 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M6 Vout net2 GND GND nfet_03v3 L=.5u W=48u nf=1
+M7 Vout Ibias VDD VDD pfet_03v3 L=1u W=9.55u nf=1 m=20
+M8 Ibias Ibias VDD VDD pfet_03v3 L=1u W=15.28u nf=1
+XC1 Vout net4 cap_mim_2f0fF c_width=11e-6 c_length=11e-6
+M9 ccr RST net4 GND nfet_03v3 L=.28u W=2u nf=1
+XC2 Vout ccr cap_mim_2f0fF c_width=25e-6 c_length=25e-6
+XR2 net2 net4 GND ppolyf_u_1k r_width=1.7e-6 r_length=3e-6
+.ends
+

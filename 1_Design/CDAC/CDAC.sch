@@ -30,6 +30,25 @@ N -40 -10 -10 -10 {lab=Vref}
 N 510 0 550 0 {lab=DAC_SUM}
 N 510 -60 550 -60 {lab=SEL[11:0]}
 N 270 -20 320 -20 {lab=Vi[11:0]}
+N 550 -0 630 0 {lab=DAC_SUM}
+N 630 -30 630 -0 {lab=DAC_SUM}
+N 630 -30 670 -30 {lab=DAC_SUM}
+N 660 -50 670 -50 {lab=Vref}
+N 660 -90 660 -50 {lab=Vref}
+N 640 -10 670 -10 {lab=DAC_OTA_Bias}
+N 640 -10 640 40 {lab=DAC_OTA_Bias}
+N 650 10 670 10 {lab=RST}
+N 650 10 650 40 {lab=RST}
+N 970 -50 1000 -50 {lab=VDD}
+N 970 -30 1000 -30 {lab=GND}
+N 970 -10 1000 -10 {lab=Vout}
+N 1000 -10 1060 -10 {lab=Vout}
+N 840 -200 840 -180 {lab=GND}
+N 840 -260 840 -240 {lab=RST}
+N 870 -200 1040 -200 {lab=Vout}
+N 1040 -200 1040 -10 {lab=Vout}
+N 630 -200 810 -200 {lab=DAC_SUM}
+N 630 -200 630 -30 {lab=DAC_SUM}
 C {GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym} 140 -30 0 0 {name=x1[11:0]}
 C {GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym} 450 30 0 0 {name=x2[11:0]}
 C {lab_wire.sym} 10 -140 3 0 {name=p1 sig_type=std_logic lab=VINJ}
@@ -54,7 +73,32 @@ C {ipin.sym} -230 -70 0 0 {name=p19 lab=Vsel}
 C {ipin.sym} -230 -50 0 0 {name=p20 lab=Vg}
 C {ipin.sym} -230 -30 0 0 {name=p21 lab=Vbias}
 C {iopin.sym} -250 -110 0 0 {name=p22 lab=Vd_P[11:0]}
-C {opin.sym} -250 10 0 0 {name=p23 lab=DAC_SUM}
 C {ipin.sym} -230 -10 0 0 {name=p24 lab=SEL[11:0]}
 C {lab_wire.sym} 550 -60 0 1 {name=p25 sig_type=std_logic lab=SEL[11:0]}
 C {lab_wire.sym} 280 -20 1 1 {name=p26 sig_type=std_logic lab=Vi[11:0]}
+C {GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sym} 820 -20 0 0 {name=x1}
+C {lab_wire.sym} 660 -90 3 1 {name=p27 sig_type=std_logic lab=Vref}
+C {lab_wire.sym} 1000 -50 0 1 {name=p28 sig_type=std_logic lab=VDD}
+C {lab_wire.sym} 1000 -30 0 1 {name=p29 sig_type=std_logic lab=GND}
+C {ipin.sym} -230 10 0 0 {name=p30 lab=DAC_OTA_Bias}
+C {lab_wire.sym} 640 40 3 0 {name=p31 sig_type=std_logic lab=DAC_OTA_Bias}
+C {lab_wire.sym} 650 40 1 1 {name=p32 sig_type=std_logic lab=RST}
+C {ipin.sym} -230 30 0 0 {name=p33 lab=RST}
+C {lab_wire.sym} 1060 -10 0 1 {name=p23 sig_type=std_logic lab=Vout}
+C {opin.sym} -250 50 0 0 {name=p34 lab=Vout}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/nfet_03v3.sym} 840 -220 3 1 {name=M1
+L=0.28u
+W=4u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_03v3
+spiceprefix=X
+}
+C {lab_wire.sym} 840 -180 2 0 {name=p35 sig_type=std_logic lab=GND}
+C {lab_wire.sym} 840 -260 0 0 {name=p36 sig_type=std_logic lab=RST}
