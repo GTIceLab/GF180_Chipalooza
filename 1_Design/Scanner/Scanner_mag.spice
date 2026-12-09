@@ -1,0 +1,111 @@
+* NGSPICE file created from Scanner.ext - technology: gf180mcuD
+
+.subckt gf180mcu_fd_sc_mcu7t5v0__inv_1 I ZN VDD VNW VPW VSS
+X0 ZN I VSS VPW nfet_05v0 ad=0.3608p pd=2.52u as=0.3608p ps=2.52u w=0.82u l=0.6u
+**devattr s=14432,504 d=14432,504
+X1 ZN I VDD VNW pfet_05v0 ad=0.5368p pd=3.32u as=0.5368p ps=3.32u w=1.22u l=0.5u
+**devattr s=21472,664 d=21472,664
+.ends
+
+.subckt gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 D RN CLK Q VDD VNW VPW VSS
+X0 VSS CLK a_36_151# VPW nfet_05v0 ad=0.16266p pd=1.30073u as=0.1782p ps=1.69u w=0.405u l=0.6u
+**devattr s=7128,338 d=4212,185
+X1 VSS RN a_1456_156# VPW nfet_05v0 ad=0.14459p pd=1.1562u as=43.2f ps=0.6u w=0.36u l=0.6u
+**devattr s=1728,120 d=8064,296
+X2 Q a_2665_112# VDD VNW pfet_05v0 ad=0.5346p pd=3.31u as=0.5096p ps=3.04812u w=1.215u l=0.5u
+**devattr s=21384,662 d=21384,662
+X3 a_796_472# D VSS VPW nfet_05v0 ad=93.59999f pd=0.88u as=0.14459p ps=1.1562u w=0.36u l=0.6u
+**devattr s=6336,320 d=3744,176
+X4 VSS a_2665_112# a_2560_156# VPW nfet_05v0 ad=0.14459p pd=1.1562u as=94.5f ps=0.885u w=0.36u l=0.6u
+**devattr s=3780,177 d=4896,208
+X5 a_2665_112# a_2248_156# a_3041_156# VPW nfet_05v0 ad=0.176p pd=1.68u as=0.14105p ps=1.15789u w=0.4u l=0.6u
+**devattr s=5360,220 d=7040,336
+X6 a_1000_472# a_448_472# a_796_472# VNW pfet_05v0 ad=0.2028p pd=1.3u as=0.2028p ps=1.3u w=0.78u l=0.5u
+**devattr s=8112,260 d=8112,260
+X7 a_2248_156# a_36_151# a_1308_423# VNW pfet_05v0 ad=0.25376p pd=1.51u as=0.2424p ps=1.465u w=0.505u l=0.5u
+**devattr s=9696,293 d=10150,302
+X8 a_2248_156# a_448_472# a_1308_423# VPW nfet_05v0 ad=0.2007p pd=1.475u as=0.2007p ps=1.475u w=0.36u l=0.6u
+**devattr s=8028,295 d=8028,295
+X9 VDD CLK a_36_151# VNW pfet_05v0 ad=0.3628p pd=2.17006u as=0.3806p ps=2.61u w=0.865u l=0.5u
+**devattr s=15224,522 d=8996,277
+X10 a_1456_156# a_1308_423# a_1288_156# VPW nfet_05v0 ad=43.2f pd=0.6u as=43.2f ps=0.6u w=0.36u l=0.6u
+**devattr s=1728,120 d=1728,120
+X11 a_1308_423# a_1000_472# VSS VPW nfet_05v0 ad=0.2007p pd=1.475u as=0.14459p ps=1.1562u w=0.36u l=0.6u
+**devattr s=8064,296 d=8028,295
+X12 Q a_2665_112# VSS VPW nfet_05v0 ad=0.3586p pd=2.51u as=0.32733p ps=2.61752u w=0.815u l=0.6u
+**devattr s=14344,502 d=14344,502
+X13 a_448_472# a_36_151# VDD VNW pfet_05v0 ad=0.3806p pd=2.61u as=0.3628p ps=2.17006u w=0.865u l=0.5u
+**devattr s=8996,277 d=15224,522
+X14 a_1204_472# a_36_151# a_1000_472# VNW pfet_05v0 ad=0.2496p pd=1.68u as=0.2028p ps=1.3u w=0.78u l=0.5u
+**devattr s=8112,260 d=8112,260
+X15 a_1204_472# RN VDD VNW pfet_05v0 ad=0.2496p pd=1.68u as=0.32715p ps=1.95682u w=0.78u l=0.5u
+**devattr s=18000,404 d=13728,488
+X16 a_2665_112# RN VDD VNW pfet_05v0 ad=0.26p pd=1.52u as=0.41942p ps=2.50874u w=1u l=0.5u
+**devattr s=11786,348 d=10400,304
+X17 a_2560_156# a_36_151# a_2248_156# VPW nfet_05v0 ad=94.5f pd=0.885u as=0.2007p ps=1.475u w=0.36u l=0.6u
+**devattr s=8028,295 d=3780,177
+X18 VDD a_2248_156# a_2665_112# VNW pfet_05v0 ad=0.41942p pd=2.50874u as=0.26p ps=1.52u w=1u l=0.5u
+**devattr s=10400,304 d=17600,576
+X19 a_1288_156# a_448_472# a_1000_472# VPW nfet_05v0 ad=43.2f pd=0.6u as=93.59999f ps=0.88u w=0.36u l=0.6u
+**devattr s=3744,176 d=1728,120
+X20 VDD a_1308_423# a_1204_472# VNW pfet_05v0 ad=0.32715p pd=1.95682u as=0.2496p ps=1.68u w=0.78u l=0.5u
+**devattr s=8112,260 d=18000,404
+X21 a_2560_156# a_448_472# a_2248_156# VNW pfet_05v0 ad=0.1313p pd=1.025u as=0.25376p ps=1.51u w=0.505u l=0.5u
+**devattr s=10150,302 d=5252,205
+X22 a_448_472# a_36_151# VSS VPW nfet_05v0 ad=0.1782p pd=1.69u as=0.16266p ps=1.30073u w=0.405u l=0.6u
+**devattr s=4212,185 d=7128,338
+X23 a_3041_156# RN VSS VPW nfet_05v0 ad=0.12695p pd=1.04211u as=0.14459p ps=1.1562u w=0.36u l=0.6u
+**devattr s=4896,208 d=5360,220
+X24 VDD a_2665_112# a_2560_156# VNW pfet_05v0 ad=0.21181p pd=1.26691u as=0.1313p ps=1.025u w=0.505u l=0.5u
+**devattr s=5252,205 d=11786,348
+X25 a_1308_423# a_1000_472# VDD VNW pfet_05v0 ad=0.2424p pd=1.465u as=0.21181p ps=1.26691u w=0.505u l=0.5u
+**devattr s=8888,378 d=9696,293
+X26 a_1000_472# a_36_151# a_796_472# VPW nfet_05v0 ad=93.59999f pd=0.88u as=93.59999f ps=0.88u w=0.36u l=0.6u
+**devattr s=3744,176 d=3744,176
+X27 a_796_472# D VDD VNW pfet_05v0 ad=0.2028p pd=1.3u as=0.32715p ps=1.95682u w=0.78u l=0.5u
+**devattr s=13728,488 d=8112,260
+.ends
+
+.subckt Scanner VDD CLK GND RESETN D Q Vin[1] Vin[0] Scan_Out
+Xgf180mcu_fd_sc_mcu7t5v0__inv_1_0 gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN
++ VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+Xgf180mcu_fd_sc_mcu7t5v0__inv_1_1 Q gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN VDD VDD GND
++ GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+Xgf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0 D RESETN CLK gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I
++ VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+Xgf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1 gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I RESETN CLK
++ Q VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X0 Scan_Out Q Vin[1] GND nfet_03v3 ad=0.13p pd=1.02u as=0.175p ps=1.45u w=0.5u l=0.28u
+**devattr s=8800,376 d=5200,204
+X1 Vin[1] gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN Scan_Out VDD pfet_03v3 ad=0.35p pd=2.2u as=0.26p ps=1.52u w=1u l=0.28u
+**devattr s=10400,304 d=17600,576
+X2 Vin[1] Q Scan_Out GND nfet_03v3 ad=0.175p pd=1.45u as=0.13p ps=1.02u w=0.5u l=0.28u
+**devattr s=5200,204 d=5200,204
+X3 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN Vin[1] VDD pfet_03v3 ad=0.26p pd=1.52u as=0.35p ps=2.2u w=1u l=0.28u
+**devattr s=10400,304 d=10400,304
+X4 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN Vin[0] VDD pfet_03v3 ad=0.26p pd=1.52u as=0.35p ps=2.2u w=1u l=0.28u
+**devattr s=17600,576 d=10400,304
+X5 Vin[0] gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I Scan_Out GND nfet_03v3 ad=0.175p pd=1.45u as=0.13p ps=1.02u w=0.5u l=0.28u
+**devattr s=5200,204 d=8800,376
+X6 Vin[0] gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN Scan_Out VDD pfet_03v3 ad=0.35p pd=2.2u as=0.26p ps=1.52u w=1u l=0.28u
+**devattr s=10400,304 d=10400,304
+X7 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I Vin[0] GND nfet_03v3 ad=0.13p pd=1.02u as=0.175p ps=1.45u w=0.5u l=0.28u
+**devattr s=5200,204 d=5200,204
+X8 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN Vin[1] VDD pfet_03v3 ad=0.26p pd=1.52u as=0.35p ps=2.2u w=1u l=0.28u
+**devattr s=17600,576 d=10400,304
+X9 Vin[1] gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN Scan_Out VDD pfet_03v3 ad=0.35p pd=2.2u as=0.26p ps=1.52u w=1u l=0.28u
+**devattr s=10400,304 d=10400,304
+X10 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I Vin[0] GND nfet_03v3 ad=0.13p pd=1.02u as=0.175p ps=1.45u w=0.5u l=0.28u
+**devattr s=8800,376 d=5200,204
+X11 Vin[0] gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I Scan_Out GND nfet_03v3 ad=0.175p pd=1.45u as=0.13p ps=1.02u w=0.5u l=0.28u
+**devattr s=5200,204 d=5200,204
+X12 Scan_Out gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN Vin[0] VDD pfet_03v3 ad=0.26p pd=1.52u as=0.35p ps=2.2u w=1u l=0.28u
+**devattr s=10400,304 d=10400,304
+X13 Vin[1] Q Scan_Out GND nfet_03v3 ad=0.175p pd=1.45u as=0.13p ps=1.02u w=0.5u l=0.28u
+**devattr s=5200,204 d=8800,376
+X14 Scan_Out Q Vin[1] GND nfet_03v3 ad=0.13p pd=1.02u as=0.175p ps=1.45u w=0.5u l=0.28u
+**devattr s=5200,204 d=5200,204
+X15 Vin[0] gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN Scan_Out VDD pfet_03v3 ad=0.35p pd=2.2u as=0.26p ps=1.52u w=1u l=0.28u
+**devattr s=10400,304 d=17600,576
+.ends
+

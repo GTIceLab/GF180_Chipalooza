@@ -1,0 +1,22 @@
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/Scanner/Scanner.sch
+.subckt Scanner Vin[0] VDD Scan_Out GND Q D RESETN CLK Vin[1]
+*.PININFO D:I RESETN:I CLK:I VDD:B GND:B Vin[0]:I Scan_Out:O Q:O Vin[1]:I
+M1 Vin[0] Q0 Scan_Out GND nfet_03v3 L=0.28u W=2u nf=1
+M2 Scan_Out Q0N Vin[0] VDD pfet_03v3 L=0.28u W=4u nf=1
+M3 Vin[1] Q Scan_Out GND nfet_03v3 L=0.28u W=2u nf=1
+M4 Scan_Out Q1N Vin[1] VDD pfet_03v3 L=0.28u W=4u nf=1
+**** begin user architecture code
+
+
+XDFF0 D RESETN CLK Q0 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XINV0 Q0 Q0N VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+
+XDFF1 Q0 RESETN CLK Q VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XINV1 Q Q1N VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+
+
+
+
+.include /home/icelab/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice
+**** end user architecture code
+.ends

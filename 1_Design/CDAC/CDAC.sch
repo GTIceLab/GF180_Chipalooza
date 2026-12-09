@@ -102,3 +102,4 @@ spiceprefix=X
 }
 C {lab_wire.sym} 840 -180 2 0 {name=p35 sig_type=std_logic lab=GND}
 C {lab_wire.sym} 840 -260 0 0 {name=p36 sig_type=std_logic lab=RST}
+C {opin.sym} -250 70 0 0 {name=p37 lab=Vi[0:11]}

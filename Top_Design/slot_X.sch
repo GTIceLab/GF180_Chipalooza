@@ -32,32 +32,32 @@ N -720 280 -720 300 {lab=GND}
 N -680 -140 -680 -120 {lab=VDD}
 N -680 70 -680 90 {lab=VDD}
 N -680 280 -680 300 {lab=VDD}
-N 90 -110 90 -90 {lab=VINJ}
-N 70 -110 70 -90 {lab=VDD}
-N 130 -110 130 -90 {lab=GND}
-N 110 -110 110 -90 {lab=VTUN}
-N 170 -110 170 -90 {lab=GND}
-N 220 -110 220 -90 {lab=DAC_OTA_Ibias}
-N -20 -50 -0 -50 {lab=#net13}
-N -20 -30 -0 -30 {lab=#net14}
-N -20 -10 -0 -10 {lab=#net15}
-N -20 10 -0 10 {lab=#net16}
-N -20 30 -0 30 {lab=#net17}
-N -20 50 -0 50 {lab=#net18}
-N -20 480 0 480 {lab=#net13}
-N -20 500 0 500 {lab=#net14}
-N -20 520 0 520 {lab=#net15}
-N -20 540 0 540 {lab=#net16}
-N -20 560 0 560 {lab=#net17}
-N -20 580 0 580 {lab=#net18}
-N 90 420 90 440 {lab=VINJ}
-N 70 420 70 440 {lab=VDD}
-N 130 420 130 440 {lab=GND}
-N 110 420 110 440 {lab=VTUN}
-N 170 420 170 440 {lab=GND}
-N 220 420 220 440 {lab=DAC_OTA_Ibias}
-C {GF180_Chipalooza/1_Design/CDAC/CDAC.sym} 150 0 0 0 {name=x1}
-C {GF180_Chipalooza/1_Design/CDAC/CDAC.sym} 150 530 0 0 {name=x2}
+N 70 40 70 60 {lab=VINJ}
+N 50 40 50 60 {lab=VDD}
+N 110 40 110 60 {lab=GND}
+N 90 40 90 60 {lab=VTUN}
+N 150 40 150 60 {lab=GND}
+N 200 40 200 60 {lab=DAC_OTA_Ibias}
+N -40 100 -20 100 {lab=#net13}
+N -40 120 -20 120 {lab=#net14}
+N -40 140 -20 140 {lab=#net15}
+N -40 160 -20 160 {lab=#net16}
+N -40 180 -20 180 {lab=#net17}
+N -40 200 -20 200 {lab=#net18}
+N -670 530 -640 530 {lab=SCAN_D}
+N -670 550 -640 550 {lab=SCAN_RESETN}
+N -670 570 -640 570 {lab=SCAN_CLK}
+N -170 550 -140 550 {lab=SCAN_RESETN}
+N -170 570 -140 570 {lab=SCAN_CLK}
+N -310 530 -140 530 {lab=#net19}
+N 190 530 360 530 {lab=#net20}
+N -490 650 -490 680 {lab=#net21}
+N -490 680 10 680 {lab=#net21}
+N 10 650 10 680 {lab=#net21}
+N 10 680 510 680 {lab=#net21}
+N 280 150 300 150 {lab=#net22}
+N 280 180 300 180 {lab=#net23}
+C {GF180_Chipalooza/1_Design/CDAC/CDAC.sym} 130 150 0 0 {name=x1}
 C {GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sym} -330 -60 0 0 {name=x3}
 C {GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sym} -330 150 0 0 {name=x4}
 C {GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sym} -330 360 0 0 {name=x5}
@@ -79,15 +79,16 @@ C {lab_pin.sym} -720 280 1 0 {name=p12 sig_type=std_logic lab=GND}
 C {lab_pin.sym} -680 280 1 0 {name=p13 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} -680 70 1 0 {name=p14 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} -680 -140 1 0 {name=p15 sig_type=std_logic lab=VDD}
-C {lab_pin.sym} 90 -110 1 0 {name=p16 sig_type=std_logic lab=VINJ}
-C {lab_pin.sym} 70 -110 1 0 {name=p17 sig_type=std_logic lab=VDD}
-C {lab_pin.sym} 130 -110 1 0 {name=p18 sig_type=std_logic lab=GND}
-C {lab_pin.sym} 110 -110 1 0 {name=p19 sig_type=std_logic lab=VTUN}
-C {lab_pin.sym} 170 -110 1 0 {name=p20 sig_type=std_logic lab=GND}
-C {lab_pin.sym} 220 -110 1 0 {name=p21 sig_type=std_logic lab=DAC_OTA_Ibias}
-C {lab_pin.sym} 90 420 1 0 {name=p22 sig_type=std_logic lab=VINJ}
-C {lab_pin.sym} 70 420 1 0 {name=p23 sig_type=std_logic lab=VDD}
-C {lab_pin.sym} 130 420 1 0 {name=p24 sig_type=std_logic lab=GND}
-C {lab_pin.sym} 110 420 1 0 {name=p25 sig_type=std_logic lab=VTUN}
-C {lab_pin.sym} 170 420 1 0 {name=p26 sig_type=std_logic lab=GND}
-C {lab_pin.sym} 220 420 1 0 {name=p27 sig_type=std_logic lab=DAC_OTA_Ibias}
+C {lab_pin.sym} 70 40 1 0 {name=p16 sig_type=std_logic lab=VINJ}
+C {lab_pin.sym} 50 40 1 0 {name=p17 sig_type=std_logic lab=VDD}
+C {lab_pin.sym} 110 40 1 0 {name=p18 sig_type=std_logic lab=GND}
+C {lab_pin.sym} 90 40 1 0 {name=p19 sig_type=std_logic lab=VTUN}
+C {lab_pin.sym} 150 40 1 0 {name=p20 sig_type=std_logic lab=GND}
+C {lab_pin.sym} 200 40 1 0 {name=p21 sig_type=std_logic lab=DAC_OTA_Ibias}
+C {GF180_Chipalooza/1_Design/Scanner/Scanner.sym} -510 530 0 0 {name=x9}
+C {GF180_Chipalooza/1_Design/Scanner/Scanner.sym} -10 530 0 0 {name=x2}
+C {lab_pin.sym} -670 530 0 0 {name=p22 sig_type=std_logic lab=SCAN_D}
+C {lab_pin.sym} -670 550 0 0 {name=p23 sig_type=std_logic lab=SCAN_RESETN}
+C {lab_pin.sym} -670 570 0 0 {name=p24 sig_type=std_logic lab=SCAN_CLK}
+C {lab_pin.sym} -170 550 0 0 {name=p25 sig_type=std_logic lab=SCAN_RESETN}
+C {lab_pin.sym} -170 570 0 0 {name=p26 sig_type=std_logic lab=SCAN_CLK}
