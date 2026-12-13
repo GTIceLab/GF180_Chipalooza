@@ -1,0 +1,38 @@
+timestamp 1624919023
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+parameters nfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters nfet_06v0_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters nfet_06v0_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_06v0_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters pfet_06v0_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "VSS" 3 336 -90 336 -90 m1
+port "ZN" 4 392 280 392 280 m1
+port "VDD" 2 336 1098 336 1098 m1
+port "I" 1 280 504 280 504 m1
+node "VSS" 55 382.273 336 -90 m1 0 0 0 0 0 0 0 0 46464 1408 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 140096 2536 0 0 0 0 0 0 0 0
+node "ZN" 37 96.2879 392 280 m1 0 0 0 0 0 0 0 0 29040 748 47580 992 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56424 2160 0 0 0 0 0 0 0 0
+node "VDD" 66 264.865 336 1098 m1 0 0 0 0 0 0 0 0 0 0 77958 1890 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 140096 2536 0 0 0 0 0 0 0 0
+node "I" 148 385.486 280 504 m1 0 0 0 0 0 0 0 0 0 0 0 0 216320 4388 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 22528 688 0 0 0 0 0 0 0 0
+node "w_n86_453#" 1317 1623.01 -86 453 nw 541004 2970 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_n86_453#" "I" 280.681
+cap "w_n86_453#" "VSS" 10.7166
+cap "w_n86_453#" "VDD" 142.343
+cap "w_n86_453#" "ZN" 39.8925
+cap "I" "VSS" 110.29
+cap "I" "VDD" 94.062
+cap "I" "ZN" 267.686
+cap "VSS" "VDD" 23.7985
+cap "VSS" "ZN" 166.164
+cap "VDD" "ZN" 186.36
+device msubckt nfet_05v0 354 69 355 70 l=120 w=264 "VSUBS" "I" 240 0 "ZN" 264 14520,374 "VSS" 264 23232,704
+device msubckt nfet_05v0 124 69 125 70 l=120 w=264 "VSUBS" "I" 240 0 "VSS" 264 23232,704 "ZN" 264 14520,374
+device msubckt pfet_05v0 354 573 355 574 l=100 w=366 "w_n86_453#" "I" 200 0 "ZN" 366 23790,496 "VDD" 366 45750,982
+device msubckt pfet_05v0 124 573 125 574 l=100 w=366 "w_n86_453#" "I" 200 0 "VDD" 366 32208,908 "ZN" 366 23790,496

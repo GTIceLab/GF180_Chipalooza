@@ -1,0 +1,317 @@
+** sch_path: /home/icelab/GF180_Chipalooza/Top_Design/slot13_wrapper.sch
+.subckt slot13_wrapper analog_bus0 analog_bus1 analog_bus2 analog_bus3 ibias1 ibias0 vbias clk reset enable dig_in[0] dig_in[1]
++ dig_in[2] dig_in[3] dig_in[4] dig_in[5] dig_in[6] dig_in[7] dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13] dig_in[14]
++ dig_in[15] dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22] dig_in[23] dig_out[0] dig_out[1] dig_out[2]
++ dig_out[3] dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9] dig_out[10] dig_out[11] vss_3v3 vdd_3v3 vss_5v0 vdd_5v0
++ s13_an[0] s13_an[1]
+*.PININFO analog_bus0:B analog_bus1:B analog_bus2:B analog_bus3:B ibias1:B ibias0:B vbias:B clk:I reset:I enable:I dig_in[0:23]:I
+*+ dig_out[0:11]:O vss_3v3:B vdd_3v3:B vss_5v0:B vdd_5v0:B s13_an[0]:B s13_an[1]:B
+x1 vdd_3v3 s13_an[0] s13_an[1] vss_3v3 Vd_P[11] Vd_P[10] Vd_P[9] Vd_P[8] Vd_P[7] Vd_P[6] Vd_P[5] Vd_P[4] Vd_P[3] Vd_P[2] Vd_P[1]
++ Vd_P[0] analog_bus3 dig_in[21] vbias analog_bus2 dig_out[1] DAC_B[10] DAC_B[9] DAC_B[8] DAC_B[7] DAC_B[6] DAC_B[5] DAC_B[4] DAC_B[3]
++ DAC_B[2] DAC_B[1] DAC_B[0] analog_bus1 dig_in[12] DAC_OUT Vi[11] Vi[10] Vi[9] Vi[8] Vi[7] Vi[6] Vi[5] Vi[4] Vi[3] Vi[2] Vi[1] Vi[0] CDAC
+x3 vss_3v3 vss_3v3 net1_3 net1_2 net1_1 net1_0 net2_3 net2_2 net2_1 net2_0 vss_3v3 Drainline_Indirect s13_an[0] vss_3v3 Vd_R[0]
++ Vd_R[1] Vd_R[2] Vd_R[3] Vd_P[0] Vd_P[1] Vd_P[2] Vd_P[3] SWC_Drain
+x4 vss_3v3 vss_3v3 net5_3 net5_2 net5_1 net5_0 net6_3 net6_2 net6_1 net6_0 vss_3v3 Drainline_Indirect s13_an[0] vss_3v3 Vd_R[4]
++ Vd_R[5] Vd_R[6] Vd_R[7] Vd_P[4] Vd_P[5] Vd_P[6] Vd_P[7] SWC_Drain
+x5 vss_3v3 vss_3v3 net3_3 net3_2 net3_1 net3_0 net4_3 net4_2 net4_1 net4_0 vss_3v3 Drainline_Indirect s13_an[0] vss_3v3 Vd_R[8]
++ Vd_R[9] Vd_R[10] Vd_R[11] Vd_P[8] Vd_P[9] Vd_P[10] Vd_P[11] SWC_Drain
+x6 vss_3v3 s13_an[0] dig_in[0] dig_in[1] dig_in[2] dig_in[3] net1_3 net1_2 net1_1 net1_0 net2_3 net2_2 net2_1 net2_0 vdd_3v3
++ LevelShift_Drain
+x7 vss_3v3 s13_an[0] dig_in[4] dig_in[5] dig_in[6] dig_in[7] net5_3 net5_2 net5_1 net5_0 net6_3 net6_2 net6_1 net6_0 vdd_3v3
++ LevelShift_Drain
+x8 vss_3v3 s13_an[0] dig_in[8] dig_in[9] dig_in[10] dig_in[11] net3_3 net3_2 net3_1 net3_0 net4_3 net4_2 net4_1 net4_0 vdd_3v3
++ LevelShift_Drain
+x9[0] Vi[0] Vi[1] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[1] dig_in[16] dig_in[17] dig_in[18] Scanner
+x9[1] Vi[2] Vi[3] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[2] SCAN_D[1] dig_in[17] dig_in[18] Scanner
+x9[2] Vi[4] Vi[5] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[3] SCAN_D[2] dig_in[17] dig_in[18] Scanner
+x9[3] Vi[6] Vi[7] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[4] SCAN_D[3] dig_in[17] dig_in[18] Scanner
+x9[4] Vi[8] Vi[9] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[5] SCAN_D[4] dig_in[17] dig_in[18] Scanner
+x9[5] Vi[10] Vi[11] vdd_3v3 analog_bus0 vss_3v3 SCAN_D[6] SCAN_D[5] dig_in[17] dig_in[18] Scanner
+x9[6] Drainline_Indirect DAC_OUT vdd_3v3 analog_bus0 vss_3v3 dig_out[0] SCAN_D[6] dig_in[17] dig_in[18] Scanner
+x2 dig_in[13] vdd_3v3 dig_in[14] vss_3v3 DAC_B[1] dig_in[15] DAC_B[0] ShiftRegister
+x9 DAC_B[1] vdd_3v3 dig_in[14] vss_3v3 DAC_B[3] dig_in[15] DAC_B[2] ShiftRegister
+x10 DAC_B[3] vdd_3v3 dig_in[14] vss_3v3 DAC_B[5] dig_in[15] DAC_B[4] ShiftRegister
+x11 DAC_B[5] vdd_3v3 dig_in[14] vss_3v3 DAC_B[7] dig_in[15] DAC_B[6] ShiftRegister
+x12 DAC_B[7] vdd_3v3 dig_in[14] vss_3v3 DAC_B[9] dig_in[15] DAC_B[8] ShiftRegister
+x13 DAC_B[9] vdd_3v3 dig_in[14] vss_3v3 dig_out[1] dig_in[15] DAC_B[10] ShiftRegister
+M1 analog_bus2 analog_bus2 vdd_3v3 vdd_3v3 pfet_05v0 L=1.50u W=40u nf=1
+M2[0] dig_out[2] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[1] dig_out[3] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[2] dig_out[4] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[3] dig_out[5] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[4] dig_out[6] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[5] dig_out[7] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[6] dig_out[8] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[7] dig_out[9] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[8] dig_out[10] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+M2[9] dig_out[11] vdd_3v3 vss_3v3 vss_3v3 nfet_03v3 L=0.28u W=0.22u nf=1
+XC1 analog_bus3 vss_3v3 cap_mim_2f0fF c_width=20e-6 c_length=20e-6 m=6
+* noconn Vd_R[0:3]
+* noconn Vd_R[4:7]
+* noconn Vd_R[8:11]
+x14 dig_in[19] vdd_3v3 net7 vss_3v3 net8 NonOvCLKGen
+x15 dig_in[20] vdd_3v3 net9 vss_3v3 net10 NonOvCLKGen
+.ends
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/CDAC/CDAC.sym # of pins=14
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/CDAC/CDAC.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/CDAC/CDAC.sch
+.subckt CDAC VDD VINJ VTUN GND Vd_P[11] Vd_P[10] Vd_P[9] Vd_P[8] Vd_P[7] Vd_P[6] Vd_P[5] Vd_P[4] Vd_P[3] Vd_P[2] Vd_P[1] Vd_P[0]
++ Vref Vsel Vg Vbias SEL[11] SEL[10] SEL[9] SEL[8] SEL[7] SEL[6] SEL[5] SEL[4] SEL[3] SEL[2] SEL[1] SEL[0] DAC_OTA_Bias RST Vout Vi[11]
++ Vi[10] Vi[9] Vi[8] Vi[7] Vi[6] Vi[5] Vi[4] Vi[3] Vi[2] Vi[1] Vi[0]
+*.PININFO VDD:B VINJ:B VTUN:B GND:B Vref:I Vsel:I Vg:I Vbias:I Vd_P[11:0]:B SEL[11:0]:I DAC_OTA_Bias:I RST:I Vout:O Vi[0:11]:O
+x1[11] Vg Vref Vbias Vsel Vi[11] Vd_P[11] VDD GND VINJ VTUN FG_EPOT
+x1[10] Vg Vref Vbias Vsel Vi[10] Vd_P[10] VDD GND VINJ VTUN FG_EPOT
+x1[9] Vg Vref Vbias Vsel Vi[9] Vd_P[9] VDD GND VINJ VTUN FG_EPOT
+x1[8] Vg Vref Vbias Vsel Vi[8] Vd_P[8] VDD GND VINJ VTUN FG_EPOT
+x1[7] Vg Vref Vbias Vsel Vi[7] Vd_P[7] VDD GND VINJ VTUN FG_EPOT
+x1[6] Vg Vref Vbias Vsel Vi[6] Vd_P[6] VDD GND VINJ VTUN FG_EPOT
+x1[5] Vg Vref Vbias Vsel Vi[5] Vd_P[5] VDD GND VINJ VTUN FG_EPOT
+x1[4] Vg Vref Vbias Vsel Vi[4] Vd_P[4] VDD GND VINJ VTUN FG_EPOT
+x1[3] Vg Vref Vbias Vsel Vi[3] Vd_P[3] VDD GND VINJ VTUN FG_EPOT
+x1[2] Vg Vref Vbias Vsel Vi[2] Vd_P[2] VDD GND VINJ VTUN FG_EPOT
+x1[1] Vg Vref Vbias Vsel Vi[1] Vd_P[1] VDD GND VINJ VTUN FG_EPOT
+x1[0] Vg Vref Vbias Vsel Vi[0] Vd_P[0] VDD GND VINJ VTUN FG_EPOT
+x2[11] DAC_SUM Vi[11] Vref SEL[11] VDD GND DAC_Switch
+x2[10] DAC_SUM Vi[10] Vref SEL[10] VDD GND DAC_Switch
+x2[9] DAC_SUM Vi[9] Vref SEL[9] VDD GND DAC_Switch
+x2[8] DAC_SUM Vi[8] Vref SEL[8] VDD GND DAC_Switch
+x2[7] DAC_SUM Vi[7] Vref SEL[7] VDD GND DAC_Switch
+x2[6] DAC_SUM Vi[6] Vref SEL[6] VDD GND DAC_Switch
+x2[5] DAC_SUM Vi[5] Vref SEL[5] VDD GND DAC_Switch
+x2[4] DAC_SUM Vi[4] Vref SEL[4] VDD GND DAC_Switch
+x2[3] DAC_SUM Vi[3] Vref SEL[3] VDD GND DAC_Switch
+x2[2] DAC_SUM Vi[2] Vref SEL[2] VDD GND DAC_Switch
+x2[1] DAC_SUM Vi[1] Vref SEL[1] VDD GND DAC_Switch
+x2[0] DAC_SUM Vi[0] Vref SEL[0] VDD GND DAC_Switch
+x1 Vref DAC_SUM DAC_OTA_Bias RST VDD GND Vout DAC_OTA
+M1 DAC_SUM RST Vout GND nfet_03v3 L=0.28u W=4u nf=1
+XC1 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+XC2 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sym # of pins=10
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/SWC_Drain/SWC_Drain.sch
+.subckt SWC_Drain RUN PROG SEL[0] SEL[1] SEL[2] SEL[3] SELN[0] SELN[1] SELN[2] SELN[3] Drainline_Direct Drainline_Indirect VINJ
++ GND Vd_R[0] Vd_R[1] Vd_R[2] Vd_R[3] Vd_P[0] Vd_P[1] Vd_P[2] Vd_P[3]
+*.PININFO RUN:I PROG:I SEL[0:3]:I SELN[0:3]:I Drainline_Direct:B Drainline_Indirect:B VINJ:B GND:B Vd_R[0:3]:B Vd_P[0:3]:B
+M[4] Drainline_Direct SEL[0] net1_3 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[5] Drainline_Direct SEL[1] net1_2 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[6] Drainline_Direct SEL[2] net1_1 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[7] Drainline_Direct SEL[3] net1_0 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[0] Drainline_Direct SELN[0] net1_3 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[1] Drainline_Direct SELN[1] net1_2 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[2] Drainline_Direct SELN[2] net1_1 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[3] Drainline_Direct SELN[3] net1_0 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[8] Vd_R[0] PROG net1_3 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[9] Vd_R[1] PROG net1_2 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[10] Vd_R[2] PROG net1_1 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[11] Vd_R[3] PROG net1_0 GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[12] Vd_R[0] RUN net1_3 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[13] Vd_R[1] RUN net1_2 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[14] Vd_R[2] RUN net1_1 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[15] Vd_R[3] RUN net1_0 VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[20] Vd_P[0] SEL[0] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[21] Vd_P[1] SEL[1] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[22] Vd_P[2] SEL[2] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[23] Vd_P[3] SEL[3] Drainline_Indirect GND nfet_05v0 L=0.60u W=1.20u nf=1
+M[24] Vd_P[0] SELN[0] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[25] Vd_P[1] SELN[1] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[26] Vd_P[2] SELN[2] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[27] Vd_P[3] SELN[3] Drainline_Indirect VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[16] Vd_P[0] SEL[0] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[17] Vd_P[1] SEL[1] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[18] Vd_P[2] SEL[2] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+M[19] Vd_P[3] SEL[3] VINJ VINJ pfet_05v0 L=0.60u W=2.40u nf=1
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/LevelShift_Drain/LevelShift_Drain.sym # of pins=6
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/LevelShift_Drain/LevelShift_Drain.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/LevelShift_Drain/LevelShift_Drain.sch
+.subckt LevelShift_Drain GND VINJ VIN[0] VIN[1] VIN[2] VIN[3] VOUT[0] VOUT[1] VOUT[2] VOUT[3] VOUTN[0] VOUTN[1] VOUTN[2] VOUTN[3]
++ VDD
+*.PININFO GND:B VINJ:B VIN[0:3]:B VOUT[0:3]:B VOUTN[0:3]:B VDD:B
+M3[0] VINJ VOUT[0] VOUTN[0] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[1] VINJ VOUT[1] VOUTN[1] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[2] VINJ VOUT[2] VOUTN[2] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M3[3] VINJ VOUT[3] VOUTN[3] VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[0] VOUT[0] VOUTN[0] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[1] VOUT[1] VOUTN[1] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[2] VOUT[2] VOUTN[2] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M4[3] VOUT[3] VOUTN[3] VINJ VINJ pfet_05v0 L=1u W=1.50u nf=1
+M1[0] VOUTN[0] VIN[0] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[1] VOUTN[1] VIN[1] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[2] VOUTN[2] VIN[2] GND GND nfet_05v0 L=1u W=2u nf=1
+M1[3] VOUTN[3] VIN[3] GND GND nfet_05v0 L=1u W=2u nf=1
+M2[0] GND Vinbar[0] VOUT[0] GND nfet_05v0 L=1u W=2u nf=1
+M2[1] GND Vinbar[1] VOUT[1] GND nfet_05v0 L=1u W=2u nf=1
+M2[2] GND Vinbar[2] VOUT[2] GND nfet_05v0 L=1u W=2u nf=1
+M2[3] GND Vinbar[3] VOUT[3] GND nfet_05v0 L=1u W=2u nf=1
+**** begin user architecture code
+
+
+.include /home/icelab/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice
+XINV_BAR0 VIN[0] Vinbar[0] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR1 VIN[1] Vinbar[1] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR2 VIN[2] Vinbar[2] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XINV_BAR3 VIN[3] Vinbar[3] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/Scanner/Scanner.sym # of pins=8
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/Scanner/Scanner.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/Scanner/Scanner.sch
+.subckt Scanner Vin[0] Vin[1] VDD Scan_Out GND Q D RESETN CLK
+*.PININFO D:I RESETN:I CLK:I VDD:B GND:B Vin[0]:I Scan_Out:O Q:O Vin[1]:I
+**** begin user architecture code
+
+
+XDFF0 D RESETN CLK Q0 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XINV0 Q0 Q0N VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+
+XDFF1 Q0 RESETN CLK Q VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XINV1 Q Q1N VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_1
+
+
+
+**** end user architecture code
+M1 Vin[0] Q0 Scan_Out GND nfet_03v3 L=0.28u W=2u nf=1
+M2 Scan_Out Q0N Vin[0] VDD pfet_03v3 L=0.28u W=4u nf=1
+M3 Vin[1] Q Scan_Out GND nfet_03v3 L=0.28u W=2u nf=1
+M4 Scan_Out Q1N Vin[1] VDD pfet_03v3 L=0.28u W=4u nf=1
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/ShiftRegister/ShiftRegister.sym # of pins=7
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/ShiftRegister/ShiftRegister.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/ShiftRegister/ShiftRegister.sch
+.subckt ShiftRegister D VDD RESETN GND Q[1] CLK Q[0]
+*.PININFO D:I RESETN:I CLK:I VDD:B GND:B Q[0]:O Q[1]:O
+**** begin user architecture code
+
+
+XDFF0 D RESETN CLK Q[0] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XDFF1 Q[0] RESETN CLK Q[1] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/NonOvCLKGen/design/NonOvCLKGen.sym # of pins=5
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/NonOvCLKGen/design/NonOvCLKGen.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/NonOvCLKGen/design/NonOvCLKGen.sch
+
+**** end user architecture code
+**** begin user architecture code
+
+
+* ========================================================================
+* SUB-CIRCUIT: NOR-Based Non-Overlapping Clock Generator
+* ========================================================================
+* Pins: CLK_IN (Input Clock)
+*       PHI1, PHI2 (Non-overlapping Active-High Output Phases)
+*       VDD, VNW, VPW, VSS (Power, Wells, and Ground Rails)
+* ========================================================================
+.SUBCKT NonOvCLKGen CLK_IN VDD PHI1_OUT GND PHI2_OUT
+
+* --- 1. Generate Complementary Input Clock ---
+XINV_BAR CLK_IN CLK_IN_BAR VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+* --- 2. Cross-Coupled NOR Steering Logic ---
+XNOR1	 PHI2 CLK_IN_BAR NOR1_OUT VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__nor2_1
+
+* XNOR2 output fires when CLK_IN falls AND PHI1 has dropped to 0V
+XNOR2	 PHI1 CLK_IN NOR2_OUT VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__nor2_1
+
+* --- 3. Phase 1 Delay & Output Buffering ---
+XBUF1    NOR1_OUT BUF1_OUT VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+XBUF2    BUF1_OUT PHI1 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+
+* --- 4. Phase 2 Delay & Output Buffering ---
+XBUF3    NOR2_OUT BUF3_OUT VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+XBUF4    BUF3_OUT PHI2 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+
+XINV1 PHI1 PHI1_1 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_4
+XINV2 PHI1_1 PHI1_out VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_20
+XINV3 PHI2 PHI2_1 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_4
+XINV4 PHI2_1 PHI2_out VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__inv_20
+
+XTIE1 VDD GND gf180mcu_fd_sc_mcu7t5v0__filltie
+XTIE2 VDD GND gf180mcu_fd_sc_mcu7t5v0__filltie
+.ENDS
+
+
+**** end user architecture code
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym # of pins=17
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sch
+.subckt FG_EPOT Vg Vref Vbias Vsel Vout Vd_P VDD GND VINJ VTUN
+*.PININFO Vref:I VDD:B GND:B Vbias:I Vout:O VINJ:B Vsel:I Vd_P:O Vg:I VTUN:B
+M4 D_2 Vfg V VDD pfet_05v0 L=.6u W=53.72u nf=1
+M5 D_1 Vref V VDD pfet_05v0 L=.6u W=53.72u nf=1
+M6 D_2 D_2 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M8 P_D P_D VDD VDD pfet_03v3 L=.9u W=99.96u nf=1
+M9 Vout P_D VDD VDD pfet_03v3 L=.9u W=99.96u nf=1
+M7 V Vbias VDD VDD pfet_05v0 L=1.5u W=40u nf=1
+M1 D_1 D_1 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M2 Vout D_1 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M3 P_D D_2 GND GND nfet_03v3 L=1.5u W=33.6u nf=1
+M10 Vd_P Vfg net1 VINJ pfet_05v0 L=.55u W=1.8u nf=1
+M11 net1 Vsel VINJ VINJ pfet_05v0 L=.55u W=1.8u nf=1
+XC1 Vfg Vg cap_nmos_06v0_b c_width=7.35e-6 c_length=1.65e-6
+M14 V V V VDD pfet_05v0 L=.6u W=6.715u nf=1
+M12 V V V VDD pfet_05v0 L=.6u W=6.715u nf=1
+M13 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
+M15 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
+M16 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
+M17 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
+XC3 Vfg VTUN cap_pmos_06v0 c_width=.45e-6 c_length=.55e-6
+XC4 Vout GND cap_mim_2f0fF c_width=37.5e-6 c_length=8e-6
+XC2 Vfg Vout cap_pmos_06v0_b c_width=4.8e-6 c_length=38.05e-6
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym # of pins=8
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sch
+.subckt DAC_Switch DAC_SUM Vin Vref SEL VDD GND
+*.PININFO Vin:I Vref:I SEL:I VDD:B GND:B DAC_SUM:O
+M1 net1 SEL Vref GND nfet_03v3 L=0.28u W=5u nf=2
+M2 Vref SEL_N net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M3 net1 SEL_N Vin GND nfet_03v3 L=0.28u W=5u nf=2
+M4 Vin SEL net1 VDD pfet_03v3 L=0.28u W=14u nf=4
+M5 SEL_N SEL GND GND nfet_03v3 L=0.28u W=1.2u nf=1
+M6 SEL_N SEL VDD VDD pfet_03v3 L=0.28u W=2.4u nf=1
+XC1 DAC_SUM net1 cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+.ends
+
+
+* expanding   symbol:  GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sym # of pins=7
+** sym_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sym
+** sch_path: /home/icelab/GF180_Chipalooza/1_Design/DAC_OTA/DAC_OTA.sch
+.subckt DAC_OTA Vref Vn Ibias RST VDD GND Vout
+*.PININFO Vref:I Vn:I Ibias:I RST:I VDD:B GND:B Vout:O
+M1 net3 Vn net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M2 net3 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M3 net2 Vref net1 VDD pfet_03v3 L=.7u W=63.2u nf=1
+M4 net1 Ibias VDD VDD pfet_03v3 L=1u W=76.4u nf=1
+M5 net2 net3 GND GND nfet_03v3 L=1u W=11.5u nf=1
+M6 Vout net2 GND GND nfet_03v3 L=.5u W=48u nf=1
+M7 Vout Ibias VDD VDD pfet_03v3 L=1u W=9.55u nf=1 m=20
+M8 Ibias Ibias VDD VDD pfet_03v3 L=1u W=15.28u nf=1
+XC1 Vout net4 cap_mim_2f0fF c_width=11e-6 c_length=11e-6
+M9 ccr RST net4 GND nfet_03v3 L=.28u W=2u nf=1
+XC2 Vout ccr cap_mim_2f0fF c_width=25e-6 c_length=25e-6
+XR2 net2 net4 GND ppolyf_u_1k r_width=1.7e-6 r_length=3e-6
+.ends
+

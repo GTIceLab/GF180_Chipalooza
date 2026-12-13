@@ -49,6 +49,14 @@ N 870 -200 1040 -200 {lab=Vout}
 N 1040 -200 1040 -10 {lab=Vout}
 N 630 -200 810 -200 {lab=DAC_SUM}
 N 630 -200 630 -30 {lab=DAC_SUM}
+N 870 -410 1040 -410 {lab=Vout}
+N 1040 -410 1040 -200 {lab=Vout}
+N 630 -410 810 -410 {lab=DAC_SUM}
+N 630 -410 630 -200 {lab=DAC_SUM}
+N 630 -540 810 -540 {lab=DAC_SUM}
+N 630 -540 630 -410 {lab=DAC_SUM}
+N 870 -540 1040 -540 {lab=Vout}
+N 1040 -540 1040 -410 {lab=Vout}
 C {GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym} 140 -30 0 0 {name=x1[11:0]}
 C {GF180_Chipalooza/1_Design/DAC_Switch/DAC_Switch.sym} 450 30 0 0 {name=x2[11:0]}
 C {lab_wire.sym} 10 -140 3 0 {name=p1 sig_type=std_logic lab=VINJ}
@@ -103,3 +111,15 @@ spiceprefix=X
 C {lab_wire.sym} 840 -180 2 0 {name=p35 sig_type=std_logic lab=GND}
 C {lab_wire.sym} 840 -260 0 0 {name=p36 sig_type=std_logic lab=RST}
 C {opin.sym} -250 70 0 0 {name=p37 lab=Vi[0:11]}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/cap_mim_2f0fF.sym} 840 -410 3 1 {name=C1
+W=11.54e-6
+L=8e-6
+model=cap_mim_2f0fF
+spiceprefix=X
+m=1}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/cap_mim_2f0fF.sym} 840 -540 3 1 {name=C2
+W=11.54e-6
+L=8e-6
+model=cap_mim_2f0fF
+spiceprefix=X
+m=1}

@@ -1,0 +1,1223 @@
+* NGSPICE file created from sar_adc.ext - technology: gf180mcuD
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nand2_2 A1 A2 VDD VSS ZN w_n86_453# VSUBS
+X0 ZN A2 VDD w_n86_453# pfet_05v0 ad=0.4277p pd=2.165u as=0.7238p ps=4.17u w=1.645u l=0.5u
+X1 VDD A1 ZN w_n86_453# pfet_05v0 ad=0.4277p pd=2.165u as=0.4277p ps=2.165u w=1.645u l=0.5u
+X2 ZN A1 VDD w_n86_453# pfet_05v0 ad=0.4277p pd=2.165u as=0.4277p ps=2.165u w=1.645u l=0.5u
+X3 VDD A2 ZN w_n86_453# pfet_05v0 ad=0.7238p pd=4.17u as=0.4277p ps=2.165u w=1.645u l=0.5u
+X4 ZN A1 a_244_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X5 a_244_69# A2 VSS VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X6 a_652_69# A1 ZN VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 VSS A2 a_652_69# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.2112p ps=1.64u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__dffq_2 CLK D Q VDD VSS w_n86_453# VSUBS
+X0 VDD a_2234_172# a_2202_582# w_n86_453# pfet_05v0 ad=0.6017p pd=2.67u as=0.13p ps=1.26u w=1u l=0.5u
+X1 VSS CLK a_36_146# VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.3476p ps=2.46u w=0.79u l=0.6u
+X2 a_1318_171# a_1046_215# VDD w_n86_453# pfet_05v0 ad=0.46p pd=1.92u as=0.35p ps=1.7u w=1u l=0.5u
+X3 a_2186_216# a_36_146# a_1942_582# VSUBS nfet_05v0 ad=69.6f pd=0.82u as=0.1508p ps=1.1u w=0.58u l=0.6u
+X4 a_2234_172# a_1942_582# VDD w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.6017p ps=2.67u w=1.83u l=0.5u
+X5 a_1318_171# a_1046_215# VSS VSUBS nfet_05v0 ad=0.1508p pd=1.1u as=0.40405p ps=2.425u w=0.58u l=0.6u
+X6 a_2202_582# a_448_573# a_1942_582# w_n86_453# pfet_05v0 ad=0.13p pd=1.26u as=0.4p ps=1.8u w=1u l=0.5u
+X7 a_1046_215# D a_878_215# VSUBS nfet_05v0 ad=0.1508p pd=1.1u as=69.6f ps=0.82u w=0.58u l=0.6u
+X8 a_1270_582# a_36_146# a_1046_215# w_n86_453# pfet_05v0 ad=0.12p pd=1.24u as=0.31p ps=1.62u w=1u l=0.5u
+X9 a_898_582# a_448_573# VDD w_n86_453# pfet_05v0 ad=0.12p pd=1.24u as=0.9462p ps=4.91u w=1u l=0.5u
+X10 a_1942_582# a_36_146# a_1318_171# w_n86_453# pfet_05v0 ad=0.4p pd=1.8u as=0.46p ps=1.92u w=1u l=0.5u
+X11 a_878_215# a_36_146# VSS VSUBS nfet_05v0 ad=69.6f pd=0.82u as=0.6463p ps=4u w=0.58u l=0.6u
+X12 a_448_573# a_36_146# VDD w_n86_453# pfet_05v0 ad=0.6072p pd=3.64u as=0.4278p ps=2u w=1.38u l=0.5u
+X13 VDD a_2234_172# Q w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X14 Q a_2234_172# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X15 a_448_573# a_36_146# VSS VSUBS nfet_05v0 ad=0.3476p pd=2.46u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X16 a_1046_215# D a_898_582# w_n86_453# pfet_05v0 ad=0.31p pd=1.62u as=0.12p ps=1.24u w=1u l=0.5u
+X17 VDD a_1318_171# a_1270_582# w_n86_453# pfet_05v0 ad=0.35p pd=1.7u as=0.12p ps=1.24u w=1u l=0.5u
+X18 VSS a_1318_171# a_1270_215# VSUBS nfet_05v0 ad=0.40405p pd=2.425u as=69.6f ps=0.82u w=0.58u l=0.6u
+X19 a_1942_582# a_448_573# a_1318_171# VSUBS nfet_05v0 ad=0.1508p pd=1.1u as=0.1508p ps=1.1u w=0.58u l=0.6u
+X20 VSS a_2234_172# Q VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X21 Q a_2234_172# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X22 VDD CLK a_36_146# w_n86_453# pfet_05v0 ad=0.4278p pd=2u as=0.6072p ps=3.64u w=1.38u l=0.5u
+X23 a_2234_172# a_1942_582# VSS VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3774p ps=2.06u w=1.32u l=0.6u
+X24 a_1270_215# a_448_573# a_1046_215# VSUBS nfet_05v0 ad=69.6f pd=0.82u as=0.1508p ps=1.1u w=0.58u l=0.6u
+X25 VSS a_2234_172# a_2186_216# VSUBS nfet_05v0 ad=0.3774p pd=2.06u as=69.6f ps=0.82u w=0.58u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__clkbuf_3 I VDD VSS Z w_n86_453# VSUBS
+X0 VDD a_224_573# Z w_n86_453# pfet_05v0 ad=0.42625p pd=1.995u as=0.42625p ps=1.995u w=1.375u l=0.5u
+X1 VSS a_224_573# Z VSUBS nfet_05v0 ad=0.264p pd=2.08u as=0.156p ps=1.12u w=0.6u l=0.6u
+X2 VSS I a_224_573# VSUBS nfet_05v0 ad=0.2025p pd=1.3u as=0.143p ps=1.07u w=0.55u l=0.6u
+X3 Z a_224_573# VSS VSUBS nfet_05v0 ad=0.156p pd=1.12u as=0.2025p ps=1.3u w=0.6u l=0.6u
+X4 VDD a_224_573# Z w_n86_453# pfet_05v0 ad=0.605p pd=3.63u as=0.42625p ps=1.995u w=1.375u l=0.5u
+X5 VDD I a_224_573# w_n86_453# pfet_05v0 ad=0.55p pd=2.175u as=0.42625p ps=1.995u w=1.375u l=0.5u
+X6 Z a_224_573# VDD w_n86_453# pfet_05v0 ad=0.42625p pd=1.995u as=0.55p ps=2.175u w=1.375u l=0.5u
+X7 a_224_573# I VSS VSUBS nfet_05v0 ad=0.143p pd=1.07u as=0.242p ps=1.98u w=0.55u l=0.6u
+X8 Z a_224_573# VSS VSUBS nfet_05v0 ad=0.156p pd=1.12u as=0.156p ps=1.12u w=0.6u l=0.6u
+X9 Z a_224_573# VDD w_n86_453# pfet_05v0 ad=0.42625p pd=1.995u as=0.42625p ps=1.995u w=1.375u l=0.5u
+X10 a_224_573# I VDD w_n86_453# pfet_05v0 ad=0.42625p pd=1.995u as=0.605p ps=3.63u w=1.375u l=0.5u
+X11 VSS a_224_573# Z VSUBS nfet_05v0 ad=0.156p pd=1.12u as=0.156p ps=1.12u w=0.6u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__dlyb_2 I VDD VSS Z w_n86_453# VSUBS
+X0 a_918_637# a_298_267# a_698_637# w_n86_453# pfet_05v0 ad=0.1584p pd=1.6u as=0.27p ps=1.98u w=0.36u l=0.5u
+X1 VDD a_298_267# a_698_637# w_n86_453# pfet_05v0 ad=0.528p pd=3.13u as=0.27p ps=1.98u w=0.36u l=0.5u
+X2 VDD I a_36_123# w_n86_453# pfet_05v0 ad=0.1458p pd=1.17u as=0.1584p ps=1.6u w=0.36u l=0.5u
+X3 VDD a_918_637# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.61305p ps=2.5u w=1.83u l=0.5u
+X4 a_486_637# a_36_123# a_298_267# w_n86_453# pfet_05v0 ad=0.27p pd=1.98u as=0.1584p ps=1.6u w=0.36u l=0.5u
+X5 VSS a_298_267# a_698_69# VSUBS nfet_05v0 ad=0.408p pd=2.52u as=0.27p ps=1.98u w=0.36u l=0.6u
+X6 a_918_637# a_298_267# a_698_69# VSUBS nfet_05v0 ad=0.1584p pd=1.6u as=0.27p ps=1.98u w=0.36u l=0.6u
+X7 a_486_637# a_36_123# VDD w_n86_453# pfet_05v0 ad=0.27p pd=1.98u as=0.1458p ps=1.17u w=0.36u l=0.5u
+X8 VSS I a_36_123# VSUBS nfet_05v0 ad=0.1278p pd=1.07u as=0.1584p ps=1.6u w=0.36u l=0.6u
+X9 Z a_918_637# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.408p ps=2.52u w=1.32u l=0.6u
+X10 a_506_123# a_36_123# a_298_267# VSUBS nfet_05v0 ad=0.27p pd=1.98u as=0.1584p ps=1.6u w=0.36u l=0.6u
+X11 Z a_918_637# VDD w_n86_453# pfet_05v0 ad=0.61305p pd=2.5u as=0.528p ps=3.13u w=1.83u l=0.5u
+X12 VSS a_918_637# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X13 a_506_123# a_36_123# VSS VSUBS nfet_05v0 ad=0.27p pd=1.98u as=0.1278p ps=1.07u w=0.36u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai31_2 A1 A2 A3 B VDD VSS ZN w_n86_453# VSUBS
+X0 VDD B ZN w_n86_453# pfet_05v0 ad=0.6292p pd=2.55u as=0.46882p ps=2.215u w=1.645u l=0.5u
+X1 ZN B VDD w_n86_453# pfet_05v0 ad=0.46882p pd=2.215u as=0.7238p ps=4.17u w=1.645u l=0.5u
+X2 a_36_69# A2 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 a_36_69# B VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X5 ZN A1 a_906_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X6 VDD A3 a_1578_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X7 ZN A3 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X8 a_1578_573# A2 a_1354_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X9 VSS B a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X10 a_692_573# A3 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.6292p ps=2.55u w=1.83u l=0.5u
+X11 ZN A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X12 a_906_573# A2 a_692_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X13 a_36_69# A3 ZN VSUBS nfet_05v0 ad=0.891p pd=3.99u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X14 a_1354_573# A1 ZN w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X15 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai22_2 A1 A2 B1 B2 VDD VSS ZN w_n86_453# VSUBS
+X0 a_1140_573# A2 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.6588p ps=2.55u w=1.83u l=0.5u
+X1 a_36_69# B2 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 a_36_69# B1 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 ZN A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 VDD A2 a_1578_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X5 a_244_573# B2 VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X6 VSS B1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 ZN B1 a_244_573# w_n86_453# pfet_05v0 ad=0.61305p pd=2.5u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X8 a_1578_573# A1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X9 VSS B2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X10 VDD B2 a_682_573# w_n86_453# pfet_05v0 ad=0.6588p pd=2.55u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X11 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X12 a_682_573# B1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.61305p ps=2.5u w=1.83u l=0.5u
+X13 a_36_69# A2 ZN VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X14 ZN A1 a_1140_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X15 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nand4_2 A1 A2 A3 A4 VDD VSS ZN w_n86_453# VSUBS
+X0 a_1254_69# A2 a_1060_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2442p ps=1.69u w=1.32u l=0.6u
+X1 ZN A4 VDD w_n86_453# pfet_05v0 ad=0.5632p pd=3.44u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X2 VSS A4 a_1458_69# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.2442p ps=1.69u w=1.32u l=0.6u
+X3 VDD A4 ZN w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.5632p ps=3.44u w=1.28u l=0.5u
+X4 a_1458_69# A3 a_1254_69# VSUBS nfet_05v0 ad=0.2442p pd=1.69u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X5 ZN A3 VDD w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X6 a_632_69# A2 a_438_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2442p ps=1.69u w=1.32u l=0.6u
+X7 VDD A2 ZN w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X8 a_244_69# A4 VSS VSUBS nfet_05v0 ad=0.2442p pd=1.69u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X9 ZN A1 VDD w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X10 VDD A1 ZN w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X11 a_438_69# A3 a_244_69# VSUBS nfet_05v0 ad=0.2442p pd=1.69u as=0.2442p ps=1.69u w=1.32u l=0.6u
+X12 ZN A1 a_632_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X13 ZN A2 VDD w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X14 VDD A3 ZN w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X15 a_1060_69# A1 ZN VSUBS nfet_05v0 ad=0.2442p pd=1.69u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__or3_2 A1 A2 A3 VDD VSS Z w_n86_453# VSUBS
+X0 a_36_69# A2 VSS VSUBS nfet_05v0 ad=0.273p pd=1.57u as=0.273p ps=1.57u w=1.05u l=0.6u
+X1 a_458_573# A2 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X2 a_244_573# A1 a_36_69# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X3 VSS A3 a_36_69# VSUBS nfet_05v0 ad=0.4215p pd=2.02u as=0.273p ps=1.57u w=1.05u l=0.6u
+X4 VSS A1 a_36_69# VSUBS nfet_05v0 ad=0.273p pd=1.57u as=0.462p ps=2.98u w=1.05u l=0.6u
+X5 VSS a_36_69# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X6 VDD A3 a_458_573# w_n86_453# pfet_05v0 ad=0.732p pd=2.63u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X7 VDD a_36_69# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X8 Z a_36_69# VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.732p ps=2.63u w=1.83u l=0.5u
+X9 Z a_36_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.4215p ps=2.02u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__aoi22_2 A1 A2 B1 B2 VDD VSS ZN w_n86_453# VSUBS
+X0 a_36_573# B1 VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X1 VDD B1 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X2 VSS A2 a_1468_69# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X3 a_36_573# B2 VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X4 ZN A2 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X5 a_36_573# A1 ZN w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X6 ZN B1 a_244_69# VSUBS nfet_05v0 ad=0.3663p pd=1.875u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X7 a_659_69# B1 ZN VSUBS nfet_05v0 ad=0.1881p pd=1.605u as=0.3663p ps=1.875u w=1.32u l=0.6u
+X8 a_244_69# B2 VSS VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X9 a_1468_69# A1 ZN VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X10 ZN A1 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X11 a_36_573# A2 ZN w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X12 VSS B2 a_659_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.1881p ps=1.605u w=1.32u l=0.6u
+X13 ZN A1 a_1060_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X14 VDD B2 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X15 a_1060_69# A2 VSS VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nor3_2 A1 A2 A3 VDD VSS ZN w_n86_453# VSUBS
+X0 a_468_573# A2 a_244_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X1 ZN A1 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X2 VDD A3 a_1130_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X3 ZN A2 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X4 VSS A2 ZN VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X5 a_1130_573# A2 a_906_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X6 a_244_573# A3 VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X7 VSS A1 ZN VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X8 VSS A3 ZN VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.3476p ps=2.46u w=0.79u l=0.6u
+X9 a_906_573# A1 ZN w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X10 ZN A1 a_468_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X11 ZN A3 VSS VSUBS nfet_05v0 ad=0.3476p pd=2.46u as=0.2054p ps=1.31u w=0.79u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nor2_2 A1 A2 VDD VSS ZN w_n86_453# VSUBS
+X0 a_672_573# A1 ZN w_n86_453# pfet_05v0 ad=0.61305p pd=2.5u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X1 ZN A1 VSS VSUBS nfet_05v0 ad=0.2392p pd=1.44u as=0.2392p ps=1.44u w=0.92u l=0.6u
+X2 ZN A1 a_234_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X3 VSS A1 ZN VSUBS nfet_05v0 ad=0.2392p pd=1.44u as=0.2392p ps=1.44u w=0.92u l=0.6u
+X4 a_234_573# A2 VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X5 VDD A2 a_672_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.61305p ps=2.5u w=1.83u l=0.5u
+X6 VSS A2 ZN VSUBS nfet_05v0 ad=0.4048p pd=2.72u as=0.2392p ps=1.44u w=0.92u l=0.6u
+X7 ZN A2 VSS VSUBS nfet_05v0 ad=0.2392p pd=1.44u as=0.4048p ps=2.72u w=0.92u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__and3_2 A1 A2 A3 VDD VSS Z w_n86_453# VSUBS
+X0 Z a_47_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X1 Z a_47_69# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.585p ps=2.53u w=1.83u l=0.5u
+X2 VSS a_47_69# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 VDD a_47_69# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X4 VSS A3 a_439_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X5 a_255_69# A1 a_47_69# VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X6 a_439_69# A2 a_255_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X7 VDD A1 a_47_69# w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.6424p ps=3.8u w=1.46u l=0.5u
+X8 a_47_69# A2 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X9 VDD A3 a_47_69# w_n86_453# pfet_05v0 ad=0.585p pd=2.53u as=0.3796p ps=1.98u w=1.46u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__mux2_2 I0 I1 S VDD VSS Z w_n86_453# VSUBS
+X0 a_124_25# a_848_529# a_692_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.7137p ps=2.61u w=1.83u l=0.5u
+X1 VSS I0 a_1084_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3168p ps=1.8u w=1.32u l=0.6u
+X2 a_1152_573# S a_124_25# w_n86_453# pfet_05v0 ad=0.2196p pd=2.07u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X3 a_1084_69# a_848_529# a_124_25# VSUBS nfet_05v0 ad=0.3168p pd=1.8u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 VSS a_124_25# Z VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X5 a_692_69# I1 VSS VSUBS nfet_05v0 ad=0.1584p pd=1.56u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X6 VDD a_124_25# Z w_n86_453# pfet_05v0 ad=0.6588p pd=2.55u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X7 VDD I0 a_1152_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.2196p ps=2.07u w=1.83u l=0.5u
+X8 a_124_25# S a_692_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.1584p ps=1.56u w=1.32u l=0.6u
+X9 Z a_124_25# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X10 a_692_573# I1 VDD w_n86_453# pfet_05v0 ad=0.7137p pd=2.61u as=0.6588p ps=2.55u w=1.83u l=0.5u
+X11 a_848_529# S VDD w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X12 Z a_124_25# VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X13 a_848_529# S VSS VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__xor2_2 A1 A2 VDD VSS Z w_n86_453# VSUBS
+X0 a_912_574# A1 a_678_574# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.61305p ps=2.5u w=1.83u l=0.5u
+X1 VSS A1 a_244_166# VSUBS nfet_05v0 ad=0.363p pd=2.02u as=0.1056p ps=0.98u w=0.66u l=0.6u
+X2 a_688_69# a_36_166# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.363p ps=2.02u w=1.32u l=0.6u
+X3 VSS a_678_574# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 VDD A2 a_912_574# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X5 a_678_574# A1 a_688_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X6 Z a_678_574# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X7 a_244_166# A2 a_36_166# VSUBS nfet_05v0 ad=0.1056p pd=0.98u as=0.2904p ps=2.2u w=0.66u l=0.6u
+X8 a_678_574# a_36_166# VDD w_n86_453# pfet_05v0 ad=0.61305p pd=2.5u as=0.52613p ps=2.58u w=1.83u l=0.5u
+X9 Z a_678_574# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X10 a_36_166# A2 VDD w_n86_453# pfet_05v0 ad=0.2379p pd=1.435u as=0.4026p ps=2.71u w=0.915u l=0.5u
+X11 VDD a_678_574# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X12 VDD A1 a_36_166# w_n86_453# pfet_05v0 ad=0.52613p pd=2.58u as=0.2379p ps=1.435u w=0.915u l=0.5u
+X13 a_688_69# A2 a_678_574# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nand3_4 A1 A2 A3 VDD VSS ZN w_n86_453# VSUBS
+X0 VDD A3 ZN w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X1 VDD A1 ZN w_n86_453# pfet_05v0 ad=0.6424p pd=3.8u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X2 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 a_672_69# A3 VSS VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 ZN A2 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X5 ZN A3 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X6 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 VDD A2 ZN w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X8 ZN A1 VDD w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X9 VDD A3 ZN w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X10 a_36_69# A2 a_672_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X11 ZN A1 VDD w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X12 a_1732_69# A2 a_1528_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X13 a_244_69# A2 a_36_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X14 ZN A3 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X15 a_1528_69# A3 VSS VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X16 VDD A2 ZN w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X17 a_1100_69# A2 a_36_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X18 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X19 VDD A1 ZN w_n86_453# pfet_05v0 ad=0.4526p pd=2.08u as=0.4526p ps=2.08u w=1.46u l=0.5u
+X20 ZN A1 a_1732_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X21 ZN A2 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.6424p ps=3.8u w=1.46u l=0.5u
+X22 VSS A3 a_244_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X23 VSS A3 a_1100_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__aoi21_2 A1 A2 B VDD VSS ZN w_n86_453# VSUBS
+X0 VSS A2 a_1133_69# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.1584p ps=1.56u w=1.32u l=0.6u
+X1 a_49_573# A1 ZN w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.5856p ps=2.47u w=1.83u l=0.5u
+X2 VDD B a_49_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X3 ZN A1 a_49_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X4 a_741_69# A2 VSS VSUBS nfet_05v0 ad=0.1584p pd=1.56u as=0.402p ps=2.02u w=1.32u l=0.6u
+X5 ZN B VSS VSUBS nfet_05v0 ad=0.2392p pd=1.44u as=0.4048p ps=2.72u w=0.92u l=0.6u
+X6 a_49_573# A2 ZN w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X7 a_49_573# B VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X8 ZN A2 a_49_573# w_n86_453# pfet_05v0 ad=0.5856p pd=2.47u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X9 VSS B ZN VSUBS nfet_05v0 ad=0.402p pd=2.02u as=0.2392p ps=1.44u w=0.92u l=0.6u
+X10 ZN A1 a_741_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.1584p ps=1.56u w=1.32u l=0.6u
+X11 a_1133_69# A1 ZN VSUBS nfet_05v0 ad=0.1584p pd=1.56u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai211_2 A1 A2 B C VDD VSS ZN w_n86_453# VSUBS
+X0 a_1146_69# B a_36_69# VSUBS nfet_05v0 ad=0.2442p pd=1.69u as=0.363p ps=1.87u w=1.32u l=0.6u
+X1 a_36_69# A2 ZN VSUBS nfet_05v0 ad=0.363p pd=1.87u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 ZN A1 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X4 a_244_573# A2 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X5 ZN B VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.585p ps=2.53u w=1.46u l=0.5u
+X6 VDD C ZN w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X7 a_1564_69# C VSS VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X8 a_36_69# B a_1564_69# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X9 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X10 ZN A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X11 ZN C VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X12 VDD A2 a_682_573# w_n86_453# pfet_05v0 ad=0.585p pd=2.53u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X13 VDD B ZN w_n86_453# pfet_05v0 ad=0.6424p pd=3.8u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X14 VSS C a_1146_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2442p ps=1.69u w=1.32u l=0.6u
+X15 a_682_573# A1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai21_2 A1 A2 B VDD VSS ZN w_n86_453# VSUBS
+X0 VDD B ZN w_n86_453# pfet_05v0 ad=0.6292p pd=2.55u as=0.4277p ps=2.165u w=1.645u l=0.5u
+X1 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 VDD A2 a_1130_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X3 a_36_69# B VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X5 a_1130_573# A1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X6 ZN A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 VSS B a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X8 a_692_573# A2 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.6292p ps=2.55u w=1.83u l=0.5u
+X9 ZN A1 a_692_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X10 ZN B VDD w_n86_453# pfet_05v0 ad=0.4277p pd=2.165u as=0.7238p ps=4.17u w=1.645u l=0.5u
+X11 a_36_69# A2 ZN VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__clkinv_2 I VDD VSS ZN w_n86_453# VSUBS
+X0 ZN I VSS VSUBS nfet_05v0 ad=0.1898p pd=1.25u as=0.3212p ps=2.34u w=0.73u l=0.6u
+X1 VDD I ZN w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X2 VSS I ZN VSUBS nfet_05v0 ad=0.3212p pd=2.34u as=0.1898p ps=1.25u w=0.73u l=0.6u
+X3 ZN I VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__nand3_2 A1 A2 A3 VDD VSS ZN w_n86_453# VSUBS
+X0 VDD A3 ZN w_n86_453# pfet_05v0 ad=0.6424p pd=3.8u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X1 ZN A1 a_448_68# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X2 a_1040_68# A2 a_856_68# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X3 ZN A3 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.6424p ps=3.8u w=1.46u l=0.5u
+X4 a_448_68# A2 a_272_68# VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.1848p ps=1.6u w=1.32u l=0.6u
+X5 VSS A3 a_1040_68# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X6 VDD A2 ZN w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X7 ZN A1 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X8 a_856_68# A1 ZN VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X9 VDD A1 ZN w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+X10 a_272_68# A3 VSS VSUBS nfet_05v0 ad=0.1848p pd=1.6u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X11 ZN A2 VDD w_n86_453# pfet_05v0 ad=0.3796p pd=1.98u as=0.3796p ps=1.98u w=1.46u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__or2_2 A1 A2 VDD VSS Z w_n86_453# VSUBS
+X0 VSS a_56_573# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X1 VSS A2 a_56_573# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 VDD A2 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X3 a_244_573# A1 a_56_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X4 Z a_56_573# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X5 a_56_573# A1 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X6 VDD a_56_573# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X7 Z a_56_573# VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__and2_4 A1 A2 VDD VSS Z w_n86_453# VSUBS
+X0 VDD A2 a_224_611# w_n86_453# pfet_05v0 ad=0.612p pd=2.53u as=0.4264p ps=2.16u w=1.64u l=0.5u
+X1 Z a_224_611# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 VSS a_224_611# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X3 a_224_611# A1 a_244_69# VSUBS nfet_05v0 ad=0.3663p pd=1.875u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X4 a_659_69# A1 a_224_611# VSUBS nfet_05v0 ad=0.1881p pd=1.605u as=0.3663p ps=1.875u w=1.32u l=0.6u
+X5 a_244_69# A2 VSS VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X6 VSS a_224_611# Z VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 Z a_224_611# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.612p ps=2.53u w=1.83u l=0.5u
+X8 a_224_611# A2 VDD w_n86_453# pfet_05v0 ad=0.4264p pd=2.16u as=0.7216p ps=4.16u w=1.64u l=0.5u
+X9 VDD a_224_611# Z w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X10 VSS A2 a_659_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.1881p ps=1.605u w=1.32u l=0.6u
+X11 Z a_224_611# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X12 VDD A1 a_224_611# w_n86_453# pfet_05v0 ad=0.4264p pd=2.16u as=0.4264p ps=2.16u w=1.64u l=0.5u
+X13 a_224_611# A1 VDD w_n86_453# pfet_05v0 ad=0.4264p pd=2.16u as=0.4264p ps=2.16u w=1.64u l=0.5u
+X14 VDD a_224_611# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X15 Z a_224_611# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__clkbuf_4 I VDD VSS Z w_n86_453# VSUBS
+X0 a_224_573# I VSS VSUBS nfet_05v0 ad=0.1898p pd=1.25u as=0.3212p ps=2.34u w=0.73u l=0.6u
+X1 Z a_224_573# VSS VSUBS nfet_05v0 ad=0.208p pd=1.32u as=0.208p ps=1.32u w=0.8u l=0.6u
+X2 VDD a_224_573# Z w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X3 VSS a_224_573# Z VSUBS nfet_05v0 ad=0.208p pd=1.32u as=0.208p ps=1.32u w=0.8u l=0.6u
+X4 VDD a_224_573# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X5 VDD I a_224_573# w_n86_453# pfet_05v0 ad=0.732p pd=2.63u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X6 Z a_224_573# VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.732p ps=2.63u w=1.83u l=0.5u
+X7 VSS a_224_573# Z VSUBS nfet_05v0 ad=0.352p pd=2.48u as=0.208p ps=1.32u w=0.8u l=0.6u
+X8 VSS I a_224_573# VSUBS nfet_05v0 ad=0.2695p pd=1.5u as=0.1898p ps=1.25u w=0.73u l=0.6u
+X9 Z a_224_573# VSS VSUBS nfet_05v0 ad=0.208p pd=1.32u as=0.2695p ps=1.5u w=0.8u l=0.6u
+X10 Z a_224_573# VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X11 a_224_573# I VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__and2_2 A1 A2 VDD VSS Z w_n86_453# VSUBS
+X0 Z a_39_69# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.6486p ps=2.57u w=1.83u l=0.5u
+X1 VSS a_39_69# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 VDD a_39_69# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X3 a_247_69# A1 a_39_69# VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X4 a_39_69# A1 VDD w_n86_453# pfet_05v0 ad=0.4264p pd=2.16u as=0.7216p ps=4.16u w=1.64u l=0.5u
+X5 VDD A2 a_39_69# w_n86_453# pfet_05v0 ad=0.6486p pd=2.57u as=0.4264p ps=2.16u w=1.64u l=0.5u
+X6 Z a_39_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X7 VSS A2 a_247_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2112p ps=1.64u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__aoi221_2 A1 A2 B1 B2 C VDD VSS ZN w_n86_453# VSUBS
+X0 a_504_96# B2 VSS VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.3555p ps=1.885u w=1.185u l=0.6u
+X1 ZN B1 a_504_96# VSUBS nfet_05v0 ad=0.3081p pd=1.705u as=0.1422p ps=1.425u w=1.185u l=0.6u
+X2 a_56_573# C a_244_573# w_n86_453# pfet_05v0 ad=0.50782p pd=2.385u as=0.6405p ps=2.53u w=1.83u l=0.5u
+X3 ZN C VSS VSUBS nfet_05v0 ad=0.36142p pd=1.9u as=0.3555p ps=1.885u w=0.79u l=0.6u
+X4 a_244_573# C a_56_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X5 VDD B1 a_244_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4941p ps=2.37u w=1.83u l=0.5u
+X6 a_244_573# B2 VDD w_n86_453# pfet_05v0 ad=0.6405p pd=2.53u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X7 VDD B2 a_244_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X8 a_1979_96# A2 VSS VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.3081p ps=1.705u w=1.185u l=0.6u
+X9 ZN A1 a_56_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.50782p ps=2.385u w=1.83u l=0.5u
+X10 a_244_573# B1 VDD w_n86_453# pfet_05v0 ad=0.4941p pd=2.37u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X11 a_56_573# A1 ZN w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X12 a_56_573# A2 ZN w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X13 ZN A2 a_56_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X14 a_1587_96# A1 ZN VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.36142p ps=1.9u w=1.185u l=0.6u
+X15 VSS C ZN VSUBS nfet_05v0 ad=0.3555p pd=1.885u as=0.3476p ps=2.46u w=0.79u l=0.6u
+X16 VSS A2 a_1587_96# VSUBS nfet_05v0 ad=0.3081p pd=1.705u as=0.1422p ps=1.425u w=1.185u l=0.6u
+X17 ZN A1 a_1979_96# VSUBS nfet_05v0 ad=0.5214p pd=3.25u as=0.1422p ps=1.425u w=1.185u l=0.6u
+X18 a_896_96# B1 ZN VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.3081p ps=1.705u w=1.185u l=0.6u
+X19 VSS B2 a_896_96# VSUBS nfet_05v0 ad=0.3555p pd=1.885u as=0.1422p ps=1.425u w=1.185u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__or4_4 A1 A2 A3 A4 VDD VSS Z w_n86_453# VSUBS
+X0 VSS A1 a_244_69# VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X1 VSS A3 a_244_69# VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X2 a_458_573# A3 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X3 VDD a_244_69# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X4 a_244_69# A1 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X5 VSS a_244_69# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X6 a_1130_573# A1 a_244_69# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X7 VDD A4 a_1578_573# w_n86_453# pfet_05v0 ad=0.77775p pd=2.68u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X8 a_244_573# A4 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X9 VSS a_244_69# Z VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X10 Z a_244_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3825p ps=2.02u w=1.32u l=0.6u
+X11 a_244_69# A2 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X12 a_1578_573# A3 a_1354_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X13 a_244_69# A4 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.3476p ps=2.46u w=0.79u l=0.6u
+X14 VDD a_244_69# Z w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X15 Z a_244_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X16 Z a_244_69# VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X17 a_244_69# A3 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X18 a_244_69# A1 a_682_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X19 a_682_573# A2 a_458_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X20 VSS A4 a_244_69# VSUBS nfet_05v0 ad=0.3825p pd=2.02u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X21 a_1354_573# A2 a_1130_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X22 Z a_244_69# VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.77775p ps=2.68u w=1.83u l=0.5u
+X23 VSS A2 a_244_69# VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai32_2 A1 A2 A3 B1 B2 VDD VSS ZN w_n86_453# VSUBS
+X0 a_36_69# B2 ZN VSUBS nfet_05v0 ad=0.8976p pd=4u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X1 a_36_69# A1 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 VDD A3 a_1120_573# w_n86_453# pfet_05v0 ad=0.6588p pd=2.55u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X3 a_36_69# A2 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 a_458_573# A2 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X5 VSS A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X6 a_1588_573# B2 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.6588p ps=2.55u w=1.83u l=0.5u
+X7 ZN B1 a_1588_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X8 a_244_573# A3 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X9 VSS A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X10 VDD B2 a_2026_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X11 VSS A3 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X12 ZN B1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X13 a_1120_573# A2 a_906_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X14 ZN B2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X15 a_906_573# A1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X16 ZN A1 a_458_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X17 a_36_69# B1 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X18 a_2026_573# B1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X19 a_36_69# A3 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__or4_2 A1 A2 A3 A4 VDD VSS Z w_n86_453# VSUBS
+X0 VSS A4 a_56_573# VSUBS nfet_05v0 ad=0.3825p pd=2.02u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X1 VSS A2 a_56_573# VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X2 a_458_573# A2 a_244_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X3 a_244_573# A1 a_56_573# w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X4 VDD a_56_573# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X5 a_56_573# A3 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X6 a_56_573# A1 VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.3476p ps=2.46u w=0.79u l=0.6u
+X7 Z a_56_573# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3825p ps=2.02u w=1.32u l=0.6u
+X8 Z a_56_573# VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.732p ps=2.63u w=1.83u l=0.5u
+X9 VDD A4 a_682_573# w_n86_453# pfet_05v0 ad=0.732p pd=2.63u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X10 a_682_573# A3 a_458_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X11 VSS a_56_573# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__addh_1 A B CO S VDD VSS w_n86_453# VSUBS
+X0 a_124_25# B a_516_201# VSUBS nfet_05v0 ad=0.2904p pd=2.2u as=79.2f ps=0.9u w=0.66u l=0.6u
+X1 S a_1052_201# VSS VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.363p ps=2.02u w=1.32u l=0.6u
+X2 a_516_201# A VSS VSUBS nfet_05v0 ad=79.2f pd=0.9u as=0.3828p ps=2.08u w=0.66u l=0.6u
+X3 a_1052_201# B a_844_201# VSUBS nfet_05v0 ad=0.1716p pd=1.18u as=0.2904p ps=2.2u w=0.66u l=0.6u
+X4 a_124_25# A VDD w_n86_453# pfet_05v0 ad=0.2379p pd=1.435u as=0.5307p ps=2.59u w=0.915u l=0.5u
+X5 VDD a_124_25# a_1052_201# w_n86_453# pfet_05v0 ad=0.50325p pd=2.53u as=0.3294p ps=1.635u w=0.915u l=0.5u
+X6 S a_1052_201# VDD w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.50325p ps=2.53u w=1.83u l=0.5u
+X7 VDD a_124_25# CO w_n86_453# pfet_05v0 ad=0.5307p pd=2.59u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X8 VSS a_124_25# a_844_201# VSUBS nfet_05v0 ad=0.363p pd=2.02u as=0.1716p ps=1.18u w=0.66u l=0.6u
+X9 VSS a_124_25# CO VSUBS nfet_05v0 ad=0.3828p pd=2.08u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X10 VDD B a_124_25# w_n86_453# pfet_05v0 ad=0.4026p pd=2.71u as=0.2379p ps=1.435u w=0.915u l=0.5u
+X11 a_1052_691# B VDD w_n86_453# pfet_05v0 ad=0.2379p pd=1.435u as=0.4026p ps=2.71u w=0.915u l=0.5u
+X12 a_844_201# A a_1052_201# VSUBS nfet_05v0 ad=0.1716p pd=1.18u as=0.1716p ps=1.18u w=0.66u l=0.6u
+X13 a_1052_201# A a_1052_691# w_n86_453# pfet_05v0 ad=0.3294p pd=1.635u as=0.2379p ps=1.435u w=0.915u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__and4_2 A1 A2 A3 A4 VDD VSS Z w_n86_453# VSUBS
+X0 Z a_47_69# VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X1 a_47_69# A1 VDD w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.5632p ps=3.44u w=1.28u l=0.5u
+X2 VDD A2 a_47_69# w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X3 a_47_69# A3 VDD w_n86_453# pfet_05v0 ad=0.3328p pd=1.8u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X4 VDD A4 a_47_69# w_n86_453# pfet_05v0 ad=0.558p pd=2.53u as=0.3328p ps=1.8u w=1.28u l=0.5u
+X5 Z a_47_69# VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.558p ps=2.53u w=1.83u l=0.5u
+X6 a_643_69# A3 a_439_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2772p ps=1.74u w=1.32u l=0.6u
+X7 VDD a_47_69# Z w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X8 a_255_69# A1 a_47_69# VSUBS nfet_05v0 ad=0.2112p pd=1.64u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X9 a_439_69# A2 a_255_69# VSUBS nfet_05v0 ad=0.2772p pd=1.74u as=0.2112p ps=1.64u w=1.32u l=0.6u
+X10 VSS a_47_69# Z VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X11 VSS A4 a_643_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.2772p ps=1.74u w=1.32u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__aoi211_2 A1 A2 B C VDD VSS ZN w_n86_453# VSUBS
+X0 a_36_573# A1 ZN w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X1 VSS C ZN VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X2 ZN A1 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X3 a_244_70# A2 VSS VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.5214p ps=3.25u w=1.185u l=0.6u
+X4 a_36_573# A2 ZN w_n86_453# pfet_05v0 ad=0.8601p pd=2.77u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X5 ZN A1 a_244_70# VSUBS nfet_05v0 ad=0.3081p pd=1.705u as=0.1422p ps=1.425u w=1.185u l=0.6u
+X6 a_1492_573# C VDD w_n86_453# pfet_05v0 ad=0.4392p pd=2.31u as=0.549p ps=2.43u w=1.83u l=0.5u
+X7 a_1124_573# B a_36_573# w_n86_453# pfet_05v0 ad=0.2196p pd=2.07u as=0.8601p ps=2.77u w=1.83u l=0.5u
+X8 ZN C VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.2054p ps=1.31u w=0.79u l=0.6u
+X9 VDD C a_1124_573# w_n86_453# pfet_05v0 ad=0.549p pd=2.43u as=0.2196p ps=2.07u w=1.83u l=0.5u
+X10 ZN B VSS VSUBS nfet_05v0 ad=0.2054p pd=1.31u as=0.3555p ps=1.885u w=0.79u l=0.6u
+X11 a_636_70# A1 ZN VSUBS nfet_05v0 ad=0.1422p pd=1.425u as=0.3081p ps=1.705u w=1.185u l=0.6u
+X12 ZN A2 a_36_573# w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.8052p ps=4.54u w=1.83u l=0.5u
+X13 VSS A2 a_636_70# VSUBS nfet_05v0 ad=0.3555p pd=1.885u as=0.1422p ps=1.425u w=1.185u l=0.6u
+X14 a_36_573# B a_1492_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.4392p ps=2.31u w=1.83u l=0.5u
+X15 VSS B ZN VSUBS nfet_05v0 ad=0.3476p pd=2.46u as=0.2054p ps=1.31u w=0.79u l=0.6u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__clkinv_3 I VDD VSS ZN w_n86_453# VSUBS
+X0 ZN I VDD w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X1 VSS I ZN VSUBS nfet_05v0 ad=0.1898p pd=1.25u as=0.1898p ps=1.25u w=0.73u l=0.6u
+X2 VDD I ZN w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X3 ZN I VSS VSUBS nfet_05v0 ad=0.1898p pd=1.25u as=0.3212p ps=2.34u w=0.73u l=0.6u
+X4 ZN I VSS VSUBS nfet_05v0 ad=0.3212p pd=2.34u as=0.1898p ps=1.25u w=0.73u l=0.6u
+X5 ZN I VDD w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__inv_2 I VDD VSS ZN w_n86_453# VSUBS
+X0 VDD I ZN w_n86_453# pfet_05v0 ad=1.14375p pd=4.91u as=0.59475p ps=2.48u w=1.83u l=0.5u
+X1 ZN I VSS VSUBS nfet_05v0 ad=0.363p pd=1.87u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X2 VSS I ZN VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.363p ps=1.87u w=1.32u l=0.6u
+X3 ZN I VDD w_n86_453# pfet_05v0 ad=0.59475p pd=2.48u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt gf180mcu_fd_sc_mcu9t5v0__oai221_2 A1 A2 B1 B2 C VDD VSS ZN w_n86_453# VSUBS
+X0 ZN C VDD w_n86_453# pfet_05v0 ad=0.585p pd=2.53u as=0.585p ps=2.53u w=1.46u l=0.5u
+X1 ZN A2 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X2 a_474_573# B2 VDD w_n86_453# pfet_05v0 ad=0.4758p pd=2.35u as=0.585p ps=2.53u w=1.83u l=0.5u
+X3 a_244_69# B2 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X4 a_2044_573# A2 VDD w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.5673p ps=2.45u w=1.83u l=0.5u
+X5 ZN A1 a_36_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3828p ps=1.9u w=1.32u l=0.6u
+X6 ZN B1 a_474_573# w_n86_453# pfet_05v0 ad=0.61305p pd=2.5u as=0.4758p ps=2.35u w=1.83u l=0.5u
+X7 a_244_69# B1 VSS VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X8 a_36_69# C a_244_69# VSUBS nfet_05v0 ad=0.3828p pd=1.9u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X9 a_36_69# A2 ZN VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X10 VSS B1 a_244_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.3432p ps=1.84u w=1.32u l=0.6u
+X11 VDD A2 a_1606_573# w_n86_453# pfet_05v0 ad=0.5673p pd=2.45u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X12 a_244_69# C a_36_69# VSUBS nfet_05v0 ad=0.363p pd=1.87u as=0.5808p ps=3.52u w=1.32u l=0.6u
+X13 VSS B2 a_244_69# VSUBS nfet_05v0 ad=0.3432p pd=1.84u as=0.363p ps=1.87u w=1.32u l=0.6u
+X14 VDD C ZN w_n86_453# pfet_05v0 ad=0.585p pd=2.53u as=0.6424p ps=3.8u w=1.46u l=0.5u
+X15 VDD B2 a_912_573# w_n86_453# pfet_05v0 ad=0.585p pd=2.53u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X16 a_1606_573# A1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.585p ps=2.53u w=1.83u l=0.5u
+X17 ZN A1 a_2044_573# w_n86_453# pfet_05v0 ad=0.8052p pd=4.54u as=0.52155p ps=2.4u w=1.83u l=0.5u
+X18 a_912_573# B1 ZN w_n86_453# pfet_05v0 ad=0.52155p pd=2.4u as=0.61305p ps=2.5u w=1.83u l=0.5u
+X19 a_36_69# A1 ZN VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.3432p ps=1.84u w=1.32u l=0.6u
+.ends
+
+.subckt sar_adc comparator data_out[0] data_out[10] data_out[11] data_out[12] data_out[13]
++ data_out[14] data_out[15] data_out[1] data_out[2] data_out[3] data_out[4] data_out[5]
++ data_out[6] data_out[7] data_out[8] data_out[9] sample_hold clk dac[0] dac[10] dac[11]
++ dac[12] dac[13] dac[14] dac[15] dac[1] dac[2] dac[3] dac[4] dac[5] dac[6] dac[7]
++ dac[8] dac[9] VDD VSS
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_18 gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/B gf180mcu_fd_sc_mcu9t5v0__and2_2_8/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2_18/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_30 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_19/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_31/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_3_3 clk VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_6 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_6/I VDD VSS dac[4]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_1 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_1/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai22_2_1 gf180mcu_fd_sc_mcu9t5v0__oai22_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__oai22_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_0/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_11/Z VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand4_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_0/B gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_2/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand4_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_30 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_30/I VDD VSS data_out[7]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_19 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi22_2_1/B1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_20 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_20/D
++ gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_31 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__dffq_2_31/D
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/B VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_0/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_7 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_7/I VDD VSS dac[1]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A1
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_2/A3 gf180mcu_fd_sc_mcu9t5v0__oai31_2_2/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai22_2_2 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_5/A3 gf180mcu_fd_sc_mcu9t5v0__mux2_2_13/Z VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai22_2_2/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand4_2_1 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_0/B gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand4_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_31 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_31/I VDD VSS data_out[15]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_20 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_20/I VDD VSS dac[11]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_21 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__and2_2_5/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_10 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_6/Z
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_6/I1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_32 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__inv_2_2/ZN
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_20/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_1/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi22_2_0 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_4/I gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/B gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/Z VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi22_2_0/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi22_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_8 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_8/I VDD VSS dac[0]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_3 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/A3 gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand4_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/A3 gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/A2 VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand4_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_10 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_10/I VDD VSS dac[5]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_32 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/Q VDD VSS data_out[13]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_21 gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/I0 VDD VSS dac[12]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_11 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_11/D
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I0 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_22 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_22/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_18/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_33 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_16/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_24/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_2/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi22_2_1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_7/ZN
++ gf180mcu_fd_sc_mcu9t5v0__aoi22_2_1/B1 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi22_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_9 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_9/I VDD VSS dac[3]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_4 gf180mcu_fd_sc_mcu9t5v0__or2_2_4/A2 gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A1
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A2 gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor3_2_0 gf180mcu_fd_sc_mcu9t5v0__and3_2_6/Z gf180mcu_fd_sc_mcu9t5v0__and3_2_9/Z
++ gf180mcu_fd_sc_mcu9t5v0__nor3_2_0/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor3_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_22 sample_hold VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_11 gf180mcu_fd_sc_mcu9t5v0__mux2_2_6/I1 VDD VSS data_out[10]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_33 gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I1 VDD VSS data_out[14]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_12 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/Z
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_23 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__or3_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_34 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_20/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_30/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_10 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_3 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_3/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi22_2_2 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_5/I gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/B gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/ZN VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi22_2_2/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi22_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_5 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_5/A3 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_5/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor3_2_1 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor3_2_1/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_23 comparator VDD VSS gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_12 gf180mcu_fd_sc_mcu9t5v0__dffq_2_8/Q VDD VSS data_out[2]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_0 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_0/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_0/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_24 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_24/D
++ gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_35 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_18/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_25/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_13 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/Z
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/I1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_4 gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_4/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_24 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_24/I VDD VSS data_out[8]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_13 gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/I1 VDD VSS data_out[9]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_0 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_6/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_1/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_0/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_1 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/B
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_1/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_25 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_25/D
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_14 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_14/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_4/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_36 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_21/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_27/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_5 gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_5/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_25 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_25/I VDD VSS data_out[3]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_14 gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/B VDD VSS dac[8]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__xor2_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__xor2_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__xor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_1 gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/I0 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_2/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_2 gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/I0 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_2/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_26 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_14/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_26/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_15 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_15/D
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/I0 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_37 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_37/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_9/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__or3_2_6 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A3
++ gf180mcu_fd_sc_mcu9t5v0__xor2_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_6/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__or3_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_20 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_3/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_30/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_20/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_26 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_26/I VDD VSS data_out[11]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_15 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 VDD VSS dac[6]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_2 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_7/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_0/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_2/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_3 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_6/I gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_3/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_27 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_15/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_28/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_16 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_16/D
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_38 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_10 gf180mcu_fd_sc_mcu9t5v0__oai31_2_1/ZN gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/I1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_21 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_8/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_27/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_21/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_4_0 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A1
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_4
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_16 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/Q VDD VSS dac[13]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_27 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_27/I VDD VSS data_out[0]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_3 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_5/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_8/Q
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_3/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_4 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_4/Z VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_17 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_17/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_6/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_28 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__dffq_2_28/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_10/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_11 gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/A2 gf180mcu_fd_sc_mcu9t5v0__nand2_2_2/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_11/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_17 gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I0 VDD VSS dac[14]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_28 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_28/I VDD VSS data_out[5]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_4 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_5 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_5/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_18 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__and2_2_7/Z
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A1 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_29 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z gf180mcu_fd_sc_mcu9t5v0__dffq_2_29/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_3/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_10 gf180mcu_fd_sc_mcu9t5v0__nand2_2_6/ZN gf180mcu_fd_sc_mcu9t5v0__or3_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_12 gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/I0 gf180mcu_fd_sc_mcu9t5v0__oai31_2_1/ZN
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai211_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_11/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_4/I gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi21_2_4/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai211_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_0 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_18 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_18/I VDD VSS dac[15]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_29 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I1 VDD VSS data_out[6]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_5 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/Q gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/Q
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_5/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_6 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_6/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_19 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I gf180mcu_fd_sc_mcu9t5v0__dffq_2_19/D
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2 VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_11 gf180mcu_fd_sc_mcu9t5v0__nand2_2_6/ZN gf180mcu_fd_sc_mcu9t5v0__or3_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_4/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_13 gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/ZN gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_13/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_13/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai211_2_1 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__and3_2_10/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai211_2_1/B gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_25/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai211_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_0 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_0/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_1/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_1 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_10 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_18/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_9/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__nor3_2_1/ZN
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_19 gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/Q VDD VSS dac[9]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_6 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_4/I gf180mcu_fd_sc_mcu9t5v0__mux2_2_6/I1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_6/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_7 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_7/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_12 gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2 gf180mcu_fd_sc_mcu9t5v0__and2_2_3/Z
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_6/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_14 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_20/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_26/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_14/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai211_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/Z gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/A2
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_5/I gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai211_2_2/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai211_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_0/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_1 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_2/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_0/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_2 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_3/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_11 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__nand3_2_1/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_2_1 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nand3_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2_1/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_4_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_4
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_7 gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I0 gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_8 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_7/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_8/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_13 gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN
++ gf180mcu_fd_sc_mcu9t5v0__nand3_2_1/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_15 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_10/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_28/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_15/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_1/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_0 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/ZN
++ gf180mcu_fd_sc_mcu9t5v0__aoi21_2_0/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_7/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_2 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_2/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_3 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_3/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0 gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_4
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_12 gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A1 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__and2_2_8/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_2_2 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__and2_2_6/Z
++ gf180mcu_fd_sc_mcu9t5v0__xor2_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/A3
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_8 gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/Q gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/I1
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_9 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2
++ gf180mcu_fd_sc_mcu9t5v0__and2_2_3/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_9/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_14 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__nand3_2_1/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A3 VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_16 gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/B gf180mcu_fd_sc_mcu9t5v0__dlyb_2_24/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_16/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_1 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__nand3_2_3/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_3 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_3/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_7/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_4 gf180mcu_fd_sc_mcu9t5v0__oai21_2_4/A1 gf180mcu_fd_sc_mcu9t5v0__and3_2_8/Z
++ gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/B2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_13 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_9/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi211_2_1/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_2_3 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nor3_2_1/ZN
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2_3/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_9 gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0 gf180mcu_fd_sc_mcu9t5v0__and2_2_0/Z
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_15 gf180mcu_fd_sc_mcu9t5v0__oai21_2_11/ZN gf180mcu_fd_sc_mcu9t5v0__or2_2_5/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai31_2_5/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_29/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_17 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/Z gf180mcu_fd_sc_mcu9t5v0__and2_2_8/Z
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_17/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_3 gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_3/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_2 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__nand3_2_0/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/B2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_4 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_4/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_5/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_5 gf180mcu_fd_sc_mcu9t5v0__and3_2_9/Z gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_14 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__addh_1_1/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2_0/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand3_2_4 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_0/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand3_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_0 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_16 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN gf180mcu_fd_sc_mcu9t5v0__or2_2_4/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_12/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_18 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_9/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_25/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_18/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_4 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I gf180mcu_fd_sc_mcu9t5v0__or2_2_4/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_10 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_10/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_10/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_3 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_7/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_5 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/D
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/Q VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_6 gf180mcu_fd_sc_mcu9t5v0__or3_2_0/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_6/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_17/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_0 gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai32_2_0/B1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_1 gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1 gf180mcu_fd_sc_mcu9t5v0__and2_2_2/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_1/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_17 gf180mcu_fd_sc_mcu9t5v0__oai21_2_13/ZN gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_28/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__mux2_2_19 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_18/I gf180mcu_fd_sc_mcu9t5v0__dlyb_2_31/I
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_8/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_19/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or2_2_5 gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_5/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_11 gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_7/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_4 gf180mcu_fd_sc_mcu9t5v0__aoi22_2_0/ZN gf180mcu_fd_sc_mcu9t5v0__aoi21_2_4/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_14/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_6 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/D
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/Q VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_7 gf180mcu_fd_sc_mcu9t5v0__or3_2_0/Z gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_7/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_15/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_3 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_1 gf180mcu_fd_sc_mcu9t5v0__mux2_2_7/I0 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__oai32_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_18 gf180mcu_fd_sc_mcu9t5v0__aoi22_2_2/ZN gf180mcu_fd_sc_mcu9t5v0__oai211_2_2/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_4/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_12 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_9/I gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__and2_2_8/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_12/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_5 gf180mcu_fd_sc_mcu9t5v0__and3_2_0/Z gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_3/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_6/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_7 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__dffq_2_7/D
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_8/I VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_8 gf180mcu_fd_sc_mcu9t5v0__nor2_2_5/ZN gf180mcu_fd_sc_mcu9t5v0__and2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_19/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_4 gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_5/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_2 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/Q VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_3 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_3/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_19 gf180mcu_fd_sc_mcu9t5v0__nor3_2_1/ZN gf180mcu_fd_sc_mcu9t5v0__and3_2_6/Z
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_13/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__and3_2_13 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1
++ gf180mcu_fd_sc_mcu9t5v0__nand4_2_2/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_6 gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/Z gf180mcu_fd_sc_mcu9t5v0__and3_2_0/Z
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_7/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_8 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_3/Z
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_8/Q VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_9 gf180mcu_fd_sc_mcu9t5v0__oai21_2_9/A1 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_5 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_5/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_5/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_3 gf180mcu_fd_sc_mcu9t5v0__mux2_2_1/I0 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_12/I0 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_4 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1 gf180mcu_fd_sc_mcu9t5v0__and3_2_10/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_4/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_7 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/Z gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and2_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__dffq_2_9 gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK gf180mcu_fd_sc_mcu9t5v0__mux2_2_5/Z
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/Q VDD VSS VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_6 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_4 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_6/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/I1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi221_2_0 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/ZN
++ gf180mcu_fd_sc_mcu9t5v0__oai21_2_10/ZN gf180mcu_fd_sc_mcu9t5v0__oai31_2_3/A3 gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_22/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi221_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_5 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_5/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_8 gf180mcu_fd_sc_mcu9t5v0__or2_2_1/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and2_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2_2/A3
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_7 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_7/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_5 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi221_2_1 gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A1 gf180mcu_fd_sc_mcu9t5v0__nand2_2_18/ZN
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_5/Z gf180mcu_fd_sc_mcu9t5v0__oai31_2_4/ZN gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_31/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi221_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_6 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_6/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi21_2_9 gf180mcu_fd_sc_mcu9t5v0__oai21_2_5/ZN gf180mcu_fd_sc_mcu9t5v0__aoi21_2_9/A2
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_16/D
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_8 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__or2_2_3/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_4/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_6 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and4_2_0/A4
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_0 gf180mcu_fd_sc_mcu9t5v0__dffq_2_5/Q gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2_1/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_7 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I gf180mcu_fd_sc_mcu9t5v0__or2_2_3/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_7/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or4_4_0 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2
++ gf180mcu_fd_sc_mcu9t5v0__xor2_2_0/Z gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A4 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__or4_4_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or4_4
+Xgf180mcu_fd_sc_mcu9t5v0__nor2_2_9 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I gf180mcu_fd_sc_mcu9t5v0__or2_2_4/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_7 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_3/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_1 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_7/I gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/B1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and2_2_8 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_20/I gf180mcu_fd_sc_mcu9t5v0__and2_2_8/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2_8/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_10 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_18/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_10/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai32_2_0 gf180mcu_fd_sc_mcu9t5v0__oai32_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__and4_2_0/Z
++ gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/A2 gf180mcu_fd_sc_mcu9t5v0__oai32_2_0/B1 gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/B2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_11/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai32_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_8 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_2 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A3 gf180mcu_fd_sc_mcu9t5v0__nor2_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2_2/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_11 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_3/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_11/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai32_2_1 gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/A2
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_2/Z gf180mcu_fd_sc_mcu9t5v0__or2_2_0/A2 gf180mcu_fd_sc_mcu9t5v0__oai32_2_1/B2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai32_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_2_9 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_3 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_3/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__or4_2_0 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A2
++ gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A3 gf180mcu_fd_sc_mcu9t5v0__xor2_2_0/Z VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__or4_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__or4_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_12 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_8/I gf180mcu_fd_sc_mcu9t5v0__oai21_2_12/A2
++ gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi21_2_0/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_4 gf180mcu_fd_sc_mcu9t5v0__nand2_2_6/ZN gf180mcu_fd_sc_mcu9t5v0__or3_2_1/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and4_2_2/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai21_2_13 gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z gf180mcu_fd_sc_mcu9t5v0__oai21_2_13/A2
++ gf180mcu_fd_sc_mcu9t5v0__dlyb_2_10/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2_13/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai21_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_5 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nor3_2_0/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__addh_1_0 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__addh_1_1/B
++ gf180mcu_fd_sc_mcu9t5v0__or2_2_2/A2 gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A1 VDD VSS
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__addh_1
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_10 gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2 gf180mcu_fd_sc_mcu9t5v0__nor2_2_7/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__and3_2_10/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_6 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_1/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2_6/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__addh_1_1 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__addh_1_1/B
++ gf180mcu_fd_sc_mcu9t5v0__nor2_2_6/A2 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/S VDD VSS
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__addh_1
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_11 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__nor2_2_5/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai211_2_1/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_7 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and4_2_0 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_2/A3 gf180mcu_fd_sc_mcu9t5v0__and4_2_0/A4 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_0/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and4_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_12 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I gf180mcu_fd_sc_mcu9t5v0__nand2_2_13/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_20/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_0 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_0/I VDD VSS data_out[1]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_8 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_5/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and4_2_1 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A2 gf180mcu_fd_sc_mcu9t5v0__mux2_2_9/I0 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_1/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and4_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_13 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__and3_2_10/A3
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2_13/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_1 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_1/I VDD VSS data_out[4]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_9 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_2/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or4_4_0/A4 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__and4_2_2 gf180mcu_fd_sc_mcu9t5v0__or4_2_0/A1 gf180mcu_fd_sc_mcu9t5v0__nor2_2_9/ZN
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_2/A3 gf180mcu_fd_sc_mcu9t5v0__nor3_2_1/ZN VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__and4_2_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__and4_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_14 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I gf180mcu_fd_sc_mcu9t5v0__oai22_2_2/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_24/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi211_2_0 gf180mcu_fd_sc_mcu9t5v0__mux2_2_4/I0 gf180mcu_fd_sc_mcu9t5v0__or2_2_4/Z
++ gf180mcu_fd_sc_mcu9t5v0__nor3_2_0/ZN gf180mcu_fd_sc_mcu9t5v0__and3_2_4/Z VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi21_2_9/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi211_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_2 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_2/I VDD VSS data_out[12]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_15 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2_5/A3 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi211_2_1 gf180mcu_fd_sc_mcu9t5v0__aoi211_2_1/A1 gf180mcu_fd_sc_mcu9t5v0__or3_2_6/Z
++ gf180mcu_fd_sc_mcu9t5v0__aoi211_2_1/B gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1 VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_37/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi211_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_3_0 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__dffq_2_9/CLK VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_3_0 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__or3_2_0/A1 VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_3
+Xgf180mcu_fd_sc_mcu9t5v0__inv_2_0 gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2_0/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_3 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_3/I VDD VSS dac[7]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_16 gf180mcu_fd_sc_mcu9t5v0__and2_2_6/Z gf180mcu_fd_sc_mcu9t5v0__and3_2_6/Z
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__or2_2_5/A2 VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__aoi211_2_2 gf180mcu_fd_sc_mcu9t5v0__oai21_2_0/B gf180mcu_fd_sc_mcu9t5v0__or4_2_0/Z
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_12/Z gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__aoi211_2_1/B VDD VSS gf180mcu_fd_sc_mcu9t5v0__aoi211_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_3_1 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__clkbuf_4_0/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3
+Xgf180mcu_fd_sc_mcu9t5v0__clkinv_3_1 gf180mcu_fd_sc_mcu9t5v0__dffq_2_6/CLK VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__clkinv_3_1/ZN VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkinv_3
+Xgf180mcu_fd_sc_mcu9t5v0__inv_2_1 gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__or3_2_4/A1
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_4 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_4/I VDD VSS dac[10]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__nand2_2_17 gf180mcu_fd_sc_mcu9t5v0__addh_1_1/A gf180mcu_fd_sc_mcu9t5v0__and3_2_9/A2
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__mux2_2_13/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__nand2_2
+Xgf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2 gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_4/I VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__clkbuf_3_2/Z VDD VSS gf180mcu_fd_sc_mcu9t5v0__clkbuf_3
+Xgf180mcu_fd_sc_mcu9t5v0__oai221_2_0 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_20/I gf180mcu_fd_sc_mcu9t5v0__and4_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_17/Z gf180mcu_fd_sc_mcu9t5v0__inv_2_0/I gf180mcu_fd_sc_mcu9t5v0__inv_2_1/I
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2_2/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai221_2
+Xgf180mcu_fd_sc_mcu9t5v0__inv_2_2 gf180mcu_fd_sc_mcu9t5v0__inv_2_2/I VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2_2/ZN
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__inv_2
+Xgf180mcu_fd_sc_mcu9t5v0__dlyb_2_5 gf180mcu_fd_sc_mcu9t5v0__dlyb_2_5/I VDD VSS dac[2]
++ VDD VSS gf180mcu_fd_sc_mcu9t5v0__dlyb_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai31_2_0 gf180mcu_fd_sc_mcu9t5v0__and2_2_1/Z gf180mcu_fd_sc_mcu9t5v0__and3_2_1/Z
++ gf180mcu_fd_sc_mcu9t5v0__and3_2_5/Z gf180mcu_fd_sc_mcu9t5v0__oai31_2_0/B VDD VSS
++ gf180mcu_fd_sc_mcu9t5v0__mux2_2_10/S VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai31_2
+Xgf180mcu_fd_sc_mcu9t5v0__oai22_2_0 gf180mcu_fd_sc_mcu9t5v0__or2_2_0/Z gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/A2
++ gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/B1 gf180mcu_fd_sc_mcu9t5v0__oai22_2_0/B2 VDD
++ VSS gf180mcu_fd_sc_mcu9t5v0__dffq_2_3/D VDD VSS gf180mcu_fd_sc_mcu9t5v0__oai22_2
+.ends
+

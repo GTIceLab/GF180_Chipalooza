@@ -1,0 +1,314 @@
+timestamp 1796668970
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+parameters nfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters nfet_06v0_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters nfet_06v0_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_10v0_asym l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_06v0_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters pfet_06v0_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_05v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "Vd_R[1]" 10 8920 1510 8970 1630 m1
+port "Vd_P[1]" 9 8960 1730 9010 1790 m3
+port "SEL[1]" 17 -170 1126 -120 1178 m1
+port "SELN[1]" 18 -170 1238 -120 1290 m1
+port "SELN[0]" 16 -170 1014 -120 1066 m1
+port "Vd_P[0]" 8 8960 2480 9010 2520 m3
+port "SEL[0]" 15 -170 902 -120 954 m1
+port "Vd_R[0]" 7 8920 2780 8970 2900 m1
+port "Vd_R[3]" 14 9040 900 9090 956 m3
+port "Vd_P[3]" 13 9040 1012 9090 1068 m3
+port "SELN[3]" 22 -170 1566 -120 1656 m1
+port "SEL[3]" 21 -150 2026 -110 2086 m3
+port "Drainline_Direct" 1 8100 3020 8220 3040 m2
+port "Drainline_Indirect" 2 6000 3020 6120 3040 m2
+port "SELN[2]" 20 -150 2176 -110 2246 m3
+port "PROG" 3 8280 3020 8470 3040 m2
+port "RUN" 4 7840 3020 8030 3040 m2
+port "Vd_P[2]" 12 9040 1124 9090 1180 m3
+port "SEL[2]" 19 -150 2376 -110 2436 m3
+port "Vd_R[2]" 11 9040 1236 9090 1292 m3
+port "VINJ" 5 6510 3020 6630 3040 m2
+port "GND" 6 8630 3020 8750 3040 m2
+node "Vd_R[1]" 29 464.325 8920 1510 m1 0 0 0 0 0 0 0 0 41520 826 83040 1306 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 195717 3488 0 0 0 0 0 0 0 0
+node "a_7356_1793#" 26 194.531 7356 1793 mvpdif 0 0 0 0 0 0 0 0 47520 876 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 168960 3040 0 0 0 0 0 0 0 0
+node "Vd_P[1]" 30 296.569 8960 1730 m3 0 0 0 0 0 0 0 0 41520 826 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 196222 3498 37200 860 130200 3860 0 0 0 0
+node "SEL[1]" 167 1719.01 -170 1126 m1 0 0 0 0 0 0 0 0 0 0 0 0 231880 4588 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 337596 11764 108614 3590 505118 10226 0 0 0 0
+node "SELN[1]" 114 1561.93 -170 1238 m1 0 0 0 0 0 0 0 0 0 0 0 0 165078 3258 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 612504 16704 64164 2100 0 0 0 0 0 0
+node "SELN[0]" 115 718.367 -170 1014 m1 0 0 0 0 0 0 0 0 0 0 0 0 163860 3236 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 435268 14208 91498 3170 109890 2398 0 0 0 0
+node "Vd_P[0]" 30 464.318 8960 2480 m3 0 0 0 0 0 0 0 0 41520 826 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 184061 3862 18800 580 117000 4000 0 0 0 0
+node "a_7356_2429#" 26 191.687 7356 2429 mvpdif 0 0 0 0 0 0 0 0 47520 876 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 168960 3040 0 0 0 0 0 0 0 0
+node "SEL[0]" 174 2732.37 -170 902 m1 0 0 0 0 0 0 0 0 0 0 0 0 223980 4582 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 350440 12272 140862 4736 384240 9416 0 0 0 0
+node "Vd_R[0]" 29 507.434 8920 2780 m1 0 0 0 0 0 0 0 0 41520 826 83040 1306 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 196321 3500 0 0 0 0 0 0 0 0
+node "Vd_R[3]" 39 1325.88 9040 900 m3 0 0 0 0 0 0 0 0 41520 826 83040 1306 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 238647 4204 35056 1364 286048 10328 0 0 0 0
+node "a_2076_1679#" 26 196.437 2076 1679 mvpdif 0 0 0 0 0 0 0 0 47520 876 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 168960 3040 0 0 0 0 0 0 0 0
+node "Vd_P[3]" 39 704.409 9040 1012 m3 0 0 0 0 0 0 0 0 41520 826 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 173926 3612 102504 2760 457600 14844 0 0 0 0
+node "SELN[3]" 104 616.665 -170 1566 m1 0 0 0 0 0 0 0 0 0 0 0 0 164978 3238 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 267080 5942 62400 1280 0 0 0 0 0 0
+node "SEL[3]" 150 1508.74 -150 2026 m3 0 0 0 0 0 0 0 0 0 0 0 0 219480 4388 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 67700 1800 73800 1900 518800 9220 0 0 0 0
+node "Drainline_Direct" 104 1096.93 8100 3020 m2 0 0 0 0 0 0 0 0 95040 1752 190080 2712 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 337392 6072 523200 9200 299936 10824 0 0 0 0
+node "Drainline_Indirect" 104 1171.99 6000 3020 m2 0 0 0 0 0 0 0 0 95040 1752 190080 2712 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 321692 6076 523200 9200 299936 10824 0 0 0 0
+node "SELN[2]" 104 265.915 -150 2176 m3 0 0 0 0 0 0 0 0 0 0 0 0 165398 3244 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 163400 3900 20000 660 71100 1760 0 0 0 0
+node "a_2076_2315#" 26 195.065 2076 2315 mvpdif 0 0 0 0 0 0 0 0 47520 876 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 168960 3040 0 0 0 0 0 0 0 0
+node "PROG" 200 3368.29 8280 3020 m2 0 0 0 0 0 0 0 0 0 0 0 0 272640 5504 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 61200 2080 828400 9480 299936 10824 0 0 0 0
+node "RUN" 227 677.247 7840 3020 m2 0 0 0 0 0 0 0 0 0 0 0 0 325340 6404 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 61200 2080 828400 9480 299936 10824 0 0 0 0
+node "Vd_P[2]" 41 796.904 9040 1124 m3 0 0 0 0 0 0 0 0 41520 826 95040 1356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 196182 3498 121392 3944 441728 14872 0 0 0 0
+node "SEL[2]" 153 1471.7 -150 2376 m3 0 0 0 0 0 0 0 0 0 0 0 0 219880 4408 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 63400 1780 81200 2120 396700 9320 0 0 0 0
+node "Vd_R[2]" 40 1704.86 9040 1236 m3 0 0 0 0 0 0 0 0 41520 826 83040 1306 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 266011 4664 87360 3232 273504 9880 0 0 0 0
+node "VINJ" 6166 23396.1 6510 3020 m2 7499200 15600 0 0 0 0 0 0 80100 2140 332160 5224 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 310344 6844 523200 9200 303856 10964 0 0 0 0
+substrate "GND" 200 0 8630 3020 m2 0 0 0 0 0 0 0 0 0 0 371700 6600 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 363500 6660 1046400 18400 0 0 0 0 0 0
+cap "a_2076_1679#" "SELN[1]" 0.0709421
+cap "a_2076_1679#" "SELN[3]" 162.006
+cap "a_2076_1679#" "Drainline_Indirect" 0.0746278
+cap "a_2076_1679#" "VINJ" 31.2788
+cap "a_2076_1679#" "RUN" 239.473
+cap "a_2076_1679#" "Drainline_Direct" 260.488
+cap "a_2076_1679#" "PROG" 204.735
+cap "a_2076_1679#" "SEL[3]" 59.0134
+cap "a_2076_1679#" "Vd_R[3]" 195.146
+cap "a_2076_1679#" "Vd_P[3]" 76.4342
+cap "a_2076_1679#" "Vd_P[2]" 0.449297
+cap "a_2076_1679#" "Vd_R[2]" 0.22077
+cap "a_2076_2315#" "SEL[0]" 0.0357362
+cap "a_2076_2315#" "Drainline_Indirect" 0.0621898
+cap "a_2076_2315#" "VINJ" 29.9312
+cap "a_2076_2315#" "RUN" 236.199
+cap "a_2076_2315#" "Drainline_Direct" 262.365
+cap "a_2076_2315#" "PROG" 204.679
+cap "a_2076_2315#" "SELN[2]" 176.328
+cap "a_2076_2315#" "SEL[2]" 72.6165
+cap "a_2076_2315#" "Vd_R[3]" 0.0242099
+cap "a_2076_2315#" "Vd_P[2]" 43.9263
+cap "a_2076_2315#" "Vd_R[2]" 199.014
+cap "a_7356_1793#" "SEL[1]" 74.5513
+cap "a_7356_1793#" "SELN[1]" 229.59
+cap "a_7356_1793#" "Vd_R[1]" 195.146
+cap "a_7356_1793#" "Vd_R[0]" 0.0247211
+cap "a_7356_1793#" "Drainline_Indirect" 0.0621898
+cap "a_7356_1793#" "VINJ" 28.3003
+cap "a_7356_1793#" "RUN" 236.275
+cap "a_7356_1793#" "Drainline_Direct" 258.539
+cap "a_7356_1793#" "PROG" 208.888
+cap "a_7356_1793#" "Vd_P[1]" 41.7681
+cap "a_7356_2429#" "SEL[0]" 56.7564
+cap "a_7356_2429#" "SELN[0]" 171.799
+cap "a_7356_2429#" "Vd_R[1]" 0.0242099
+cap "a_7356_2429#" "Vd_R[0]" 198.9
+cap "a_7356_2429#" "VINJ" 27.8586
+cap "a_7356_2429#" "RUN" 236.543
+cap "a_7356_2429#" "Drainline_Direct" 268.654
+cap "a_7356_2429#" "PROG" 208.841
+cap "a_7356_2429#" "Vd_P[0]" 67.5256
+cap "SEL[0]" "SELN[0]" 4060.45
+cap "SEL[0]" "SEL[1]" 806.51
+cap "SEL[0]" "SELN[1]" 105.633
+cap "SEL[0]" "SELN[3]" 0.455157
+cap "SEL[0]" "Vd_R[1]" 0.42642
+cap "SEL[0]" "Vd_R[0]" 18.1793
+cap "SEL[0]" "Drainline_Indirect" 216.082
+cap "SEL[0]" "VINJ" 708.089
+cap "SEL[0]" "RUN" 171.137
+cap "SEL[0]" "Drainline_Direct" 1013.44
+cap "SEL[0]" "PROG" 176.184
+cap "SEL[0]" "SEL[3]" 7.17385
+cap "SEL[0]" "SELN[2]" 0.0379429
+cap "SEL[0]" "SEL[2]" 2.66594
+cap "SEL[0]" "Vd_P[1]" 14.4677
+cap "SEL[0]" "Vd_P[0]" 1124.82
+cap "SEL[0]" "Vd_R[3]" 85.8689
+cap "SEL[0]" "Vd_P[3]" 29.4681
+cap "SEL[0]" "Vd_P[2]" 26.5915
+cap "SEL[0]" "Vd_R[2]" 23.743
+cap "SELN[0]" "SEL[1]" 3681.95
+cap "SELN[0]" "SELN[1]" 211.012
+cap "SELN[0]" "SELN[3]" 0.64762
+cap "SELN[0]" "Vd_R[0]" 0.0761306
+cap "SELN[0]" "Drainline_Indirect" 855.357
+cap "SELN[0]" "VINJ" 731.046
+cap "SELN[0]" "RUN" 105.168
+cap "SELN[0]" "Drainline_Direct" 264.905
+cap "SELN[0]" "PROG" 58.73
+cap "SELN[0]" "SEL[3]" 8.91072
+cap "SELN[0]" "SELN[2]" 0.0456954
+cap "SELN[0]" "SEL[2]" 0.0159424
+cap "SELN[0]" "Vd_P[1]" 4.92952
+cap "SELN[0]" "Vd_P[0]" 591.111
+cap "SELN[0]" "Vd_R[3]" 23.1241
+cap "SELN[0]" "Vd_P[3]" 72.2114
+cap "SELN[0]" "Vd_P[2]" 17.9
+cap "SELN[0]" "Vd_R[2]" 16.521
+cap "SEL[1]" "SELN[1]" 3212.49
+cap "SEL[1]" "SELN[3]" 0.986295
+cap "SEL[1]" "Vd_R[1]" 38.6392
+cap "SEL[1]" "Vd_R[0]" 0.518579
+cap "SEL[1]" "Drainline_Indirect" 205.77
+cap "SEL[1]" "VINJ" 773.343
+cap "SEL[1]" "RUN" 903.558
+cap "SEL[1]" "Drainline_Direct" 159.006
+cap "SEL[1]" "PROG" 197.8
+cap "SEL[1]" "SEL[3]" 15.3277
+cap "SEL[1]" "SELN[2]" 0.0560653
+cap "SEL[1]" "SEL[2]" 0.0458514
+cap "SEL[1]" "Vd_P[1]" 792.038
+cap "SEL[1]" "Vd_P[0]" 11.3182
+cap "SEL[1]" "Vd_R[3]" 16.5856
+cap "SEL[1]" "Vd_P[3]" 33.399
+cap "SEL[1]" "Vd_P[2]" 58.6826
+cap "SEL[1]" "Vd_R[2]" 27.1768
+cap "SELN[1]" "SELN[3]" 115.807
+cap "SELN[1]" "Vd_R[1]" 0.528352
+cap "SELN[1]" "Drainline_Indirect" 815.503
+cap "SELN[1]" "VINJ" 1110.53
+cap "SELN[1]" "RUN" 182.806
+cap "SELN[1]" "Drainline_Direct" 214.776
+cap "SELN[1]" "PROG" 86.2426
+cap "SELN[1]" "SEL[3]" 31.1894
+cap "SELN[1]" "SELN[2]" 0.0703611
+cap "SELN[1]" "SEL[2]" 0.0534728
+cap "SELN[1]" "Vd_P[1]" 996.902
+cap "SELN[1]" "Vd_P[0]" 1.4873
+cap "SELN[1]" "Vd_R[3]" 622.692
+cap "SELN[1]" "Vd_P[3]" 74.1567
+cap "SELN[1]" "Vd_P[2]" 30.6702
+cap "SELN[1]" "Vd_R[2]" 63.7233
+cap "SELN[3]" "Drainline_Indirect" 752.36
+cap "SELN[3]" "VINJ" 562.827
+cap "SELN[3]" "RUN" 37.1124
+cap "SELN[3]" "Drainline_Direct" 202.929
+cap "SELN[3]" "PROG" 0.9589
+cap "SELN[3]" "SEL[3]" 318.19
+cap "SELN[3]" "SELN[2]" 146.439
+cap "SELN[3]" "SEL[2]" 23.1822
+cap "SELN[3]" "Vd_R[3]" 0.0761306
+cap "SELN[3]" "Vd_P[3]" 965.517
+cap "SELN[3]" "Vd_P[2]" 5.78199
+cap "Vd_R[1]" "Vd_R[0]" 1.38314
+cap "Vd_R[1]" "Drainline_Indirect" 0.0236321
+cap "Vd_R[1]" "VINJ" 108.689
+cap "Vd_R[1]" "RUN" 252.354
+cap "Vd_R[1]" "Drainline_Direct" 62.6195
+cap "Vd_R[1]" "PROG" 226.617
+cap "Vd_R[1]" "Vd_P[1]" 35.7554
+cap "Vd_R[1]" "Vd_P[0]" 0.0802747
+cap "Vd_R[1]" "Vd_R[3]" 2.1427
+cap "Vd_R[1]" "Vd_P[3]" 2.68525
+cap "Vd_R[1]" "Vd_P[2]" 3.35366
+cap "Vd_R[1]" "Vd_R[2]" 12.9153
+cap "Vd_R[0]" "Drainline_Indirect" 0.75805
+cap "Vd_R[0]" "VINJ" 64.7677
+cap "Vd_R[0]" "RUN" 232.238
+cap "Vd_R[0]" "Drainline_Direct" 77.0134
+cap "Vd_R[0]" "PROG" 223.061
+cap "Vd_R[0]" "Vd_P[1]" 0.0748619
+cap "Vd_R[0]" "Vd_P[0]" 10.9652
+cap "Drainline_Indirect" "VINJ" 3848.87
+cap "Drainline_Indirect" "RUN" 108.915
+cap "Drainline_Indirect" "Drainline_Direct" 1894.37
+cap "Drainline_Indirect" "PROG" 80.7593
+cap "Drainline_Indirect" "SEL[3]" 174.087
+cap "Drainline_Indirect" "SELN[2]" 783.553
+cap "Drainline_Indirect" "SEL[2]" 743.227
+cap "Drainline_Indirect" "Vd_P[1]" 145.673
+cap "Drainline_Indirect" "Vd_P[0]" 161.248
+cap "Drainline_Indirect" "Vd_R[3]" 37.5793
+cap "Drainline_Indirect" "Vd_P[3]" 159.927
+cap "Drainline_Indirect" "Vd_P[2]" 428.19
+cap "Drainline_Indirect" "Vd_R[2]" 101.263
+cap "VINJ" "RUN" 1350.23
+cap "VINJ" "Drainline_Direct" 343.585
+cap "VINJ" "PROG" 135.286
+cap "VINJ" "SEL[3]" 544.314
+cap "VINJ" "SELN[2]" 560.312
+cap "VINJ" "SEL[2]" 488.589
+cap "VINJ" "Vd_P[1]" 336.526
+cap "VINJ" "Vd_P[0]" 330.159
+cap "VINJ" "Vd_R[3]" 132.962
+cap "VINJ" "Vd_P[3]" 418.355
+cap "VINJ" "Vd_P[2]" 390.232
+cap "VINJ" "Vd_R[2]" 175.789
+cap "RUN" "Drainline_Direct" 2558.67
+cap "RUN" "PROG" 3055.93
+cap "RUN" "SEL[3]" 99.35
+cap "RUN" "SELN[2]" 36.5069
+cap "RUN" "SEL[2]" 107.592
+cap "RUN" "Vd_P[1]" 333.231
+cap "RUN" "Vd_P[0]" 72.9228
+cap "RUN" "Vd_R[3]" 309.219
+cap "RUN" "Vd_P[3]" 438.611
+cap "RUN" "Vd_P[2]" 214.106
+cap "RUN" "Vd_R[2]" 310.578
+cap "Drainline_Direct" "PROG" 2696.9
+cap "Drainline_Direct" "SEL[3]" 136.451
+cap "Drainline_Direct" "SELN[2]" 155.114
+cap "Drainline_Direct" "SEL[2]" 127.467
+cap "Drainline_Direct" "Vd_P[1]" 55.0063
+cap "Drainline_Direct" "Vd_P[0]" 449.705
+cap "Drainline_Direct" "Vd_R[3]" 78.3946
+cap "Drainline_Direct" "Vd_P[3]" 74.4687
+cap "Drainline_Direct" "Vd_P[2]" 640.941
+cap "Drainline_Direct" "Vd_R[2]" 161.074
+cap "PROG" "SEL[3]" 121.462
+cap "PROG" "SELN[2]" 0.908508
+cap "PROG" "SEL[2]" 125.552
+cap "PROG" "Vd_P[1]" 168.612
+cap "PROG" "Vd_P[0]" 82.4313
+cap "PROG" "Vd_R[3]" 277.683
+cap "PROG" "Vd_P[3]" 189.866
+cap "PROG" "Vd_P[2]" 171.728
+cap "PROG" "Vd_R[2]" 2742.34
+cap "SEL[3]" "SELN[2]" 425.638
+cap "SEL[3]" "SEL[2]" 821.286
+cap "SEL[3]" "Vd_R[3]" 24.2475
+cap "SEL[3]" "Vd_P[3]" 1287.99
+cap "SEL[3]" "Vd_P[2]" 40.2301
+cap "SEL[3]" "Vd_R[2]" 2.73467
+cap "SELN[2]" "SEL[2]" 444.452
+cap "SELN[2]" "Vd_P[3]" 7.08678
+cap "SELN[2]" "Vd_P[2]" 795.893
+cap "SELN[2]" "Vd_R[2]" 0.0761306
+cap "SEL[2]" "Vd_R[3]" 0.530145
+cap "SEL[2]" "Vd_P[3]" 13.0592
+cap "SEL[2]" "Vd_P[2]" 863.916
+cap "SEL[2]" "Vd_R[2]" 42.6533
+cap "Vd_P[1]" "Vd_P[0]" 14.4296
+cap "Vd_P[1]" "Vd_R[3]" 1.27768
+cap "Vd_P[1]" "Vd_P[3]" 1.92433
+cap "Vd_P[1]" "Vd_P[2]" 2.13093
+cap "Vd_P[1]" "Vd_R[2]" 71.3097
+cap "Vd_R[3]" "Vd_P[3]" 3362.6
+cap "Vd_R[3]" "Vd_P[2]" 240.213
+cap "Vd_R[3]" "Vd_R[2]" 14.4737
+cap "Vd_P[3]" "Vd_P[2]" 3028.09
+cap "Vd_P[3]" "Vd_R[2]" 3.67753
+cap "Vd_P[2]" "Vd_R[2]" 3669.98
+device msubckt nfet_05v0 8516 1673 8517 1674 l=120 w=240 "GND" "PROG" 240 0 "Vd_R[1]" 240 41520,826 "a_7356_1793#" 240 23760,438
+device msubckt pfet_05v0 7356 1673 7357 1674 l=120 w=480 "VINJ" "RUN" 240 0 "Vd_R[1]" 480 83040,1306 "a_7356_1793#" 480 47520,678
+device msubckt pfet_05v0 6356 1559 6357 1560 l=120 w=480 "VINJ" "SEL[1]" 240 0 "VINJ" 480 83040,1306 "Vd_P[1]" 480 47520,678
+device msubckt nfet_05v0 8516 1991 8517 1992 l=120 w=240 "GND" "SEL[1]" 240 0 "a_7356_1793#" 240 23760,438 "Drainline_Direct" 240 23760,438
+device msubckt pfet_05v0 7356 1991 7357 1992 l=120 w=480 "VINJ" "SELN[1]" 240 0 "a_7356_1793#" 480 47520,678 "Drainline_Direct" 480 47520,678
+device msubckt pfet_05v0 6356 1877 6357 1878 l=120 w=480 "VINJ" "SELN[1]" 240 0 "Vd_P[1]" 480 47520,678 "Drainline_Indirect" 480 47520,678
+device msubckt nfet_05v0 5445 1877 5446 1878 l=120 w=240 "GND" "SEL[1]" 240 0 "Vd_P[1]" 240 41520,826 "Drainline_Indirect" 240 23760,438
+device msubckt nfet_05v0 8516 2309 8517 2310 l=120 w=240 "GND" "SEL[0]" 240 0 "Drainline_Direct" 240 23760,438 "a_7356_2429#" 240 23760,438
+device msubckt pfet_05v0 7356 2309 7357 2310 l=120 w=480 "VINJ" "SELN[0]" 240 0 "Drainline_Direct" 480 47520,678 "a_7356_2429#" 480 47520,678
+device msubckt pfet_05v0 6356 2195 6357 2196 l=120 w=480 "VINJ" "SELN[0]" 240 0 "Drainline_Indirect" 480 47520,678 "Vd_P[0]" 480 47520,678
+device msubckt nfet_05v0 5445 2195 5446 2196 l=120 w=240 "GND" "SEL[0]" 240 0 "Drainline_Indirect" 240 23760,438 "Vd_P[0]" 240 41520,826
+device msubckt nfet_05v0 8516 2627 8517 2628 l=120 w=240 "GND" "PROG" 240 0 "a_7356_2429#" 240 23760,438 "Vd_R[0]" 240 41520,826
+device msubckt pfet_05v0 7356 2627 7357 2628 l=120 w=480 "VINJ" "RUN" 240 0 "a_7356_2429#" 480 47520,678 "Vd_R[0]" 480 83040,1306
+device msubckt pfet_05v0 6356 2513 6357 2514 l=120 w=480 "VINJ" "SEL[0]" 240 0 "Vd_P[0]" 480 47520,678 "VINJ" 480 83040,1306
+device msubckt nfet_05v0 3236 1559 3237 1560 l=120 w=240 "GND" "PROG" 240 0 "Vd_R[3]" 240 41520,826 "a_2076_1679#" 240 23760,438
+device msubckt pfet_05v0 2076 1559 2077 1560 l=120 w=480 "VINJ" "RUN" 240 0 "Vd_R[3]" 480 83040,1306 "a_2076_1679#" 480 47520,678
+device msubckt pfet_05v0 1076 1673 1077 1674 l=120 w=480 "VINJ" "SEL[3]" 240 0 "VINJ" 480 83040,1306 "Vd_P[3]" 480 47520,678
+device msubckt nfet_05v0 3236 1877 3237 1878 l=120 w=240 "GND" "SEL[3]" 240 0 "a_2076_1679#" 240 23760,438 "Drainline_Direct" 240 23760,438
+device msubckt pfet_05v0 2076 1877 2077 1878 l=120 w=480 "VINJ" "SELN[3]" 240 0 "a_2076_1679#" 480 47520,678 "Drainline_Direct" 480 47520,678
+device msubckt pfet_05v0 1076 1991 1077 1992 l=120 w=480 "VINJ" "SELN[3]" 240 0 "Vd_P[3]" 480 47520,678 "Drainline_Indirect" 480 47520,678
+device msubckt nfet_05v0 165 1991 166 1992 l=120 w=240 "GND" "SEL[3]" 240 0 "Vd_P[3]" 240 41520,826 "Drainline_Indirect" 240 23760,438
+device msubckt nfet_05v0 3236 2195 3237 2196 l=120 w=240 "GND" "SEL[2]" 240 0 "Drainline_Direct" 240 23760,438 "a_2076_2315#" 240 23760,438
+device msubckt pfet_05v0 2076 2195 2077 2196 l=120 w=480 "VINJ" "SELN[2]" 240 0 "Drainline_Direct" 480 47520,678 "a_2076_2315#" 480 47520,678
+device msubckt pfet_05v0 1076 2309 1077 2310 l=120 w=480 "VINJ" "SELN[2]" 240 0 "Drainline_Indirect" 480 47520,678 "Vd_P[2]" 480 47520,678
+device msubckt nfet_05v0 165 2309 166 2310 l=120 w=240 "GND" "SEL[2]" 240 0 "Drainline_Indirect" 240 23760,438 "Vd_P[2]" 240 41520,826
+device msubckt nfet_05v0 3236 2513 3237 2514 l=120 w=240 "GND" "PROG" 240 0 "a_2076_2315#" 240 23760,438 "Vd_R[2]" 240 41520,826
+device msubckt pfet_05v0 2076 2513 2077 2514 l=120 w=480 "VINJ" "RUN" 240 0 "a_2076_2315#" 480 47520,678 "Vd_R[2]" 480 83040,1306
+device msubckt pfet_05v0 1076 2627 1077 2628 l=120 w=480 "VINJ" "SEL[2]" 240 0 "Vd_P[2]" 480 47520,678 "VINJ" 480 83040,1306

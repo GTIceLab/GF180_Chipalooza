@@ -30,9 +30,8 @@ N -30 -390 -30 -220 {lab=#net2}
 N 290 -390 290 -320 {lab=#net3}
 N -150 -370 -150 -220 {lab=#net3}
 N -150 -370 290 -370 {lab=#net3}
-N 10 -420 50 -420 {lab=VFG1}
-N 110 -420 150 -420 {lab=VG_BIAS}
-N 210 -420 250 -420 {lab=VFG2}
+N 10 -420 50 -420 {lab=VG_BIAS}
+N 210 -420 250 -420 {lab=VG_BIAS}
 N -30 -480 -30 -450 {lab=VDD}
 N 290 -480 290 -450 {lab=VDD}
 N 130 -450 130 -420 {lab=VG_BIAS}
@@ -64,26 +63,6 @@ N -380 -570 -380 -540 {lab=0}
 N -460 -570 -460 -540 {lab=0}
 N -540 -570 -540 -540 {lab=0}
 N -620 -570 -620 -540 {lab=0}
-N 470 -440 500 -440 {lab=VINJ}
-N 500 -500 500 -470 {lab=VINJ}
-N 470 -470 470 -440 {lab=VINJ}
-N 470 -470 500 -470 {lab=VINJ}
-N 540 -440 570 -440 {lab=#net4}
-N 500 -410 560 -410 {lab=#net4}
-N 560 -440 560 -410 {lab=#net4}
-N 500 -410 500 -380 {lab=#net4}
-N 500 -320 500 -290 {lab=0}
-N 470 -180 500 -180 {lab=VINJ}
-N 500 -240 500 -210 {lab=VINJ}
-N 470 -210 470 -180 {lab=VINJ}
-N 470 -210 500 -210 {lab=VINJ}
-N 540 -180 570 -180 {lab=#net5}
-N 500 -150 560 -150 {lab=#net5}
-N 560 -180 560 -150 {lab=#net5}
-N 500 -150 500 -120 {lab=#net5}
-N 500 -60 500 -30 {lab=0}
-N 630 -440 660 -440 {lab=VFG1}
-N 630 -180 660 -180 {lab=VFG2}
 N -300 -660 -300 -630 {lab=VRESET}
 N -300 -570 -300 -540 {lab=0}
 N -120 -660 -120 -630 {lab=V1}
@@ -198,6 +177,7 @@ N -930 -170 -910 -170 {lab=VDD}
 N -930 -70 -910 -70 {lab=0}
 N -910 -70 -910 -40 {lab=0}
 N -930 -40 -910 -40 {lab=0}
+N 50 -420 210 -420 {lab=VG_BIAS}
 C {lab_wire.sym} -30 -480 1 0 {name=p17 sig_type=std_logic lab=VDD}
 C {lab_wire.sym} 290 -480 1 0 {name=p1 sig_type=std_logic lab=VDD}
 C {lab_wire.sym} 130 -450 1 0 {name=p2 sig_type=std_logic lab=VG_BIAS}
@@ -210,37 +190,9 @@ C {lab_wire.sym} 40 -190 2 0 {name=p16 sig_type=std_logic lab=V2}
 C {lab_wire.sym} 210 -260 0 0 {name=p18 sig_type=std_logic lab=VRESET}
 C {lab_wire.sym} 60 -140 0 0 {name=p20 sig_type=std_logic lab=VOUT2}
 C {lab_wire.sym} 360 -140 2 0 {name=p21 sig_type=std_logic lab=VOUT1}
-C {symbols/nfet_05v0.sym} -170 -190 0 0 {name=M11
-L=5u
-W=25u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_05v0
-spiceprefix=X
-}
-C {symbols/nfet_05v0.sym} -10 -190 0 1 {name=M1
-L=5u
-W=25u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=nfet_05v0
-spiceprefix=X
-}
 C {symbols/nfet_05v0.sym} 150 -90 0 1 {name=M3
 L=1u
-W=5u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -254,7 +206,7 @@ spiceprefix=X
 }
 C {symbols/nfet_05v0.sym} 270 -90 0 0 {name=M4
 L=1u
-W=5u
+W=8u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -281,10 +233,10 @@ model=nfet_05v0
 spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} 270 -420 0 0 {name=M6
-L=10u
+L=2u
 W=20u
 nf=1
-m=1
+m=8
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -296,9 +248,9 @@ spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} 270 -290 0 0 {name=M12
 L=1u
-W=2u
+W=15u
 nf=1
-m=1
+m=2
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -309,10 +261,10 @@ model=pfet_05v0
 spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} -10 -420 0 1 {name=M13
-L=10u
+L=2u
 W=20u
 nf=1
-m=1
+m=8
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -324,9 +276,9 @@ spiceprefix=X
 }
 C {symbols/pfet_05v0.sym} 150 -290 0 1 {name=M14
 L=1u
-W=2u
+W=15u
 nf=1
-m=1
+m=2
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -336,9 +288,9 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {vsource.sym} -620 -600 0 0 {name=VG_BIAS value=0 savecurrent=false}
-C {vsource.sym} -540 -600 0 0 {name=VCP value=0.5 savecurrent=false}
-C {vsource.sym} -460 -600 0 0 {name=VBIAS value=1.1 savecurrent=false}
+C {vsource.sym} -620 -600 0 0 {name=VG_BIAS value=1.384 savecurrent=false}
+C {vsource.sym} -540 -600 0 0 {name=VCP value=1.15 savecurrent=false}
+C {vsource.sym} -460 -600 0 0 {name=VBIAS value=.825 savecurrent=false}
 C {vsource.sym} -380 -600 0 0 {name=VINJ value=2.5 savecurrent=false}
 C {gnd.sym} -620 -540 0 0 {name=l3 lab=0}
 C {lab_wire.sym} -620 -660 0 0 {name=p7 sig_type=std_logic lab=VG_BIAS}
@@ -348,58 +300,10 @@ C {lab_wire.sym} -380 -660 0 0 {name=p39 sig_type=std_logic lab=VINJ}
 C {gnd.sym} -540 -540 0 0 {name=l4 lab=0}
 C {gnd.sym} -460 -540 0 0 {name=l5 lab=0}
 C {gnd.sym} -380 -540 0 0 {name=l6 lab=0}
-C {symbols/pfet_05v0.sym} 520 -440 0 1 {name=M7
-L=10u
-W=20u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_05v0
-spiceprefix=X
-}
-C {res.sym} 600 -440 3 0 {name=R1
-value=1e24
-footprint=1206
-device=resistor
-m=1}
-C {lab_wire.sym} 500 -500 0 0 {name=p40 sig_type=std_logic lab=VINJ}
-C {isource.sym} 500 -350 0 0 {name=I0 value=20u}
-C {gnd.sym} 500 -290 0 0 {name=l2 lab=0}
-C {symbols/pfet_05v0.sym} 520 -180 0 1 {name=M8
-L=10u
-W=20u
-nf=1
-m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0
-model=pfet_05v0
-spiceprefix=X
-}
-C {res.sym} 600 -180 3 0 {name=R2
-value=1e24
-footprint=1206
-device=resistor
-m=1}
-C {lab_wire.sym} 500 -240 0 0 {name=p46 sig_type=std_logic lab=VINJ}
-C {isource.sym} 500 -90 0 0 {name=I1 value=20u}
-C {gnd.sym} 500 -30 0 0 {name=l1 lab=0}
-C {lab_wire.sym} 660 -440 2 0 {name=p47 sig_type=std_logic lab=VFG1}
-C {lab_wire.sym} 660 -180 2 0 {name=p48 sig_type=std_logic lab=VFG2}
-C {lab_wire.sym} 220 -420 2 0 {name=p49 sig_type=std_logic lab=VFG2}
-C {lab_wire.sym} 40 -420 0 0 {name=p50 sig_type=std_logic lab=VFG1}
 C {vsource.sym} -300 -600 0 0 {name=VRESET value="pulse(2.5 0 25n 1p 1p 25n 50n)" savecurrent=false}
 C {lab_wire.sym} -300 -660 0 0 {name=p22 sig_type=std_logic lab=VRESET}
 C {gnd.sym} -300 -540 0 0 {name=l7 lab=0}
-C {vsource.sym} -120 -600 0 0 {name=V1 value="pulse(0 2.5 0 10u 10u 100n 30u)" savecurrent=false}
+C {vsource.sym} -120 -600 0 0 {name=V1 value="pwl(0 1.249 8u 1.251 16u 1.2505)" savecurrent=false}
 C {lab_wire.sym} -120 -660 0 0 {name=p31 sig_type=std_logic lab=V1}
 C {gnd.sym} -120 -540 0 0 {name=l8 lab=0}
 C {vsource.sym} 150 -600 0 0 {name=V2 value=1.25 savecurrent=false}
@@ -418,30 +322,16 @@ value="
 .lib $::180MCU_MODELS/sm141064.ngspice typical
 .lib $::180MCU_MODELS/sm141064.ngspice res_typical
 .lib $::180MCU_MODELS/sm141064.ngspice moscap_typical
-* .lib $::180MCU_MODELS/sm141064.ngspice res_statistical
-
-.param sw_stat_global=0
-.param sw_stat_mismatch=0
 "}
 C {code_shown.sym} 720 -500 0 0 {name=s1 only_toplevel=false value="
-.options gmin=1e-24
+.options gmin=1e-24 reltol=1e-4 method=gear
 .control
 save all
-tran 1n 10u
-plot v(vout1) v(vout2) (v(v1)-v(v2)) v(vreset)
+tran 1n 16u
+plot v(vob13) v(vob23) (v(v1)-v(v2))*1e6
 write comparator_tran.raw
 .endc
 "}
-C {capa.sym} 80 -420 1 1 {name=C1
-m=1
-value=1p
-footprint=1206
-device="ceramic capacitor"}
-C {capa.sym} 180 -420 1 1 {name=C2
-m=1
-value=1p
-footprint=1206
-device="ceramic capacitor"}
 C {vsource.sym} -700 -600 0 0 {name=VDD value=2.5 savecurrent=false}
 C {gnd.sym} -700 -540 0 0 {name=l18 lab=0}
 C {lab_wire.sym} -700 -660 0 0 {name=p3 sig_type=std_logic lab=VDD}
@@ -510,10 +400,10 @@ C {lab_wire.sym} -570 -120 2 0 {name=p12 sig_type=std_logic lab=VOB2}
 C {lab_wire.sym} -730 -360 0 0 {name=p13 sig_type=std_logic lab=VOUT1}
 C {lab_wire.sym} -570 -360 2 0 {name=p23 sig_type=std_logic lab=VOB1}
 C {symbols/nfet_05v0.sym} -110 -90 0 0 {name=M9
-L=10u
+L=2u
 W=20u
 nf=1
-m=1
+m=8
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -701,3 +591,31 @@ C {lab_wire.sym} -1010 -120 0 0 {name=p36 sig_type=std_logic lab=VOB2}
 C {lab_wire.sym} -850 -120 2 0 {name=p37 sig_type=std_logic lab=VOB22}
 C {lab_wire.sym} -1010 -360 0 0 {name=p38 sig_type=std_logic lab=VOB1}
 C {lab_wire.sym} -850 -360 2 0 {name=p41 sig_type=std_logic lab=VOB12}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/nfet_06v0_nvt.sym} -170 -190 0 0 {name=M1
+L=1.80u
+W=16u
+nf=1
+m=6
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/nfet_06v0_nvt.sym} -10 -190 0 1 {name=M11
+L=1.80u
+W=16u
+nf=1
+m=6
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}

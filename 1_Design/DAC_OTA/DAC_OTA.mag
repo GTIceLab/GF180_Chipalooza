@@ -1893,10 +1893,6 @@ rect 9393 762 9404 902
 rect 8900 751 9404 762
 rect 8900 -670 9100 751
 rect 6638 -3268 7998 -2851
-use ppolyf_u_1k_QFC7RS  ppolyf_u_1k_QFC7RS_0
-timestamp 1796403452
-transform 1 0 5519 0 1 -1082
-box 0 0 1 1
 << labels >>
 flabel metal2 8188 1069 18020 1229 1 FreeSans 320 0 0 0 V
 flabel metal2 7596 751 18628 911 1 FreeSans 320 0 0 0 Vout

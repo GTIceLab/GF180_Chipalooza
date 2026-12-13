@@ -1,4 +1,4 @@
-timestamp 1796784737
+timestamp 1797092232
 version 8.3
 tech gf180mcuD
 style ngspice()
@@ -12,445 +12,457 @@ use gf180mcu_fd_sc_mcu7t5v0__filltie gf180mcu_fd_sc_mcu7t5v0__filltie_1 1 0 -198
 use gf180mcu_fd_sc_mcu7t5v0__filltie gf180mcu_fd_sc_mcu7t5v0__filltie_0 1 0 2048 0 1 -40
 use gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1 1 0 -1760 0 -1 -40
 use gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0 1 0 -1760 0 1 -40
-parameters nfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_03v3_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters nfet_03v3_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
 parameters nfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
-parameters pfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_03v3_dss@2 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab*0 l2=d_sab
+parameters pfet_03v3_dss@1 l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
 parameters pfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
 port "GND" 3 -1322 864 -1222 964 m3
 port "RESETN" 4 1177 864 1277 964 m3
 port "D" 5 -1096 864 -996 964 m3
 port "CLK" 2 -1630 864 -1530 964 m3
 port "VDD" 1 -1922 864 -1822 964 m3
-port "Vin[1]" 7 3604 -226 3690 -126 m2
-port "Q" 6 -1096 -1044 -996 -944 m3
-port "Scan_Out" 9 3356 864 3460 964 m3
-port "Vin[0]" 8 3604 46 3690 146 m2
-node "GND" 2 451.112 -1322 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15456 520 23040 624 211840 4400 0 0 0 0
-node "RESETN" 3 924.991 1177 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 33294 1134 51012 1372 205012 4252 0 0 0 0
-node "D" 1 299.784 -1096 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9918 458 15656 564 71840 1680 0 0 0 0
-node "CLK" 3 332.794 -1630 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7200 480 20000 800 200800 4216 0 0 0 0
-node "VDD" 3 688.983 -1922 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15741 714 24000 880 200800 4216 0 0 0 0
-node "a_2980_n826#" 180 253.121 2980 -826 p 0 0 0 0 0 0 0 0 0 0 0 0 108136 3374 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38392 1424 56882 2136 0 0 0 0 0 0
-node "Vin[1]" 151 592.577 3604 -226 m2 0 0 0 0 28000 1160 56000 1760 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 84000 2920 134344 3896 183680 4496 0 0 0 0
-node "Q" 132 1861.69 -1096 -1044 m3 0 0 0 0 0 0 0 0 0 0 0 0 86048 2568 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42749 1694 413475 10022 91100 2222 0 0 0 0
-node "a_2980_2#" 133 1958.72 2980 2 p 0 0 0 0 0 0 0 0 0 0 0 0 86048 2568 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 53324 2152 429108 10576 92840 2300 0 0 0 0
-node "Scan_Out" 207 455.394 3356 864 m3 0 0 0 0 41600 1632 83200 2432 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 124800 4064 84032 3280 434656 8568 0 0 0 0
-node "Vin[0]" 151 628.048 3604 46 m2 0 0 0 0 28000 1160 56000 1760 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 84000 2920 134344 3896 183680 4496 0 0 0 0
-node "a_2980_389#" 179 260.524 2980 389 p 0 0 0 0 0 0 0 0 0 0 0 0 108672 3376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38132 1414 56948 2138 0 0 0 0 0 0
-node "w_2755_n910#" 1805 1452.99 2755 -910 nw 484330 2906 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-node "w_2806_312#" 1707 1373.74 2806 312 nw 457912 2804 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+port "Vin[1]" 7 4004 -226 4090 -126 m2
+port "Q" 10 -1096 -1216 -996 -1116 m3
+port "Scan_Out" 9 3756 864 3860 964 m3
+port "Vin[0]" 8 4004 46 4090 146 m2
+node "GND" 2 468.783 -1322 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15456 520 23040 624 229040 4744 0 0 0 0
+node "RESETN" 3 999.493 1177 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 33294 1134 51012 1372 222212 4596 0 0 0 0
+node "D" 1 305.171 -1096 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9918 458 15656 564 71840 1680 0 0 0 0
+node "CLK" 3 349.092 -1630 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7200 480 20000 800 218000 4560 0 0 0 0
+node "VDD" 3 735.722 -1922 864 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15741 714 24000 880 218000 4560 0 0 0 0
+node "a_3380_n826#" 180 312.831 3380 -826 p 0 0 0 0 0 0 0 0 0 0 0 0 108136 3374 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38392 1424 79282 2936 0 0 0 0 0 0
+node "Vin[1]" 151 566.242 4004 -226 m2 0 0 0 0 28000 1160 56000 1760 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 84000 2920 134344 3896 183680 4496 0 0 0 0
+node "Q" 133 1966.92 -1096 -1216 m3 0 0 0 0 0 0 0 0 0 0 0 0 86048 2568 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42749 1694 435875 10822 108300 2566 0 0 0 0
+node "a_3380_2#" 134 2032.45 3380 2 p 0 0 0 0 0 0 0 0 0 0 0 0 86048 2568 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 53324 2152 451508 11376 92840 2300 0 0 0 0
+node "Scan_Out" 207 516.416 3756 864 m3 0 0 0 0 41600 1632 83200 2432 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 124800 4064 84032 3280 452544 8912 0 0 0 0
+node "Vin[0]" 151 588.137 4004 46 m2 0 0 0 0 28000 1160 56000 1760 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 84000 2920 134344 3896 183680 4496 0 0 0 0
+node "a_3380_389#" 180 309.385 3380 389 p 0 0 0 0 0 0 0 0 0 0 0 0 108672 3376 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 38132 1414 79348 2938 0 0 0 0 0 0
+node "w_2948_n910#" 2226 2014.56 2948 -910 nw 591556 3320 0 0 32472 854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 86271 1786 0 0 0 0 0 0 0 0
+node "w_2948_312#" 2226 2070.35 2948 312 nw 591556 3320 0 0 32472 854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 98871 1996 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "D" "a_2980_2#" 32.7925
-cap "D" "GND" 112.707
-cap "a_2980_389#" "Q" 0.0976994
-cap "w_2806_312#" "Scan_Out" 33.693
-cap "a_2980_2#" "Vin[1]" 0.792169
-cap "a_2980_2#" "VDD" 0.018951
-cap "a_2980_n826#" "RESETN" 0.165439
-cap "a_2980_2#" "Q" 251.241
-cap "a_2980_2#" "CLK" 8.18531
-cap "GND" "VDD" 4.02317
-cap "Q" "GND" 47.8108
-cap "GND" "CLK" 246.745
-cap "Vin[0]" "Vin[1]" 109.913
-cap "Scan_Out" "a_2980_n826#" 290.13
-cap "Vin[0]" "Q" 0.792169
-cap "RESETN" "Q" 124.913
-cap "a_2980_389#" "a_2980_2#" 243.517
-cap "w_2755_n910#" "RESETN" 0.120195
-cap "Scan_Out" "Vin[1]" 1522.18
-cap "Scan_Out" "Q" 273.464
-cap "a_2980_2#" "GND" 111.93
-cap "a_2980_389#" "Vin[0]" 271.944
-cap "w_2755_n910#" "Scan_Out" 34.3709
-cap "a_2980_n826#" "Vin[1]" 273.757
-cap "a_2980_389#" "RESETN" 0.446515
-cap "a_2980_n826#" "Q" 244.698
-cap "Vin[0]" "a_2980_2#" 216.077
-cap "D" "VDD" 0.712804
-cap "D" "Q" 0.00643936
-cap "a_2980_389#" "w_2806_312#" 492.412
-cap "RESETN" "a_2980_2#" 138.71
-cap "D" "CLK" 7.99714
-cap "w_2755_n910#" "a_2980_n826#" 500.415
-cap "a_2980_389#" "Scan_Out" 286.846
-cap "w_2806_312#" "a_2980_2#" 60.2088
-cap "Q" "Vin[1]" 229.248
-cap "Scan_Out" "a_2980_2#" 274.95
-cap "Q" "VDD" 5.15765
-cap "VDD" "CLK" 256.052
-cap "Q" "CLK" 0.908676
-cap "a_2980_389#" "a_2980_n826#" 1.29373
-cap "w_2755_n910#" "Vin[1]" 105.535
-cap "w_2755_n910#" "Q" 68.0043
-cap "Vin[0]" "w_2806_312#" 98.6141
-cap "a_2980_n826#" "a_2980_2#" 0.108366
-cap "Vin[0]" "Scan_Out" 1521.87
-cap "w_2806_312#" "RESETN" 0.918377
-device msubckt pfet_03v3 3460 -782 3461 -781 l=56 w=200 "w_2755_n910#" "a_2980_n826#" 112 0 "Scan_Out" 200 10400,304 "Vin[1]" 200 17600,576
-device msubckt pfet_03v3 3300 -782 3301 -781 l=56 w=200 "w_2755_n910#" "a_2980_n826#" 112 0 "Vin[1]" 200 10400,304 "Scan_Out" 200 10400,304
-device msubckt pfet_03v3 3140 -782 3141 -781 l=56 w=200 "w_2755_n910#" "a_2980_n826#" 112 0 "Scan_Out" 200 10400,304 "Vin[1]" 200 10400,304
-device msubckt pfet_03v3 2980 -782 2981 -781 l=56 w=200 "w_2755_n910#" "a_2980_n826#" 112 0 "Vin[1]" 200 17600,576 "Scan_Out" 200 10400,304
-device msubckt nfet_03v3 3460 -226 3461 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Scan_Out" 100 5200,204 "Vin[1]" 100 8800,376
-device msubckt nfet_03v3 3300 -226 3301 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Vin[1]" 100 5200,204 "Scan_Out" 100 5200,204
-device msubckt nfet_03v3 3140 -226 3141 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Scan_Out" 100 5200,204 "Vin[1]" 100 5200,204
-device msubckt nfet_03v3 2980 -226 2981 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Vin[1]" 100 8800,376 "Scan_Out" 100 5200,204
-device msubckt nfet_03v3 3460 46 3461 47 l=56 w=100 "VSUBS" "a_2980_2#" 112 0 "Scan_Out" 100 5200,204 "Vin[0]" 100 8800,376
-device msubckt nfet_03v3 3300 46 3301 47 l=56 w=100 "VSUBS" "a_2980_2#" 112 0 "Vin[0]" 100 5200,204 "Scan_Out" 100 5200,204
-device msubckt nfet_03v3 3140 46 3141 47 l=56 w=100 "VSUBS" "a_2980_2#" 112 0 "Scan_Out" 100 5200,204 "Vin[0]" 100 5200,204
-device msubckt nfet_03v3 2980 46 2981 47 l=56 w=100 "VSUBS" "a_2980_2#" 112 0 "Vin[0]" 100 8800,376 "Scan_Out" 100 5200,204
-device msubckt pfet_03v3 3460 502 3461 503 l=56 w=200 "w_2806_312#" "a_2980_389#" 112 0 "Scan_Out" 200 10400,304 "Vin[0]" 200 17600,576
-device msubckt pfet_03v3 3300 502 3301 503 l=56 w=200 "w_2806_312#" "a_2980_389#" 112 0 "Vin[0]" 200 10400,304 "Scan_Out" 200 10400,304
-device msubckt pfet_03v3 3140 502 3141 503 l=56 w=200 "w_2806_312#" "a_2980_389#" 112 0 "Scan_Out" 200 10400,304 "Vin[0]" 200 10400,304
-device msubckt pfet_03v3 2980 502 2981 503 l=56 w=200 "w_2806_312#" "a_2980_389#" 112 0 "Vin[0]" 200 17600,576 "Scan_Out" 200 10400,304
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.27915
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 0.021764
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.053502
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.220329
-cap "Q" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 122.126
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" -0.536974
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "Q" 4.00806
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 8.32667e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "Q" 3.38854
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "Q" 2.10496
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "Q" 19.5624
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 14.6488
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 2.5501
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 2.92892
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" -1.13943
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 86.3333
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 3.82752
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 3.1708
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 46.6647
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.14109
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 116.846
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.762985
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 0.0650579
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 36.6357
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 3.37773
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 1.77636e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 104.555
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 6.84022
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.71172
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" 0.719904
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 0.106201
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 40.1598
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 21.8412
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 2.57195
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 1.66295
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "Q" -0.00643936
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 21.3455
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 0.0406612
-cap "Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 5.51758
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" -5.32907e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 35.0547
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 32.9138
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 1.3209
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" -1.98952e-13
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 8.36704
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 11.7075
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 14.0055
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.502739
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 0.106201
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 32.8381
-cap "Q" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.144443
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 2.52811
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.711325
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 1.44261
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 1.82694
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 73.1852
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 0.162724
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 42.5545
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" -7.10543e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" -1.94781
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 2.5182
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.183096
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.33893
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 1.28084
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.229006
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" 0.23463
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 2.32413
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 1.40039
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.097064
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 38.7709
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 2.35924
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 5.02589
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 1.47951
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 278.165
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 0.043686
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 0.290082
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 1.73472e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 4.99221
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 2.57572e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 22.2585
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 2.13163e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 7.87038
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 7.84196
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 20.797
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 9.20671
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 0.24011
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 50.2202
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 248.206
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" -1.10134e-13
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.62901
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 13.307
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0217489
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" -2.84217e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 10.6653
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 11.3771
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 2.33256
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 18.6905
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" 0.35613
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.131934
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.02112
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0630339
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 1.98952e-13
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 7.77618
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.62901
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 15.1889
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.628014
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0252515
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 16.4974
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" 0.35613
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" -18.6743
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 18.1978
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" 2.22045e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 22.1045
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" 0.00572761
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 49.7729
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 16.3274
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 3.20451
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.0289386
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.0209317
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.00375208
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0353031
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 3.79861
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 52.4883
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0252477
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 0.24011
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 9.13655
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 0.628014
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" 0.198465
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" -8.88178e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 18.4852
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -0.924941
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 15.1848
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 48.2731
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 11.4333
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 0.997562
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "Vin[1]" -0.099594
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.29648
-cap "Vin[1]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.0487394
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 11.4567
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 4.94813
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 7.08753
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 3.64828
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 17.5232
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 1.19325
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 7.77106
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 41.0266
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -3.55271e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "Vin[0]" 0.0326708
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 52.1721
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.342072
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 27.7778
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Vin[1]" 0.00311713
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.0294894
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 1.79623
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 7.95723
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 32.7876
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 1.70285
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 44.0564
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 5.08558
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 43.3718
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.55634
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" -0.924941
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 12.1565
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 5.44047
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 5.07927e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 6.22188
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" 0.7306
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 15.8434
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Scan_Out" 0.00131651
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 3.33067e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 44.0316
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.30084
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" 0.014184
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 11.6901
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0314808
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 1.70285
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 30.3708
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 3.32041
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.194465
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" 415.323
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.750787
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 17.7165
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 25.2228
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 24.226
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 13.832
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 1.49628
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.014184
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" 1.00419
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 337.293
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 4.98801
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" 3.33067e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.175466
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" -3.55271e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.198465
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.599692
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.0188708
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" 1.00419
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" 9.01118
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 0.0011762
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "Scan_Out" 0.0294894
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.926424
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 11.4661
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.579146
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" -0.108675
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" 50.6315
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 12.2501
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.0011762
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 3.4848
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 11.5734
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 1.23847
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "Vin[1]" 1.03473
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 1.07028
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 4.96226
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -0.417518
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 0.126263
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "Vin[1]" 46.7804
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0292482
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 3.90716
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.173188
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.401864
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "Vin[1]" 5.40249
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 35.9911
-cap "Vin[1]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" 0.0330578
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 38.9546
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "Vin[0]" 2.57377
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.156636
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.531602
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" -0.443843
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 2.00706
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.18857
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.371453
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" 0.0524952
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Vin[1]" 2.65657
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 21.4306
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 51.7552
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 2.22254
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.0754016
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" -0.651577
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 50.7435
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 53.0527
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 1.8987
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 1.47769
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "Vin[1]" 0.607358
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "Scan_Out" 9.72832
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.200304
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 1.07223
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.18835
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "Vin[1]" 12.3721
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 36.4251
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Vin[0]" 1.44606
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 12.596
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 10.0178
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 2.74368
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 4.81837
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 1.07509
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "Vin[1]" 29.4498
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -3.55271e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 50.7435
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 13.3734
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 5.68746
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 1.38483
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 73.4075
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.14096
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 31.677
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" -0.665651
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 0.149065
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 3.60926
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.0329657
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 28.8961
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 21.209
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" 53.9806
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" -2.84217e-13
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.0123089
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 4.45431
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 1.03869
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 7.94816
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 2.33989
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 35.5597
-cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 8.32667e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 8.21424
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 0.741785
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 0.0243967
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0209317
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0353031
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.131934
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.00532548
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 7.10543e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0760918
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 2.84217e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 2.84217e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.0289386
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.0929258
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.290082
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.244056
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.00572761
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.043686
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0252477
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0630339
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0252515
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 0.0217489
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -2.4869e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.00375208
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 2.00196
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 86.2937
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 20.5375
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" -3.55271e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0188708
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -2.22045e-16
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 16.2537
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 3.85129
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.750787
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 2.39863
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 2.73709
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.0166042
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 7.5149
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 61.6932
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" -1.42109e-14
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Scan_Out" 0.00131651
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 0.997562
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 0.00311713
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.673225
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.693425
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 2.40981
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 4.37734
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.159766
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 3.5048
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.474186
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 9.22604
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 0.053177
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 2.66454e-15
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" -0.642156
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" 12.1664
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 1.08207
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 58.0781
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.375074
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Vin[0]" 3.39259
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "Vin[0]" 56.4282
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "Vin[0]" 1.74367
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.744849
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" -0.0976994
-cap "Vin[0]" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 16.8465
-cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.669899
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 16.7118
-cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0328668
-cap "Scan_Out" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.207313
-merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -1121.51 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33294 -1134 0 0 0 0 0 0 0 0
+cap "w_2948_n910#" "w_2948_312#" 15.5403
+cap "w_2948_n910#" "a_3380_n826#" 586.565
+cap "w_2948_n910#" "a_3380_2#" 0.555049
+cap "w_2948_n910#" "a_3380_389#" 0.263461
+cap "w_2948_n910#" "Vin[1]" 196.585
+cap "w_2948_n910#" "Q" 81.7271
+cap "w_2948_n910#" "RESETN" 0.0234533
+cap "w_2948_n910#" "Scan_Out" 42.9177
+cap "w_2948_312#" "a_3380_n826#" 0.34672
+cap "w_2948_312#" "a_3380_2#" 68.2802
+cap "w_2948_312#" "a_3380_389#" 590.96
+cap "w_2948_312#" "Vin[0]" 189.852
+cap "w_2948_312#" "Q" 0.657782
+cap "w_2948_312#" "RESETN" 0.973427
+cap "w_2948_312#" "Scan_Out" 43.4649
+cap "a_3380_n826#" "a_3380_2#" 0.111308
+cap "a_3380_n826#" "a_3380_389#" 2.0998
+cap "a_3380_n826#" "Vin[1]" 375.295
+cap "a_3380_n826#" "Q" 598.443
+cap "a_3380_n826#" "RESETN" 0.169032
+cap "a_3380_n826#" "Scan_Out" 381.931
+cap "a_3380_2#" "a_3380_389#" 598.962
+cap "a_3380_2#" "Vin[1]" 0.792686
+cap "a_3380_2#" "Vin[0]" 294.114
+cap "a_3380_2#" "VDD" 0.019253
+cap "a_3380_2#" "CLK" 14.9986
+cap "a_3380_2#" "GND" 233.401
+cap "a_3380_2#" "Q" 509.549
+cap "a_3380_2#" "D" 57.8313
+cap "a_3380_2#" "RESETN" 212.713
+cap "a_3380_2#" "Scan_Out" 366.739
+cap "a_3380_389#" "Vin[0]" 372.715
+cap "a_3380_389#" "Q" 0.100352
+cap "a_3380_389#" "RESETN" 0.450108
+cap "a_3380_389#" "Scan_Out" 377.977
+cap "Vin[1]" "Vin[0]" 211.752
+cap "Vin[1]" "Q" 308.855
+cap "Vin[1]" "Scan_Out" 2965.27
+cap "Vin[0]" "Q" 0.792686
+cap "Vin[0]" "Scan_Out" 2961.93
+cap "VDD" "CLK" 530.894
+cap "VDD" "GND" 4.1136
+cap "VDD" "Q" 8.91651
+cap "VDD" "D" 0.728223
+cap "CLK" "GND" 510.525
+cap "CLK" "Q" 0.93294
+cap "CLK" "D" 14.7017
+cap "GND" "Q" 154.731
+cap "GND" "D" 241.358
+cap "Q" "D" 0.00661417
+cap "Q" "RESETN" 162.364
+cap "Q" "Scan_Out" 365.082
+device msubckt pfet_03v3 3860 -782 3861 -781 l=56 w=200 "w_2948_n910#" "a_3380_n826#" 112 0 "Scan_Out" 200 10400,304 "Vin[1]" 200 17600,576
+device msubckt pfet_03v3 3700 -782 3701 -781 l=56 w=200 "w_2948_n910#" "a_3380_n826#" 112 0 "Vin[1]" 200 10400,304 "Scan_Out" 200 10400,304
+device msubckt pfet_03v3 3540 -782 3541 -781 l=56 w=200 "w_2948_n910#" "a_3380_n826#" 112 0 "Scan_Out" 200 10400,304 "Vin[1]" 200 10400,304
+device msubckt pfet_03v3 3380 -782 3381 -781 l=56 w=200 "w_2948_n910#" "a_3380_n826#" 112 0 "Vin[1]" 200 17600,576 "Scan_Out" 200 10400,304
+device msubckt nfet_03v3 3860 -226 3861 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Scan_Out" 100 5200,204 "Vin[1]" 100 8800,376
+device msubckt nfet_03v3 3700 -226 3701 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Vin[1]" 100 5200,204 "Scan_Out" 100 5200,204
+device msubckt nfet_03v3 3540 -226 3541 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Scan_Out" 100 5200,204 "Vin[1]" 100 5200,204
+device msubckt nfet_03v3 3380 -226 3381 -225 l=56 w=100 "VSUBS" "Q" 112 0 "Vin[1]" 100 8800,376 "Scan_Out" 100 5200,204
+device msubckt nfet_03v3 3860 46 3861 47 l=56 w=100 "VSUBS" "a_3380_2#" 112 0 "Scan_Out" 100 5200,204 "Vin[0]" 100 8800,376
+device msubckt nfet_03v3 3700 46 3701 47 l=56 w=100 "VSUBS" "a_3380_2#" 112 0 "Vin[0]" 100 5200,204 "Scan_Out" 100 5200,204
+device msubckt nfet_03v3 3540 46 3541 47 l=56 w=100 "VSUBS" "a_3380_2#" 112 0 "Scan_Out" 100 5200,204 "Vin[0]" 100 5200,204
+device msubckt nfet_03v3 3380 46 3381 47 l=56 w=100 "VSUBS" "a_3380_2#" 112 0 "Vin[0]" 100 8800,376 "Scan_Out" 100 5200,204
+device msubckt pfet_03v3 3860 502 3861 503 l=56 w=200 "w_2948_312#" "a_3380_389#" 112 0 "Scan_Out" 200 10400,304 "Vin[0]" 200 17600,576
+device msubckt pfet_03v3 3700 502 3701 503 l=56 w=200 "w_2948_312#" "a_3380_389#" 112 0 "Vin[0]" 200 10400,304 "Scan_Out" 200 10400,304
+device msubckt pfet_03v3 3540 502 3541 503 l=56 w=200 "w_2948_312#" "a_3380_389#" 112 0 "Scan_Out" 200 10400,304 "Vin[0]" 200 10400,304
+device msubckt pfet_03v3 3380 502 3381 503 l=56 w=200 "w_2948_312#" "a_3380_389#" 112 0 "Vin[0]" 200 17600,576 "Scan_Out" 200 10400,304
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 86.0399
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 48.4372
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 1.14731
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 69.2352
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" -5.68434e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 33.5482
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.00180687
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" -4.44089e-16
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 1.06581e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "Q" 125.092
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 53.1145
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 35.2757
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 37.4749
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 36.9352
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 13.8107
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 117.802
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 1.56709
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 2.53808
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 0.950273
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 3.82902
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.837963
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 2.57296
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" 0.208208
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 1.28145
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 1.17421
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" 0.173024
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.711682
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" 1.0179
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "Q" 0.148862
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 252.775
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 42.7536
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 11.7526
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "Q" 3.72087
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 3.87901
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.71331
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.0933211
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 2.57259
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.127275
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" -3.80373
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.00789146
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 0.067048
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 0.167701
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.109413
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.232566
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 33.325
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "Q" 19.979
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 5.3966
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 3.87754
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" 14.9217
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 7.0046
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 8.44575
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 2.35069
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" 0.27931
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 5.15529
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" 0.234765
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 2.93026
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.504222
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "Q" 1.31018
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_796_472#" "Q" 5.63359
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "Q" 4.0689
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" -2.22045e-16
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.289982
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 3.55271e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 53.5013
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" -4.26326e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 8.52651e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.0436644
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -1.95399e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" -7.10543e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 279.864
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" 0.0630553
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 249.356
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 0.00572956
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -18.6868
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 2.36929
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.26644
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.0353268
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 7.87255
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.0252645
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 0.0217634
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.0209457
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0252601
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 13.3106
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 7.84413
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 7.14625
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 51.5314
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.24027
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 11.5912
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" 51.071
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.028958
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 16.8228
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 16.6489
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 5.11404
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 5.08445
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" 0.629082
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" 0.628086
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 22.654
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 22.496
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" 0.629082
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" 0.628086
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 18.6957
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 9.40169
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 9.32957
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 18.5568
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.00375458
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 15.5587
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 0.356171
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 6.63682
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 21.1576
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 0.356171
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 7.77833
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" 10.9133
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" -1.33227e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" -4.88498e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 52.9568
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 1.77636e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 0.763986
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" 5.32907e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 9.00779
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 445.099
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 18.8159
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0190707
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -2.66454e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.177708
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 25.7676
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 6.22457
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 1.19358
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.30148
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 2.09251
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 2.29711
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 13.9452
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 5.51648
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 5.08786
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 4.87828
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 5.04696
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 3.64971
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.596363
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.99792
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0141892
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0134009
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 7.11856
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 2.0529
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.198536
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.187506
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 25.1395
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" 32.9181
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 4.65191
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" 16.0614
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 5.48571
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 44.4216
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 6.75376
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" 1.00447
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" 0.837059
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 6.68962
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 25.853
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.582144
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.164734
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" -0.925559
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" -0.935755
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 1.70246
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 1.66476
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 55.11
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 339.614
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 42.5611
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 0.00117698
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 49.2348
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 12.2781
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.117146
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 13.6455
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0287625
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 7.96513
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 12.0135
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 11.8934
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 42.3646
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 54.5981
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 30.738
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.0188834
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Vin[1]" 0.000795647
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Scan_Out" 0.000326991
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 34.3152
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.730759
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.599761
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.829408
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 3.57881
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 3.36438
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "Vin[1]" -0.0554615
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 1.37617
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" 0.828548
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -0.0234533
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 54.5074
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 61.5659
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "Vin[1]" 20.098
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "Scan_Out" 4.31776
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 1.77636e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 0.115895
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.281476
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" -0.693046
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.0280575
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 0.054101
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 4.69695
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 1.07464
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Vin[1]" 1.24258
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" "Scan_Out" 0.0516047
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.525365
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Vin[0]" 0.305438
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" 51.362
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 5.37067
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 1.27657
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.69058
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "Vin[1]" 3.21606
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "Vin[0]" 2.8199
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "Scan_Out" 4.91189
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 43.7103
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 39.5085
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 2.04272
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "Vin[1]" 6.87566
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "Scan_Out" 0.344399
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" -0.111308
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.417369
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "Vin[0]" 1.91743
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "Scan_Out" 0.190574
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" -1.05474
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "Vin[1]" 9.46772
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "Scan_Out" 0.844642
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "Vin[0]" 5.62823
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "Scan_Out" 0.266193
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" 38.3494
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 47.2899
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 67.3816
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 2.84217e-13
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 79.2947
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" -4.44089e-16
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" -1.77636e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 17.5617
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 3.68668
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 21.7033
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 12.6314
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 1.56785
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.825636
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" 0.0122475
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 1.37694
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" 0.0101779
+cap "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" 0.303661
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 0.296475
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.053522
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" 39.1711
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 7.08073
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 2.44531
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" -3.56144
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 0.067048
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.167701
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.109413
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.232566
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 32.533
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" -7.48779
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_796_472#" 6.3672
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 9.03025
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 3.61063
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 3.75407
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" 2.10565
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.131352
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "Q" -0.00661417
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.289982
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 7.10543e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.247945
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 1.98952e-13
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" 7.4607e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.0436644
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -2.84217e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 1.42109e-14
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.0630553
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VPW" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.00572956
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" 0.26644
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" 0.0353268
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" 0.0761176
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 0.0252645
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1204_472#" 0.0217634
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" 0.0209457
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0252601
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" 0.697697
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.028958
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" 0.24027
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" 0.00532729
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.00375458
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" 0.188264
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0190707
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 97.9261
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" -4.44089e-16
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.767124
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 1.33227e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 9.0078
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 103.947
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_36_151#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 4.13206
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_448_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 9.06695
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1000_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 3.05334
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1204_472#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.99792
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1288_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.000788288
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1308_423#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 5.06566
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_1456_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" 0.0110298
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 0.417409
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 28.2662
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" 10.5757
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 37.6678
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" 0.167412
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 1.37132
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.874124
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.010196
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" 0.0376995
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 11.605
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" 0.196547
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/a_2665_112#" 0.00117698
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 1.6206
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0833986
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 12.8476
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0188834
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Vin[0]" 0.000795647
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Scan_Out" 0.000326991
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_3041_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.0972412
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" -3.00407
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.462093
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "Vin[0]" -0.06054
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" 0.828548
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -0.163468
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" 1.77636e-15
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" -0.117409
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 55.9715
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" -0.0837057
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 57.1963
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "Vin[0]" 21.2852
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "Scan_Out" 3.92886
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" -0.736664
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0316802
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 0.132452
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2248_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.285131
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2560_156#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.0548036
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 4.28832
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 1.08647
+cap "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/a_2665_112#" "Vin[0]" 1.82534
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 45.9914
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 0.588931
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "Vin[0]" 0.11955
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" 1.38848
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" -0.100352
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" 2.04272
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" 39.9319
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "Vin[0]" 5.56115
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "Scan_Out" 0.0797341
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" -1.04506
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "Vin[0]" 3.83554
+cap "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "Scan_Out" 0.578449
+merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/RN" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" -1130.36 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33294 -1134 0 0 0 0 0 0 0 0
 merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/RN" "RESETN"
-merge "gf180mcu_fd_sc_mcu7t5v0__filltie_0/VSS" "gf180mcu_fd_sc_mcu7t5v0__filltie_3/VSS" -3144.92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -579936 -11608 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__filltie_0/VSS" "gf180mcu_fd_sc_mcu7t5v0__filltie_3/VSS" -3182.72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -579936 -11608 0 0 0 0 0 0 0 0
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_3/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VSS"
 merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS"
 merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VPW"
@@ -463,10 +475,9 @@ merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/VSS" "GND"
 merge "GND" "gf180mcu_fd_sc_mcu7t5v0__filltie_1/VSS"
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_1/VSS" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS"
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VSS" "VSUBS"
-merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "a_2980_n826#" -138.427 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3016 -220 0 0 0 0 0 0 0 0
-merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/VDD" "w_2806_312#" -3097.01 -560994 -10454 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -15741 -2154 0 0 0 0 0 0 0 0
-merge "w_2806_312#" "w_2755_n910#"
-merge "w_2755_n910#" "gf180mcu_fd_sc_mcu7t5v0__filltie_0/VDD"
+merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/VDD" "w_2948_312#" -3251.38 -534576 -8280 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30141 -2874 0 0 0 0 0 0 0 0
+merge "w_2948_312#" "w_2948_n910#"
+merge "w_2948_n910#" "gf180mcu_fd_sc_mcu7t5v0__filltie_0/VDD"
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD"
 merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VDD" "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VNW"
 merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/VNW" "gf180mcu_fd_sc_mcu7t5v0__filltie_3/VDD"
@@ -478,12 +489,13 @@ merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__dffrnq
 merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/VNW" "gf180mcu_fd_sc_mcu7t5v0__filltie_1/VDD"
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_1/VDD" "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD"
 merge "gf180mcu_fd_sc_mcu7t5v0__filltie_2/VDD" "VDD"
-merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" -731.063 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7373 -490 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" -736.137 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7373 -490 0 0 0 0 0 0 0 0
 merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/Q" "Q"
-merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/Q" -1096.76 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17948 -948 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_1/ZN" "a_3380_n826#" -121.398 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3016 -220 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "a_3380_389#" -117.555 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2756 -210 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/I" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/Q" -1106.89 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -17948 -948 0 0 0 0 0 0 0 0
 merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/Q" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D"
-merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "a_2980_2#"
-merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" -268.894 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7200 -480 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/D" "a_3380_2#"
+merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/CLK" "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" -272.358 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7200 -480 0 0 0 0 0 0 0 0
 merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_1/CLK" "CLK"
-merge "gf180mcu_fd_sc_mcu7t5v0__inv_1_0/ZN" "a_2980_389#" -145.419 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2756 -210 0 0 0 0 0 0 0 0
-merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "D" -189.627 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9918 -458 0 0 0 0 0 0 0 0
+merge "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1_0/D" "D" -192.681 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9918 -458 0 0 0 0 0 0 0 0
