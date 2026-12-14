@@ -1,7 +1,8 @@
 ** sch_path: /home/icelab/GF180_Chipalooza/1_Design/CDAC/CDAC.sch
-.subckt CDAC VDD VINJ VTUN GND Vref Vsel Vg Vbias Vd_P[11] Vd_P[10] Vd_P[9] Vd_P[8] Vd_P[7] Vd_P[6] Vd_P[5] Vd_P[4] Vd_P[3]
-+ Vd_P[2] Vd_P[1] Vd_P[0] SEL[11] SEL[10] SEL[9] SEL[8] SEL[7] SEL[6] SEL[5] SEL[4] SEL[3] SEL[2] SEL[1] SEL[0] DAC_OTA_Bias RST Vout
-*.PININFO VDD:B VINJ:B VTUN:B GND:B Vref:I Vsel:I Vg:I Vbias:I Vd_P[11:0]:B SEL[11:0]:I DAC_OTA_Bias:I RST:I Vout:O
+.subckt CDAC VDD VINJ VTUN GND Vd_P[11] Vd_P[10] Vd_P[9] Vd_P[8] Vd_P[7] Vd_P[6] Vd_P[5] Vd_P[4] Vd_P[3] Vd_P[2] Vd_P[1] Vd_P[0]
++ Vref Vsel Vg Vbias SEL[11] SEL[10] SEL[9] SEL[8] SEL[7] SEL[6] SEL[5] SEL[4] SEL[3] SEL[2] SEL[1] SEL[0] DAC_OTA_Bias RST Vout Vi[11]
++ Vi[10] Vi[9] Vi[8] Vi[7] Vi[6] Vi[5] Vi[4] Vi[3] Vi[2] Vi[1] Vi[0]
+*.PININFO VDD:B VINJ:B VTUN:B GND:B Vref:I Vsel:I Vg:I Vbias:I Vd_P[11:0]:B SEL[11:0]:I DAC_OTA_Bias:I RST:I Vout:O Vi[0:11]:O
 x1[11] Vg Vref Vbias Vsel Vi[11] Vd_P[11] VDD GND VINJ VTUN FG_EPOT
 x1[10] Vg Vref Vbias Vsel Vi[10] Vd_P[10] VDD GND VINJ VTUN FG_EPOT
 x1[9] Vg Vref Vbias Vsel Vi[9] Vd_P[9] VDD GND VINJ VTUN FG_EPOT
@@ -28,6 +29,8 @@ x2[1] DAC_SUM Vi[1] Vref SEL[1] VDD GND DAC_Switch
 x2[0] DAC_SUM Vi[0] Vref SEL[0] VDD GND DAC_Switch
 x1 Vref DAC_SUM DAC_OTA_Bias RST VDD GND Vout DAC_OTA
 M1 DAC_SUM RST Vout GND nfet_03v3 L=0.28u W=4u nf=1
+XC1 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
+XC2 DAC_SUM Vout cap_mim_2f0fF c_width=11.54e-6 c_length=8e-6
 .ends
 
 * expanding   symbol:  GF180_Chipalooza/1_Design/FG_EPOT/FG_EPOT.sym # of pins=17
@@ -53,9 +56,9 @@ M13 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
 M15 GND GND GND GND nfet_03v3 L=1.5u W=8.4u nf=1
 M16 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
 M17 VDD VDD VDD VDD pfet_03v3 L=.9u W=8.33u nf=1
-XC3 Vfg VTUN cap_pmos_06v0 c_width=.45e-6 c_length=.55e-6
 XC4 Vout GND cap_mim_2f0fF c_width=37.5e-6 c_length=8e-6
-XC2 Vfg Vout cap_pmos_06v0_b c_width=4.8e-6 c_length=38.05e-6
+XC5 Vfg Vout cap_nmos_06v0_b c_width=4.8e-6 c_length=38.05e-6
+M18 VTUN Vfg VTUN VTUN pfet_06v0 L=0.55u W=0.45u nf=1
 .ends
 
 

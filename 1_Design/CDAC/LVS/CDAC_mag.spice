@@ -166,7 +166,7 @@ X66 a_6580_n1085# RST a_5691_n1101# GND nfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=
 **devattr s=35200,976 d=35200,976
 .ends
 
-.subckt FG_EPOT Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P Vout w_n14867_n400#
+.subckt FG_EPOT Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P Vout
 X0 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
 **devattr s=86632,1770 d=86632,1770
 X1 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
@@ -196,22 +196,22 @@ X13 Vout P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33
 **devattr s=86632,1770 d=86632,1770
 X14 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
 **devattr s=86632,1770 d=86632,1770
-X15 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
+X15 Vfg Vout cap_nmos_06v0_b c_width=4.8u c_length=38.05u
+X16 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
 **devattr s=69836,1447 d=69836,1447
-X16 P_D D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
+X17 P_D D_2 GND GND nfet_03v3 ad=2.184p pd=8.92u as=2.4024p ps=9.812u w=8.4u l=1.5u
 **devattr s=87360,1784 d=87360,1784
-X17 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
+X18 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
 **devattr s=86632,1770 d=86632,1770
-X18 GND D_1 D_1 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
+X19 GND D_1 D_1 GND nfet_03v3 ad=2.4024p pd=9.812u as=2.184p ps=8.92u w=8.4u l=1.5u
 **devattr s=87360,1784 d=87360,1784
-X19 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+X20 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
 **devattr s=41600,904 d=41600,904
-X20 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
+X21 V Vbias VDD VDD pfet_05v0 ad=1.12013p pd=4.69007u as=1.248p ps=5.424u w=4u l=1.5u
 **devattr s=41600,904 d=41600,904
-X21 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
+X22 VDD Vbias V VDD pfet_05v0 ad=1.248p pd=5.424u as=1.12013p ps=4.69007u w=4u l=1.5u
 **devattr s=41600,904 d=41600,904
-X22 Vout GND cap_mim_2f0_m4m5_noshield c_width=37.5u c_length=8u
-X23 Vfg Vout cap_pmos_06v0_b c_width=4.8u c_length=38.05u
+X23 Vout GND cap_mim_2f0_m4m5_noshield c_width=37.5u c_length=8u
 X24 V Vref D_1 VDD pfet_05v0 ad=1.88042p pd=7.87346u as=1.7459p ps=7.235u w=6.715u l=0.6u
 **devattr s=69836,1447 d=69836,1447
 X25 P_D P_D VDD VDD pfet_03v3 ad=2.1658p pd=8.85u as=2.3205p ps=9.48214u w=8.33u l=0.9u
@@ -284,7 +284,8 @@ X58 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33
 **devattr s=86632,1770 d=86632,1770
 X59 VDD P_D P_D VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
 **devattr s=86632,1770 d=86632,1770
-X60 Vfg VTUN cap_pmos_06v0 c_width=0.45u c_length=0.55u
+X60 VTUN Vfg VTUN VTUN pfet_06v0 ad=0.198p pd=1.78u as=0.198p ps=1.78u w=0.45u l=0.55u
+**devattr d=7920,356
 X61 D_1 Vref V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715u l=0.6u
 **devattr s=69836,1447 d=69836,1447
 X62 VDD P_D Vout VDD pfet_03v3 ad=2.3205p pd=9.48214u as=2.1658p ps=8.85u w=8.33u l=0.9u
@@ -322,47 +323,37 @@ X77 D_2 Vfg V VDD pfet_05v0 ad=1.7459p pd=7.235u as=1.88042p ps=7.87346u w=6.715
 .ends
 
 .subckt CDAC Vd_P<0> Vd_P<1> Vd_P<2> Vd_P<3> Vd_P<4> Vd_P<5> Vd_P<6> Vd_P<7> Vd_P<8>
-+ Vd_P<9> Vd_P<10> Vd_P<11> SEL<0> SEL<1> SEL<2> SEL<3> SEL<4> SEL<5> SEL<6> SEL<7>
-+ SEL<8> SEL<11> SEL<10> SEL<9> RST Vref GND Vbias VINJ Vsel VTUN Vg VDD DAC_OTA_Bias
-+ Vout
-XDAC_Switch_2 FG_EPOT_2/Vout Vref GND VDD SEL<2> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_3 FG_EPOT_3/Vout Vref GND VDD SEL<3> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_4 FG_EPOT_4/Vout Vref GND VDD SEL<4> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_5 FG_EPOT_5/Vout Vref GND VDD SEL<5> DAC_OTA_0/Vn DAC_Switch
++ Vd_P<9> Vd_P<10> Vd_P<11> SEL[0] SEL[1] SEL[2] SEL[3] SEL[4] SEL[5] SEL[6] SEL[7]
++ SEL[8] SEL[11] SEL[10] SEL[9] RST Vref GND Vbias VINJ Vsel VTUN Vg VDD DAC_OTA_Bias
++ Vout Vi[0] Vi[1] Vi[2] Vi[3] Vi[4] Vi[5] Vi[6] Vi[7] Vi[8] Vi[9] Vi[10] Vi[11]
+XDAC_Switch_2 Vi[2] Vref GND VDD SEL[2] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_3 Vi[3] Vref GND VDD SEL[3] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_4 Vi[4] Vref GND VDD SEL[4] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_5 Vi[5] Vref GND VDD SEL[5] DAC_OTA_0/Vn DAC_Switch
 XDAC_OTA_0 Vref DAC_OTA_0/Vn DAC_OTA_Bias RST Vout VDD GND DAC_OTA
-XDAC_Switch_6 FG_EPOT_6/Vout Vref GND VDD SEL<6> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_7 FG_EPOT_7/Vout Vref GND VDD SEL<7> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_8 FG_EPOT_8/Vout Vref GND VDD SEL<8> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_9 FG_EPOT_9/Vout Vref GND VDD SEL<9> DAC_OTA_0/Vn DAC_Switch
-XFG_EPOT_10 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<10> FG_EPOT_10/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_11 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<11> FG_EPOT_11/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_0 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<0> FG_EPOT_0/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_1 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<1> FG_EPOT_1/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_2 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<2> FG_EPOT_2/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_3 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<3> FG_EPOT_3/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_4 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<4> FG_EPOT_4/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_5 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<5> FG_EPOT_5/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_6 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<6> FG_EPOT_6/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_7 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<7> FG_EPOT_7/Vout w_144_n23980#
-+ FG_EPOT
-XDAC_Switch_10 FG_EPOT_10/Vout Vref GND VDD SEL<10> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_11 FG_EPOT_11/Vout Vref GND VDD SEL<11> DAC_OTA_0/Vn DAC_Switch
-XFG_EPOT_8 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<8> FG_EPOT_8/Vout w_144_n23980#
-+ FG_EPOT
-XFG_EPOT_9 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<9> FG_EPOT_9/Vout w_144_n23980#
-+ FG_EPOT
-XDAC_Switch_0 FG_EPOT_0/Vout Vref GND VDD SEL<0> DAC_OTA_0/Vn DAC_Switch
-XDAC_Switch_1 FG_EPOT_1/Vout Vref GND VDD SEL<1> DAC_OTA_0/Vn DAC_Switch
-X0 DAC_OTA_0/Vn RST Vout GND nfet_03v3 ad=1.76p pd=8.88u as=1.76p ps=8.88u w=4u l=0.28u
+XDAC_Switch_6 Vi[6] Vref GND VDD SEL[6] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_7 Vi[7] Vref GND VDD SEL[7] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_8 Vi[8] Vref GND VDD SEL[8] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_9 Vi[9] Vref GND VDD SEL[9] DAC_OTA_0/Vn DAC_Switch
+XFG_EPOT_10 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<10> Vi[10] FG_EPOT
+XFG_EPOT_11 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<11> Vi[11] FG_EPOT
+XFG_EPOT_0 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<0> Vi[0] FG_EPOT
+XFG_EPOT_2 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<2> Vi[2] FG_EPOT
+XFG_EPOT_1 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<1> Vi[1] FG_EPOT
+XFG_EPOT_3 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<3> Vi[3] FG_EPOT
+XFG_EPOT_4 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<4> Vi[4] FG_EPOT
+XFG_EPOT_5 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<5> Vi[5] FG_EPOT
+XFG_EPOT_6 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<6> Vi[6] FG_EPOT
+XFG_EPOT_7 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<7> Vi[7] FG_EPOT
+XDAC_Switch_11 Vi[11] Vref GND VDD SEL[11] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_10 Vi[10] Vref GND VDD SEL[10] DAC_OTA_0/Vn DAC_Switch
+XFG_EPOT_8 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<8> Vi[8] FG_EPOT
+XFG_EPOT_9 Vsel VINJ VTUN Vg Vref VDD Vbias GND Vd_P<9> Vi[9] FG_EPOT
+XDAC_Switch_0 Vi[0] Vref GND VDD SEL[0] DAC_OTA_0/Vn DAC_Switch
+XDAC_Switch_1 Vi[1] Vref GND VDD SEL[1] DAC_OTA_0/Vn DAC_Switch
+X0 DAC_OTA_0/Vn Vout cap_mim_2f0_m4m5_noshield c_width=11.54u c_length=8u
+X1 DAC_OTA_0/Vn Vout cap_mim_2f0_m4m5_noshield c_width=11.54u c_length=8u
+X2 DAC_OTA_0/Vn RST Vout GND nfet_03v3 ad=1.76p pd=8.88u as=1.76p ps=8.88u w=4u l=0.28u
 **devattr s=70400,1776 d=70400,1776
 .ends
 

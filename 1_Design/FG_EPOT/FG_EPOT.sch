@@ -146,6 +146,12 @@ N 40 -60 40 -10 {lab=VDD}
 N 130 -370 190 -370 {lab=Vfg}
 N 250 -310 250 -290 {lab=Vout}
 N 930 -310 930 -290 {lab=GND}
+N 80 -420 80 -410 {lab=VTUN}
+N 80 -420 110 -420 {lab=VTUN}
+N 110 -430 110 -420 {lab=VTUN}
+N 110 -420 140 -420 {lab=VTUN}
+N 140 -420 140 -410 {lab=VTUN}
+N 110 -420 110 -410 {lab=VTUN}
 C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/pfet_05v0.sym} 500 -320 0 0 {name=M4
 L=.6u
 W=53.72u
@@ -433,12 +439,6 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/cap_pmos_06v0.sym} 110 -400 0 0 {name=C3
-W=.45e-6
-L=.55e-6
-model=cap_pmos_06v0
-spiceprefix=X
-m=1}
 C {lab_wire.sym} 250 -290 2 0 {name=p37 sig_type=std_logic lab=Vout}
 C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/cap_mim_2f0fF.sym} 930 -340 0 0 {name=C4
 W=37.5e-6
@@ -447,9 +447,23 @@ model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
 C {lab_wire.sym} 930 -290 2 1 {name=p38 sig_type=std_logic lab=GND}
-C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/cap_pmos_06v0_b.sym} 250 -340 2 1 {name=C2
+C {gf180mcu_fd_pr/cap_nmos_06v0_b.sym} 250 -340 0 0 {name=C5
 W=4.8e-6
 L=38.05e-6
-model=cap_pmos_06v0_b
+model=cap_nmos_06v0_b
 spiceprefix=X
 m=1}
+C {pdks/gf180mcuD/libs.tech/xschem/gf180mcu_fd_pr/pfet_06v0.sym} 110 -390 3 0 {name=M18
+L=0.55u
+W=0.45u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_06v0
+spiceprefix=X
+}

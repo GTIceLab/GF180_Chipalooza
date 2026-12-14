@@ -39,32 +39,6 @@ Circuit 1: cap_nmos_06v0_b                 |Circuit 2: cap_nmos_06v0_b
 Cell pin lists are equivalent.
 Device classes cap_nmos_06v0_b and cap_nmos_06v0_b are equivalent.
 
-Circuit 1 cell cap_pmos_06v0_b and Circuit 2 cell cap_pmos_06v0_b are black boxes.
-Warning: Equate pins:  cell cap_pmos_06v0_b is a placeholder, treated as a black box.
-Warning: Equate pins:  cell cap_pmos_06v0_b is a placeholder, treated as a black box.
-
-Subcircuit pins:
-Circuit 1: cap_pmos_06v0_b                 |Circuit 2: cap_pmos_06v0_b                 
--------------------------------------------|-------------------------------------------
-1                                          |1                                          
-2                                          |2                                          
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes cap_pmos_06v0_b and cap_pmos_06v0_b are equivalent.
-
-Circuit 1 cell cap_pmos_06v0 and Circuit 2 cell cap_pmos_06v0 are black boxes.
-Warning: Equate pins:  cell cap_pmos_06v0 is a placeholder, treated as a black box.
-Warning: Equate pins:  cell cap_pmos_06v0 is a placeholder, treated as a black box.
-
-Subcircuit pins:
-Circuit 1: cap_pmos_06v0                   |Circuit 2: cap_pmos_06v0                   
--------------------------------------------|-------------------------------------------
-1                                          |1                                          
-2                                          |2                                          
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes cap_pmos_06v0 and cap_pmos_06v0 are equivalent.
-
 Class DAC_Switch (0):  Merged 8 parallel devices.
 Subcircuit summary:
 Circuit 1: DAC_Switch                      |Circuit 2: DAC_Switch                      
@@ -117,51 +91,50 @@ Vout                                       |Vout
 Cell pin lists are equivalent.
 Device classes DAC_OTA and DAC_OTA are equivalent.
 
-Cell FG_EPOT (0) disconnected node: w_n14867_n400#
 Class FG_EPOT (0):  Merged 60 parallel devices.
 Class FG_EPOT (1):  Merged 3 parallel devices.
-Cell FG_EPOT (0) disconnected node: w_n14867_n400#
 Subcircuit summary:
 Circuit 1: FG_EPOT                         |Circuit 2: FG_EPOT                         
 -------------------------------------------|-------------------------------------------
 pfet_03v3 (26->3)                          |pfet_03v3 (4->3)                           
-cap_nmos_06v0_b (1)                        |cap_nmos_06v0_b (1)                        
+cap_nmos_06v0_b (2)                        |cap_nmos_06v0_b (2)                        
 pfet_05v0 (30->6)                          |pfet_05v0 (7->6)                           
 nfet_03v3 (18->5)                          |nfet_03v3 (6->5)                           
 cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0fF (1)                          
-cap_pmos_06v0_b (1)                        |cap_pmos_06v0_b (1)                        
-cap_pmos_06v0 (1)                          |cap_pmos_06v0 (1)                          
+pfet_06v0 (1)                              |pfet_06v0 (1)                              
 Number of devices: 18                      |Number of devices: 18                      
 Number of nets: 16                         |Number of nets: 16                         
 ---------------------------------------------------------------------------------------
-Netlists match uniquely with port errors.
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: FG_EPOT                         |Circuit 2: FG_EPOT                         
 -------------------------------------------|-------------------------------------------
 VINJ                                       |VINJ                                       
+VTUN                                       |VTUN                                       
 Vref                                       |Vref                                       
 Vbias                                      |Vbias                                      
 Vd_P                                       |Vd_P                                       
 Vsel                                       |Vsel                                       
 Vg                                         |Vg                                         
-VTUN                                       |VTUN                                       
 Vout                                       |Vout                                       
 VDD                                        |VDD                                        
 GND                                        |GND                                        
-w_n14867_n400#                             |(no matching pin)                          
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes FG_EPOT and FG_EPOT are equivalent.
 
+Class CDAC (0):  Merged 1 parallel devices.
+Class CDAC (1):  Merged 1 parallel devices.
 Subcircuit summary:
 Circuit 1: CDAC                            |Circuit 2: CDAC                            
 -------------------------------------------|-------------------------------------------
 DAC_Switch (12)                            |DAC_Switch (12)                            
 DAC_OTA (1)                                |DAC_OTA (1)                                
 FG_EPOT (12)                               |FG_EPOT (12)                               
+cap_mim_2f0_m4m5_noshield (2->1)           |cap_mim_2f0fF (2->1)                       
 nfet_03v3 (1)                              |nfet_03v3 (1)                              
-Number of devices: 26                      |Number of devices: 26                      
+Number of devices: 27                      |Number of devices: 27                      
 Number of nets: 48                         |Number of nets: 48                         
 ---------------------------------------------------------------------------------------
 Resolving symmetries by property value.
@@ -176,6 +149,7 @@ Vbias                                      |Vbias
 Vsel                                       |Vsel                                       
 VINJ                                       |VINJ                                       
 VTUN                                       |VTUN                                       
+Vout                                       |Vout                                       
 Vd_P<9>                                    |Vd_P[9]                                    
 Vd_P<8>                                    |Vd_P[8]                                    
 Vd_P<7>                                    |Vd_P[7]                                    
@@ -183,29 +157,40 @@ Vd_P<6>                                    |Vd_P[6]
 Vd_P<5>                                    |Vd_P[5]                                    
 Vd_P<4>                                    |Vd_P[4]                                    
 Vd_P<3>                                    |Vd_P[3]                                    
-Vd_P<2>                                    |Vd_P[2]                                    
 Vd_P<1>                                    |Vd_P[1]                                    
+Vd_P<2>                                    |Vd_P[2]                                    
 Vd_P<0>                                    |Vd_P[0]                                    
 Vd_P<11>                                   |Vd_P[11]                                   
 Vd_P<10>                                   |Vd_P[10]                                   
-SEL<1>                                     |SEL[1]                                     
-SEL<0>                                     |SEL[0]                                     
-SEL<11>                                    |SEL[11]                                    
-SEL<10>                                    |SEL[10]                                    
-SEL<9>                                     |SEL[9]                                     
-SEL<8>                                     |SEL[8]                                     
-SEL<7>                                     |SEL[7]                                     
-SEL<6>                                     |SEL[6]                                     
-SEL<5>                                     |SEL[5]                                     
-SEL<4>                                     |SEL[4]                                     
-SEL<3>                                     |SEL[3]                                     
-SEL<2>                                     |SEL[2]                                     
+SEL[1]                                     |SEL[1]                                     
+SEL[0]                                     |SEL[0]                                     
+SEL[10]                                    |SEL[10]                                    
+SEL[11]                                    |SEL[11]                                    
+SEL[9]                                     |SEL[9]                                     
+SEL[8]                                     |SEL[8]                                     
+SEL[7]                                     |SEL[7]                                     
+SEL[6]                                     |SEL[6]                                     
+SEL[5]                                     |SEL[5]                                     
+SEL[4]                                     |SEL[4]                                     
+SEL[3]                                     |SEL[3]                                     
+SEL[2]                                     |SEL[2]                                     
 DAC_OTA_Bias                               |DAC_OTA_Bias                               
 GND                                        |GND                                        
 Vref                                       |Vref                                       
 VDD                                        |VDD                                        
+Vi[1]                                      |Vi[1]                                      
+Vi[0]                                      |Vi[0]                                      
+Vi[11]                                     |Vi[11]                                     
+Vi[10]                                     |Vi[10]                                     
+Vi[9]                                      |Vi[9]                                      
+Vi[8]                                      |Vi[8]                                      
+Vi[7]                                      |Vi[7]                                      
+Vi[6]                                      |Vi[6]                                      
+Vi[5]                                      |Vi[5]                                      
+Vi[4]                                      |Vi[4]                                      
+Vi[3]                                      |Vi[3]                                      
+Vi[2]                                      |Vi[2]                                      
 RST                                        |RST                                        
-Vout                                       |Vout                                       
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes CDAC and CDAC are equivalent.

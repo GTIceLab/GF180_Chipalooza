@@ -109,7 +109,6 @@ spiceprefix=X
 C {code_shown.sym} -80 -310 0 0 {name=CLK_INV
 only_toplevel=false 
 value="
-.include /home/icelab/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice
 XINV_BAR0 VIN[0] Vinbar[0] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 XINV_BAR1 VIN[1] Vinbar[1] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1
 XINV_BAR2 VIN[2] Vinbar[2] VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__clkinv_1

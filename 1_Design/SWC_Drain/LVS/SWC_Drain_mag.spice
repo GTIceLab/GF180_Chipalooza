@@ -1,0 +1,63 @@
+* NGSPICE file created from SWC_Drain.ext - technology: gf180mcuD
+
+.subckt SWC_Drain Drainline_Direct Drainline_Indirect PROG RUN VINJ GND Vd_R[0] Vd_P[0]
++ Vd_P[1] Vd_R[1] Vd_R[2] Vd_P[2] Vd_P[3] Vd_R[3] SEL[0] SELN[0] SEL[1] SELN[1] SEL[2]
++ SELN[2] SEL[3] SELN[3]
+X0 Drainline_Direct SEL[1] a_7356_1793# GND nfet_05v0 ad=0.594p pd=2.19u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=23760,438
+X1 Drainline_Indirect SELN[3] Vd_P[3] VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X2 Vd_R[0] PROG a_7356_2429# GND nfet_05v0 ad=1.038p pd=4.13u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=41520,826
+X3 Vd_P[2] SEL[2] Drainline_Indirect GND nfet_05v0 ad=1.038p pd=4.13u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=41520,826
+X4 VINJ SEL[2] Vd_P[2] VINJ pfet_05v0 ad=2.076p pd=6.53u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=83040,1306
+X5 a_2076_1679# RUN Vd_R[3] VINJ pfet_05v0 ad=1.188p pd=3.39u as=2.076p ps=6.53u w=2.4u l=0.6u
+**devattr s=83040,1306 d=47520,678
+X6 a_7356_1793# PROG Vd_R[1] GND nfet_05v0 ad=0.594p pd=2.19u as=1.038p ps=4.13u w=1.2u l=0.6u
+**devattr s=41520,826 d=23760,438
+X7 Vd_P[3] SEL[3] VINJ VINJ pfet_05v0 ad=1.188p pd=3.39u as=2.076p ps=6.53u w=2.4u l=0.6u
+**devattr s=83040,1306 d=47520,678
+X8 Vd_P[0] SELN[0] Drainline_Indirect VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X9 a_7356_2429# SEL[0] Drainline_Direct GND nfet_05v0 ad=0.594p pd=2.19u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=23760,438
+X10 Vd_R[2] RUN a_2076_2315# VINJ pfet_05v0 ad=2.076p pd=6.53u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=83040,1306
+X11 Vd_P[2] SELN[2] Drainline_Indirect VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X12 a_2076_2315# SEL[2] Drainline_Direct GND nfet_05v0 ad=0.594p pd=2.19u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=23760,438
+X13 Drainline_Direct SELN[1] a_7356_1793# VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X14 Drainline_Indirect SELN[1] Vd_P[1] VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X15 Vd_R[0] RUN a_7356_2429# VINJ pfet_05v0 ad=2.076p pd=6.53u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=83040,1306
+X16 Drainline_Direct SEL[3] a_2076_1679# GND nfet_05v0 ad=0.594p pd=2.19u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=23760,438
+X17 a_7356_1793# RUN Vd_R[1] VINJ pfet_05v0 ad=1.188p pd=3.39u as=2.076p ps=6.53u w=2.4u l=0.6u
+**devattr s=83040,1306 d=47520,678
+X18 Vd_P[0] SEL[0] Drainline_Indirect GND nfet_05v0 ad=1.038p pd=4.13u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=41520,826
+X19 Vd_P[1] SEL[1] VINJ VINJ pfet_05v0 ad=1.188p pd=3.39u as=2.076p ps=6.53u w=2.4u l=0.6u
+**devattr s=83040,1306 d=47520,678
+X20 a_7356_2429# SELN[0] Drainline_Direct VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X21 a_2076_2315# SELN[2] Drainline_Direct VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+X22 a_2076_1679# PROG Vd_R[3] GND nfet_05v0 ad=0.594p pd=2.19u as=1.038p ps=4.13u w=1.2u l=0.6u
+**devattr s=41520,826 d=23760,438
+X23 Drainline_Indirect SEL[3] Vd_P[3] GND nfet_05v0 ad=0.594p pd=2.19u as=1.038p ps=4.13u w=1.2u l=0.6u
+**devattr s=41520,826 d=23760,438
+X24 VINJ SEL[0] Vd_P[0] VINJ pfet_05v0 ad=2.076p pd=6.53u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=83040,1306
+X25 Drainline_Indirect SEL[1] Vd_P[1] GND nfet_05v0 ad=0.594p pd=2.19u as=1.038p ps=4.13u w=1.2u l=0.6u
+**devattr s=41520,826 d=23760,438
+X26 Vd_R[2] PROG a_2076_2315# GND nfet_05v0 ad=1.038p pd=4.13u as=0.594p ps=2.19u w=1.2u l=0.6u
+**devattr s=23760,438 d=41520,826
+X27 Drainline_Direct SELN[3] a_2076_1679# VINJ pfet_05v0 ad=1.188p pd=3.39u as=1.188p ps=3.39u w=2.4u l=0.6u
+**devattr s=47520,678 d=47520,678
+.ends
+

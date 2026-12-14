@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1797160840
+timestamp 1797214658
 << nmos >>
 rect 30794 -28618 31594 -28562
 << ndiff >>
@@ -442,51 +442,51 @@ timestamp 1795992167
 transform 1 0 36804 0 1 -22785
 box -1692 -1195 1507 985
 use FG_EPOT  FG_EPOT_0 ../FG_EPOT
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 400
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_1
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -400
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_2
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 -3960
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_3
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -4760
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_4
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 -8320
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_5
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -9120
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_6
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 -12680
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_7
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -13480
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_8
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 -17040
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_9
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -17840
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_10
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 1 -21400
 box -15033 -400 20101 1780
 use FG_EPOT  FG_EPOT_11
-timestamp 1797048885
+timestamp 1797214658
 transform 1 0 15011 0 -1 -22200
 box -15033 -400 20101 1780
 << labels >>

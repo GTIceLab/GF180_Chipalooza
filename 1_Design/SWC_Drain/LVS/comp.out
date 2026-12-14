@@ -1,0 +1,44 @@
+
+Subcircuit summary:
+Circuit 1: SWC_Drain                       |Circuit 2: SWC_Drain                       
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (12)                             |nfet_05v0 (12)                             
+pfet_05v0 (16)                             |pfet_05v0 (16)                             
+Number of devices: 28                      |Number of devices: 28                      
+Number of nets: 26                         |Number of nets: 26                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: SWC_Drain                       |Circuit 2: SWC_Drain                       
+-------------------------------------------|-------------------------------------------
+VINJ                                       |VINJ                                       
+SELN[1]                                    |SELN[1]                                    
+SELN[2]                                    |SELN[2]                                    
+SELN[0]                                    |SELN[0]                                    
+SELN[3]                                    |SELN[3]                                    
+Vd_R[2]                                    |Vd_R[2]                                    
+Vd_R[1]                                    |Vd_R[1]                                    
+Vd_R[3]                                    |Vd_R[3]                                    
+Vd_R[0]                                    |Vd_R[0]                                    
+GND                                        |GND                                        
+PROG                                       |PROG                                       
+RUN                                        |RUN                                        
+SEL[0]                                     |SEL[0]                                     
+SEL[3]                                     |SEL[3]                                     
+SEL[2]                                     |SEL[2]                                     
+SEL[1]                                     |SEL[1]                                     
+Vd_P[1]                                    |Vd_P[1]                                    
+Vd_P[0]                                    |Vd_P[0]                                    
+Vd_P[2]                                    |Vd_P[2]                                    
+Vd_P[3]                                    |Vd_P[3]                                    
+Drainline_Direct                           |Drainline_Direct                           
+Drainline_Indirect                         |Drainline_Indirect                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes SWC_Drain and SWC_Drain are equivalent.
+
+Final result: Circuits match uniquely.
+.
